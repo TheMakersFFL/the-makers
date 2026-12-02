@@ -1,0 +1,49 @@
+THE MAKERS 2026 WEEK 13 — INDEPENDENT PHASE 1 SOURCE AUDIT
+
+Status: PASS_WITH_DOCUMENTED_SOURCE_CORRECTIONS. 1843 independent checks; 0 failures.
+Source SHA256: f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29
+Baseline: a90de76f449f9ae04aeb9d50f276a261ea7b8538
+
+All 312 real roster rows were matched to saved source rows: 299 normal numeric rows and 13 compact BYE rows. All 100 available-player numeric rows and all 25 transaction source rows were independently checked.
+Five Week 12 finals cover all ten teams. All 90 starter scores and all ten starter/bench totals reconcile. All 156 completed player actuals are genuine non-null source values. There are no completed BYE rows or phantom bye points this week.
+Five Week 13 fixtures cover all ten teams. All ten captured team projections reconcile from 86 occupied starters. Four explicit slots are empty: Nate QB; Tommy FLEX, K and DEF. No replacement points were invented.
+Current rosters contain 156 real players. All 13 bench/IR BYE players retain null actuals and projections. Saved compact rows restore 11 missing bye-week values, clear 11 misplaced start percentages, and restore rostered percentages for all 13.
+Saved Yahoo *1/*2/*3 rank cells and their legend explicitly confirm Jim, Billy and TomD have clinched playoff spots. Their ranks are restored to 1, 2 and 3.
+All ten cumulative records, PF and PA reconcile from the Week 12 snapshot plus new finals. Aggregate PF = PA = 12,817.16; wins = losses = 60.
+All ten FAAB balances reconcile: $485 prior minus $45 new spending = $440 remaining. Tommy spent $19; TomD $5; Chris $2; Max $3; Nick $7; Andrew $9.
+The 25 visible transactions are distinct: 23 new records and two overlaps. No trade appears in this captured window. Expected season ledger after import: 281 records (258 prior plus 23 new).
+The published baseline independently confirms 55 prior finals, 318 historical games, 258 transactions, twelve import snapshots and twelve forecast locks. Its 25 previously corrected Week 11 BYE rows still have null actuals and projections. All prior lineup and acquisition receipts remain outside this Phase 1 proposal.
+Week 12 grading against the archived pregame forecast: Makers 5–0 and Yahoo 4–1. Postgame source projections are not used for this grading.
+Available pool: 100 players, comprising QB 15 / RB 25 / WR 25 / TE 15 / K 10 / DEF 10; 92 free agents and eight on waivers. Restored selected-period GP for 85 players; unverified seasonRank values cleared.
+Original collector validation=true remains preserved, with separate documented repairs. Canonical team names and Billy/El Rubio identity separation are preserved. Raw captures, account text and private source URLs are excluded.
+
+LIMITATIONS
+The current transaction window is not certification of complete historical pagination. Postgame projections must not overwrite earlier locked forecasts. Injury tags and projections remain the December 2 Wednesday snapshot.
+
+WEEK 12 FINALS
+Max 133.64 — Andrew 91.92; margin 41.72
+Tommy 80.82 — Jim 158.44; margin 77.62
+Nick 140.24 — Nate 99.12; margin 41.12
+TomD 102.32 — Adam 68.16; margin 34.16
+Chris 136.44 — Billy 100.82; margin 35.62
+
+WEEK 13 CAPTURED YAHOO PROJECTIONS
+TomD 101.55 — Andrew 106.18
+Jim 118.47 — Chris 105.83
+Nick 118.43 — Max 109.62
+Adam 70.67 — Billy 105.21
+Tommy 79.48 — Nate 81.12
+
+ROOT BASELINE / ARCHITECTURE AUDIT
+Published Week 12 model reproduces independently: 29/29 checks, including all 70
+odds fields, ten Power/stock rows, all five original forecasts and 37–18 / 36–19
+season grading. Exact snapshots preserve 33 guarded historical properties, all
+12 old forecast locks, all weekly objects through Week 12, and separate Billy /
+El Rubio histories. All four production script chains return identical baseline
+state without warnings. Current source privacy/hash/validation checks pass.
+
+Site inventory: 53 HTML files; 18 active pages, seven archive/static pages and
+28 redirects. Fifteen active pages use the shared loader; History, H2H and Trophy
+Case have separate dependency chains. Existing roster-needs data needs display
+wiring, and explicit empty-slot/BYE notices need to be shown during Phase 4.
+Production remains unchanged during this checkpoint.

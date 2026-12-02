@@ -1,0 +1,3317 @@
+{
+  "static": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "All VM-rendered states have no runtime warnings",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-adam.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-andrew.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-billy.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-chris.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-el-rubio.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-jim.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-max.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-nate.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-nick.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-tomd.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: franchise-tommy.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-01.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-02.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-03.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-04.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-05.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-06.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-07.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-08.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-09.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-10.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-11.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-12.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-13.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-14.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-15.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-16.html",
+        "pass": true
+      },
+      {
+        "check": "Legacy redirect unchanged and target understood: week-17.html",
+        "pass": true
+      },
+      {
+        "check": "All local HTML, source, CSS and rendered references resolve",
+        "pass": true
+      },
+      {
+        "check": "Every checked internal query and anchor is valid",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: Makers_Weekly_Collector.user.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: api-config.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: data.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: league-analytics.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: live.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: makers-engine.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: makers-h2h-live.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: makers-weekly-sync.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: season-2026.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: site.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: waiver-model.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-history-preservation.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week10-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-history-preservation.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week11-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-history-preservation.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week12-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-history-preservation.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week13-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week3-prediction-lock.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-available-a.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-available-b.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-completed-a.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-completed-b.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-faab.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-rosters-a.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-rosters-b.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week4-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-phase5-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week5-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week6-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week7-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week8-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-available.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-completed.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-editorial.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-import.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-models.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-phase2-consistency.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-rosters.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: week9-transactions.js",
+        "pass": true
+      },
+      {
+        "check": "JavaScript syntax: weekly-import.js",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-adam.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-andrew.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-billy.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-chris.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-el-rubio.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-jim.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-max.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-nate.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-nick.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-tomd.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: franchise-tommy.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: history.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-01.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-02.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-03.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-04.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-05.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-06.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-07.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-08.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-09.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-10.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-11.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-12.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-13.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-14.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-15.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-16.html",
+        "pass": true
+      },
+      {
+        "check": "Inline JavaScript syntax: week-17.html",
+        "pass": true
+      },
+      {
+        "check": "Expected route inventory: 53 HTML, 18 active, seven static/archive, 28 redirects",
+        "pass": true
+      },
+      {
+        "check": "Single current cache token: analytics.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: franchise.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: franchises.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: head-to-head.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: history.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: index.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: playoff-odds.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: power-rankings.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: predictions.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: press.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: records.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: schedule.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: season-2026.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: transactions.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: trophy-case.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: waiver-wire.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: week.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: weeks.html",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Single current cache token: makers-weekly-loader.js",
+        "pass": true,
+        "detail": [
+          "makers-20261202-w13p5"
+        ]
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: drafts.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: keepers.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: season-2022.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: season-2023.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: season-2024.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: season-2025.html",
+        "pass": true
+      },
+      {
+        "check": "Static/archive page preserved byte-for-byte: wall-of-shame.html",
+        "pass": true
+      },
+      {
+        "check": "All nine new modules exactly once: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "Factual block precedes sync exactly: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "Preservation/consistency/model/editorial block exact: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "Every preexisting dependency retains its original order: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "Every referenced dependency file exists: makers-weekly-loader.js",
+        "pass": true
+      },
+      {
+        "check": "All nine new modules exactly once: history.html",
+        "pass": true
+      },
+      {
+        "check": "Factual block precedes sync exactly: history.html",
+        "pass": true
+      },
+      {
+        "check": "Preservation/consistency/model/editorial block exact: history.html",
+        "pass": true
+      },
+      {
+        "check": "Every preexisting dependency retains its original order: history.html",
+        "pass": true
+      },
+      {
+        "check": "Every referenced dependency file exists: history.html",
+        "pass": true
+      },
+      {
+        "check": "All nine new modules exactly once: head-to-head.html",
+        "pass": true
+      },
+      {
+        "check": "Factual block precedes sync exactly: head-to-head.html",
+        "pass": true
+      },
+      {
+        "check": "Preservation/consistency/model/editorial block exact: head-to-head.html",
+        "pass": true
+      },
+      {
+        "check": "Every preexisting dependency retains its original order: head-to-head.html",
+        "pass": true
+      },
+      {
+        "check": "Every referenced dependency file exists: head-to-head.html",
+        "pass": true
+      },
+      {
+        "check": "All nine new modules exactly once: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Factual block precedes sync exactly: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Preservation/consistency/model/editorial block exact: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Every preexisting dependency retains its original order: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Every referenced dependency file exists: trophy-case.html",
+        "pass": true
+      },
+      {
+        "check": "Common dependency order agrees across all four chains",
+        "pass": true
+      }
+    ],
+    "failures": []
+  },
+  "staticFinal": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "Comparison baseline equals previously audited live.js",
+        "pass": true
+      },
+      {
+        "check": "Updated live.js syntax passes",
+        "pass": true
+      },
+      {
+        "check": "Diff is exactly FAAB array-copy sort and BYE font-size changes",
+        "pass": true
+      },
+      {
+        "check": "Source link and asset attribute references are unchanged",
+        "pass": true
+      },
+      {
+        "check": "No other previously audited HTML, JavaScript or CSS file changed",
+        "pass": true
+      }
+    ]
+  },
+  "runtime": {
+    "status": "PASS",
+    "checksPassed": 37,
+    "checks": [
+      {
+        "name": "Release source changes are limited to 19 cache files and two focused live.js renderer fixes",
+        "status": "PASS"
+      },
+      {
+        "name": "Every cache-file diff contains only the new asset cache token",
+        "status": "PASS",
+        "detail": [
+          {
+            "file": "analytics.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "franchise.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "franchises.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "head-to-head.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "history.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "index.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "makers-weekly-loader.js",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "playoff-odds.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "power-rankings.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "predictions.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "press.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "records.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "schedule.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "season-2026.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "transactions.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "trophy-case.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "waiver-wire.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "week.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          },
+          {
+            "file": "weeks.html",
+            "onlyCacheChanged": true,
+            "newTokenPresent": true
+          }
+        ]
+      },
+      {
+        "name": "Complete season state, historical data, imports and derived analytics match saved Phase 4",
+        "status": "PASS"
+      },
+      {
+        "name": "All 13 locks, both model pointers and flags remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Frozen Power and odds APIs return the exact saved snapshot",
+        "status": "PASS"
+      },
+      {
+        "name": "All four script chains produce identical state with one model and editorial module",
+        "status": "PASS",
+        "detail": [
+          {
+            "chain": "makers-weekly-loader.js",
+            "seasonExact": true,
+            "historyExact": true,
+            "warnings": [],
+            "modelLoads": 1,
+            "editorialLoads": 1
+          },
+          {
+            "chain": "head-to-head.html",
+            "seasonExact": true,
+            "historyExact": true,
+            "warnings": [],
+            "modelLoads": 1,
+            "editorialLoads": 1
+          },
+          {
+            "chain": "history.html",
+            "seasonExact": true,
+            "historyExact": true,
+            "warnings": [],
+            "modelLoads": 1,
+            "editorialLoads": 1
+          },
+          {
+            "chain": "trophy-case.html",
+            "seasonExact": true,
+            "historyExact": true,
+            "warnings": [],
+            "modelLoads": 1,
+            "editorialLoads": 1
+          }
+        ]
+      },
+      {
+        "name": "analytics.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "franchise.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "franchises.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "index.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "playoff-odds.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "power-rankings.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "predictions.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "press.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "records.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "schedule.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "season-2026.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "transactions.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "waiver-wire.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "week.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "weeks.html: active route renders without errors or invalid numerical values",
+        "status": "PASS"
+      },
+      {
+        "name": "All 13 published weekly routes preserve their headlines and original frozen projections",
+        "status": "PASS",
+        "detail": [
+          {
+            "week": 1,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 2,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 3,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 4,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 5,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 6,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 7,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 8,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 9,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 10,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 11,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 12,
+            "status": "PASS",
+            "lockPresent": true
+          },
+          {
+            "week": 13,
+            "status": "PASS",
+            "lockPresent": true
+          }
+        ]
+      },
+      {
+        "name": "All ten active franchise routes and retired El Rubio render the correct separate histories",
+        "status": "PASS",
+        "detail": [
+          {
+            "manager": "Jim",
+            "record": "40-28",
+            "bytes": 7556,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Billy",
+            "record": "14-12",
+            "bytes": 7478,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "TomD",
+            "record": "37-31",
+            "bytes": 7420,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Max",
+            "record": "40-28",
+            "bytes": 7367,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Nick",
+            "record": "38-30",
+            "bytes": 7355,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Andrew",
+            "record": "36-32",
+            "bytes": 7457,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Nate",
+            "record": "32-36",
+            "bytes": 7681,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Tommy",
+            "record": "36-32",
+            "bytes": 7814,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Chris",
+            "record": "23-45",
+            "bytes": 7356,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "Adam",
+            "record": "26-42",
+            "bytes": 7623,
+            "retired": false,
+            "status": "PASS"
+          },
+          {
+            "manager": "El Rubio",
+            "record": "18-24",
+            "bytes": 935,
+            "retired": true,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "name": "History active chapter renders Week 12 closed, Week 13 live and current leaders",
+        "status": "PASS"
+      },
+      {
+        "name": "Trophy ledger updates all 11 separate manager records and historical Toilet counts",
+        "status": "PASS",
+        "detail": [
+          {
+            "manager": "Andrew",
+            "shame": "0",
+            "record": "36-32",
+            "valid": true
+          },
+          {
+            "manager": "Jim",
+            "shame": "0",
+            "record": "40-28",
+            "valid": true
+          },
+          {
+            "manager": "Tommy",
+            "shame": "0",
+            "record": "36-32",
+            "valid": true
+          },
+          {
+            "manager": "Nick",
+            "shame": "0",
+            "record": "38-30",
+            "valid": true
+          },
+          {
+            "manager": "TomD",
+            "shame": "0",
+            "record": "37-31",
+            "valid": true
+          },
+          {
+            "manager": "Nate",
+            "shame": "1",
+            "record": "32-36",
+            "valid": true
+          },
+          {
+            "manager": "Adam",
+            "shame": "1",
+            "record": "26-42",
+            "valid": true
+          },
+          {
+            "manager": "Max",
+            "shame": "1",
+            "record": "40-28",
+            "valid": true
+          },
+          {
+            "manager": "El Rubio",
+            "shame": "1",
+            "record": "18-24",
+            "valid": true
+          },
+          {
+            "manager": "Chris",
+            "shame": "0",
+            "record": "23-45",
+            "valid": true
+          },
+          {
+            "manager": "Billy",
+            "shame": "0",
+            "record": "14-12",
+            "valid": true
+          }
+        ]
+      },
+      {
+        "name": "H2H matrix independently matches all 110 directed manager pairs without merging Billy/El Rubio",
+        "status": "PASS",
+        "detail": {
+          "verifiedPairs": 110,
+          "errors": []
+        }
+      },
+      {
+        "name": "H2H totals and current additions show 378 games including all 60 current finals",
+        "status": "PASS",
+        "detail": {
+          "regular": 340,
+          "post": 38,
+          "total": 378,
+          "currentFinals": 60
+        }
+      },
+      {
+        "name": "All special-page scripts preserve exact league and model state",
+        "status": "PASS"
+      },
+      {
+        "name": "Every rendered route preserves the frozen season state",
+        "status": "PASS",
+        "detail": "All earlier broad-route checks were clean except the old in-place FAAB sort. The focused fix now preserves the full season object and emits byte-identical Waiver output."
+      },
+      {
+        "name": "All release runtimes and special render scripts emit no warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "live.js differs from Phase 4 only by the copy-before-sort and BYE badge size fixes",
+        "status": "PASS"
+      },
+      {
+        "name": "Waiver output is byte-identical to the previous rendering",
+        "status": "PASS",
+        "detail": {
+          "htmlBytes": 180464
+        }
+      },
+      {
+        "name": "Rendering Waivers leaves the entire season object and original FAAB order unchanged",
+        "status": "PASS",
+        "detail": {
+          "managers": [
+            "Jim",
+            "Billy",
+            "TomD",
+            "Max",
+            "Nick",
+            "Andrew",
+            "Nate",
+            "Tommy",
+            "Chris",
+            "Adam"
+          ]
+        }
+      },
+      {
+        "name": "Nate and Tommy profiles differ only by enlarged BYE badge styling, preserving all vacancies",
+        "status": "PASS",
+        "detail": [
+          {
+            "manager": "Nate",
+            "onlyBadgeStyleChanged": true,
+            "byeBadges": 2,
+            "expectedByes": 2,
+            "allEnlarged": true,
+            "vacancies": 1,
+            "expectedVacancies": 1
+          },
+          {
+            "manager": "Tommy",
+            "onlyBadgeStyleChanged": true,
+            "byeBadges": 2,
+            "expectedByes": 2,
+            "allEnlarged": true,
+            "vacancies": 3,
+            "expectedVacancies": 3
+          }
+        ]
+      },
+      {
+        "name": "Focused profile renders also preserve the complete season object",
+        "status": "PASS"
+      },
+      {
+        "name": "Focused baseline and candidate renders emit no warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "All 19 cache files remain cache-only after the focused fixes",
+        "status": "PASS"
+      }
+    ],
+    "errors": []
+  },
+  "integrity": {
+    "status": "PASS",
+    "checkCount": 354,
+    "passed": 354,
+    "failed": 0,
+    "checks": [
+      {
+        "group": "scope",
+        "check": "No baseline file is deleted or renamed",
+        "passed": true
+      },
+      {
+        "group": "scope",
+        "check": "Only the18 live HTML entrypoints, loader, engine and live renderer modify existing files",
+        "passed": true,
+        "details": [
+          "analytics.html",
+          "franchise.html",
+          "franchises.html",
+          "head-to-head.html",
+          "history.html",
+          "index.html",
+          "live.js",
+          "makers-engine.js",
+          "makers-weekly-loader.js",
+          "playoff-odds.html",
+          "power-rankings.html",
+          "predictions.html",
+          "press.html",
+          "records.html",
+          "schedule.html",
+          "season-2026.html",
+          "transactions.html",
+          "trophy-case.html",
+          "waiver-wire.html",
+          "week.html",
+          "weeks.html"
+        ]
+      },
+      {
+        "group": "scope",
+        "check": "All new files are Week13 modules, normalized source or phase QA receipts",
+        "passed": true,
+        "details": [
+          "MAKERS_WEEK13_PHASE1_COLLECTOR_QA.txt",
+          "MAKERS_WEEK13_PHASE2_FACTUAL_QA.txt",
+          "MAKERS_WEEK13_PHASE3_MODEL_QA.txt",
+          "MAKERS_WEEK13_PHASE4_EDITORIAL_QA.txt",
+          "data/week13-normalized.json",
+          "qa/week13/phase1.json",
+          "qa/week13/phase2-analytics.json",
+          "qa/week13/phase2.json",
+          "qa/week13/phase3.json",
+          "qa/week13/phase4.json",
+          "week13-available.js",
+          "week13-completed.js",
+          "week13-editorial.js",
+          "week13-history-preservation.js",
+          "week13-import.js",
+          "week13-models.js",
+          "week13-phase2-consistency.js",
+          "week13-rosters.js",
+          "week13-transactions.js"
+        ]
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_PRESEASON_WEEK1_FINAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK10_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK10_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK10_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK10_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK10_PHASE5_RELEASE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE3_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE4_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE5_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK11_PHASE5_STATIC_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_SITE_AUDIT_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_UPDATE_PHASE1_INVENTORY_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_UPDATE_PHASE2_DATA_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_UPDATE_PHASE3_CADENCE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_UPDATE_PHASE4_PUBLISH_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK3_FULL_UPDATE_PHASE5_FINAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK4_PHASE2_DATA_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK4_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK4_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK4_PHASE5_FINAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE1_REPAIRS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK5_PHASE5_FINAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK6_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK6_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK6_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK6_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK6_PHASE5_RELEASE_GATE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK7_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK7_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK7_PHASE3_MODELS_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK7_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK7_PHASE5_RELEASE_GATE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK8_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK8_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK8_PHASE3_MODEL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK8_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK8_PHASE5_RELEASE_GATE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE1_NO_COLLECTOR_BASELINE.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE2_CLOSEOUT_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE3_MODEL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEK9_PHASE5_RELEASE_GATE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEKLY_COLLECTOR_GUIDE.md",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: MAKERS_WEEKLY_UPDATE_CHECKLIST.md",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector.user.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.0.2.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.1.3.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.2.5.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.0.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.1.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.2.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.3.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.4.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.5.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.6.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.7.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.8.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: Makers_Weekly_Collector_v1.3.9.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: README_GITHUB.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: STAGE1_COLLECTOR_IMPORT_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: STAGE1_LIVE_ACCEPTANCE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: STAGE1_V102_ACCEPTANCE_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: The_Makers_FINAL_CLEANUP_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: The_Makers_STAGE2_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: The_Makers_STAGE3_PREDICTIONS_WEEKLY_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: The_Makers_STAGE4_FINAL_PARITY_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: UPDATE_GUIDE.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: UPLOAD_INSTRUCTIONS.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: WEEK1_DEPLOY_NOTE.txt",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: api-config.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: data.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: data/week10-normalized.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: data/week11-normalized.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: data/week12-normalized.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: drafts.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-adam.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-andrew.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-billy.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-chris.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-el-rubio.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-jim.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-max.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-nate.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-nick.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-tomd.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: franchise-tommy.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: keepers.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: league-analytics.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: makers-h2h-live.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: makers-weekly-sync.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/active-pages.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase1.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase2.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase3.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase4.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase5-browser.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week10/phase5-static.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/active-pages.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase1.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase2.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase3-analytics.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase3-baseline-reproduction.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase3-integration.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase3-model.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase3.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase4-independent-review.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase4-integration.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase4-roster-factcheck.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase4.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase5-browser.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase5-independent-review.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase5-source-privacy.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase5-static.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week11/phase5.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/active-pages.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase1.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase2.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase3-analytics.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase3-baseline-reproduction.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase3-model.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase3.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase4-author.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase4-independent-review.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase4-integration.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase4.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase5-browser.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase5-source-privacy.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase5-static.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: qa/week12/phase5.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: season-2022.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: season-2023.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: season-2024.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: season-2025.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: season-2026.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: site.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: snapshots/2026/MAKERS_2026_W03_WEDNESDAY.compact.json",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: styles.css",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: tests/collector-regression.cjs",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: waiver-model.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: wall-of-shame.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-01.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-02.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-03.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-04.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-05.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-06.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-07.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-08.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-09.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-10.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-11.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-12.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-13.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-14.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-15.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-16.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week-17.html",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week10-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week11-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week12-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week3-prediction-lock.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-available-a.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-available-b.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-completed-a.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-completed-b.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-faab.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-rosters-a.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-rosters-b.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week4-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-phase5-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week5-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week6-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week7-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week8-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-available.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-completed.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-models.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: week9-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Baseline bytes preserved: weekly-import.js",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "Historical league data, draft/keepers, analytics, collector and styles remain protected",
+        "passed": true
+      },
+      {
+        "group": "protected",
+        "check": "All historical normalized data and weekly modules remain byte-identical",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Original source attachment is unchanged",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Public normalized source bytes match the Phase1 checkpoint",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Normalized provenance and original validation are preserved",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-import.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-completed.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-available.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Phase2 factual/preservation module is unchanged: week13-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Frozen model module retains its reviewed corrected hash",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "check": "Editorial module retains its fully reviewed hash",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: MAKERS_WEEK13_PHASE1_COLLECTOR_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: MAKERS_WEEK13_PHASE2_FACTUAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: MAKERS_WEEK13_PHASE3_MODEL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: MAKERS_WEEK13_PHASE4_EDITORIAL_QA.txt",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: data/week13-normalized.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: qa/week13/phase1.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: qa/week13/phase2-analytics.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: qa/week13/phase2.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: qa/week13/phase3.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: qa/week13/phase4.json",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-available.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-completed.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-import.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-models.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "New public artifact is sanitized: week13-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "Added lines in existing files contain no captured private payload",
+        "passed": true
+      },
+      {
+        "group": "privacy",
+        "check": "Normalized schema excludes original raw fields",
+        "passed": true
+      },
+      {
+        "group": "formulas",
+        "check": "Engine changes are limited to status/need/render functions",
+        "passed": true,
+        "details": [
+          "clinchInfo",
+          "teamNeed",
+          "renderWarRoomIntel"
+        ]
+      },
+      {
+        "group": "formulas",
+        "check": "Simulation, strength, power, RNG and historical calculations retain exact source bytes",
+        "passed": true
+      },
+      {
+        "group": "formulas",
+        "check": "Live changes are limited to home/franchise display and the new storylines helper",
+        "passed": true,
+        "details": [
+          "home",
+          "franchise"
+        ]
+      },
+      {
+        "group": "formulas",
+        "check": "Existing opening-night declaration is unchanged",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Original modules and order are preserved: makers-weekly-loader.js",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Nine Week13 modules occur exactlyonce: makers-weekly-loader.js",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Factual/model/editorial dependency order is correct: makers-weekly-loader.js",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Every referenced chain module exists: makers-weekly-loader.js",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Original modules and order are preserved: history.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Nine Week13 modules occur exactlyonce: history.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Factual/model/editorial dependency order is correct: history.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Every referenced chain module exists: history.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Original modules and order are preserved: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Nine Week13 modules occur exactlyonce: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Factual/model/editorial dependency order is correct: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Every referenced chain module exists: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Original modules and order are preserved: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Nine Week13 modules occur exactlyonce: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Factual/model/editorial dependency order is correct: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "dependencies",
+        "check": "Every referenced chain module exists: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: analytics.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: analytics.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: franchise.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: franchise.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: franchises.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: franchises.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: head-to-head.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: history.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: history.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: index.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: index.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: playoff-odds.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: playoff-odds.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: power-rankings.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: power-rankings.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: predictions.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: predictions.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: press.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: press.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: records.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: records.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: schedule.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: schedule.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: season-2026.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: season-2026.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: transactions.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: transactions.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: trophy-case.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: waiver-wire.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: waiver-wire.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: week.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: week.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every live script/style reference uses the release cache key: weeks.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Every local script/style reference resolves: weeks.html",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Weekly loader applies the same cache key to dynamic scripts",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Exactly19 live entrypoints are cache-refreshed",
+        "passed": true
+      },
+      {
+        "group": "cache",
+        "check": "Historical draft and keeper entrypoints remain unchanged",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-import.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-rosters.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-completed.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-transactions.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-available.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-history-preservation.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-phase2-consistency.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-models.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: week13-editorial.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: makers-engine.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: live.js",
+        "passed": true
+      },
+      {
+        "group": "syntax",
+        "check": "Changed/new JavaScript parses: makers-weekly-loader.js",
+        "passed": true
+      }
+    ],
+    "failures": []
+  },
+  "browser": {
+    "status": "PASS",
+    "pageStates": 36,
+    "redirects": 2,
+    "viewportWidth": 1348,
+    "mobileTested": false,
+    "applicationErrors": 0,
+    "brokenImages": 0,
+    "overflow": 0,
+    "receipt": "browser-preview.json"
+  }
+}

@@ -1,0 +1,146 @@
+THE MAKERS — WEEK 13 PHASE 5 STATIC RELEASE QA
+
+PASS — 209 checks, zero failures. Read-only review; no shared repository edits.
+Current cache token: makers-20261202-w13p5
+
+SYNTAX AND REFERENCES
+All 100 JavaScript files pass node --check, including the collector and every
+historical/current module. All 30 inline scripts also parse successfully.
+All 53 HTML files and the stylesheet were scanned. The audit validates
+1,515 local reference occurrences across 125 distinct local targets,
+including HTML links/assets, source literal dependencies, generated links, query
+identities, and anchor targets. No missing local target or invalid query/anchor.
+
+The shared runtime generated 26 page/profile states without warnings for dynamic
+link validation. This is VM output, not a substitute for root’s browser review.
+Seventeen sourceFile/sourceFilename values are provenance labels for private source
+attachments; they are not links, requests, or required public assets.
+
+DEPENDENCY / CACHE CONSISTENCY
+All 18 active HTML entrypoints and makers-weekly-loader.js use exactly the single
+current token makers-20261202-w13p5. The shared loader and the three inline chains
+(history, head-to-head, trophy-case) agree on every common dependency and retain
+all previous dependency ordering.
+
+The five Week 13 factual modules follow week12-available and precede sync:
+import, rosters, completed, transactions, available.
+The four Week 13 overlays follow week12-editorial and precede league-analytics:
+history-preservation, phase2-consistency, models, editorial.
+Every new module occurs exactly once in each chain and every dependency exists.
+
+PRESERVATION
+All 28 legacy redirects remain byte-for-byte identical to the published Week 12
+baseline. All seven non-active static/archive pages are also byte-identical:
+drafts, keepers, wall-of-shame, and seasons 2022–2025.
+
+BROWSER COVERAGE HANDOFF
+36 page/profile states plus two representative redirects:
+- 18 current route states: home, weekly hub, Week 12 recap, Week 13 preview,
+  2026 War Room, predictions, analytics, transactions, waiver wire, schedule,
+  Power, odds, franchises index, history, H2H, records, trophy case, press.
+- 11 franchise profiles: Chris, Andrew, Nate, Max, Tommy, Adam, Nick, TomD,
+  Jim, Billy and retired El Rubio.
+- Seven static/archive pages listed above.
+Verified redirect examples:
+  week-13.html -> week.html?week=13
+  franchise-billy.html -> franchise.html?manager=Billy
+
+Machine receipts: phase5-static-release-audit.json and
+phase5-browser-route-inventory.json. File hashes, all redirects, dependency
+sequences, every checked local reference and syntax outcomes are retained there.
+Browser interaction/layout and deployment verification remain with root.
+
+FOCUSED FINAL SUPPLEMENT
+PASS — five focused checks after the two bounded live.js edits. The code now
+copies the FAAB array before sorting and uses .875rem for captured BYE badges.
+Syntax passes. The diff contains exactly those changes; all link/asset attributes
+are unchanged, and no other previously audited HTML/JS/CSS file changed.
+The full 209-check suite was not repeated. Root owns the browser spot checks.
+Final live.js SHA256: e2cf3e0a968d0eb33e73f634333ab2617f534ff79fbdae24317df0a5c576aa4f
+
+MAKERS WEEK 13 — PHASE 5 RELEASE RUNTIME QA
+PASS: 37/37 checks
+Phase 4 baseline: 449e57e
+Cache token: makers-20261202-w13p5
+
+COVERAGE
+18 active HTML pages and all 15 dynamic route functions. All 13 published weekly archives. Ten active franchise profiles plus retired El Rubio. Separate History, H2H and Trophy scripts. All four script chains agree.
+
+PRESERVATION
+Complete data, model pointers, 13 locked forecast receipts, archived articles, 120 lineup autopsies and 235 acquisition episodes remain exact to saved Phase 4. The 19 HTML/loader files contain only asset-cache token changes.
+
+FOCUSED RELEASE FIXES
+Waivers now copies the FAAB array before sorting. Its HTML is byte-identical, and rendering no longer reorders source state. BYE badges use .875rem text; Nate and Tommy profile output differs only by that font style, preserving all four vacancies and independent injury labels. No numerical formulas changed.
+
+HISTORY
+All 110 directed H2H manager pairs independently match the 378-game ledger. All 60 current finals appear. All 11 trophy-ledger records and historical Toilet counts are correct. Billy and El Rubio remain separate.
+
+No warnings or invalid numerical values appeared in the checked routes. No simulation was rerun. Broad route checks were reused after the two narrow fixes, followed by focused output-equivalence and state-preservation checks. Root performs actual browser layout, interaction and network QA separately.
+
+PASS — Release source changes are limited to 19 cache files and two focused live.js renderer fixes
+PASS — Every cache-file diff contains only the new asset cache token
+PASS — Complete season state, historical data, imports and derived analytics match saved Phase 4
+PASS — All 13 locks, both model pointers and flags remain exact
+PASS — Frozen Power and odds APIs return the exact saved snapshot
+PASS — All four script chains produce identical state with one model and editorial module
+PASS — analytics.html: active route renders without errors or invalid numerical values
+PASS — franchise.html: active route renders without errors or invalid numerical values
+PASS — franchises.html: active route renders without errors or invalid numerical values
+PASS — index.html: active route renders without errors or invalid numerical values
+PASS — playoff-odds.html: active route renders without errors or invalid numerical values
+PASS — power-rankings.html: active route renders without errors or invalid numerical values
+PASS — predictions.html: active route renders without errors or invalid numerical values
+PASS — press.html: active route renders without errors or invalid numerical values
+PASS — records.html: active route renders without errors or invalid numerical values
+PASS — schedule.html: active route renders without errors or invalid numerical values
+PASS — season-2026.html: active route renders without errors or invalid numerical values
+PASS — transactions.html: active route renders without errors or invalid numerical values
+PASS — waiver-wire.html: active route renders without errors or invalid numerical values
+PASS — week.html: active route renders without errors or invalid numerical values
+PASS — weeks.html: active route renders without errors or invalid numerical values
+PASS — All 13 published weekly routes preserve their headlines and original frozen projections
+PASS — All ten active franchise routes and retired El Rubio render the correct separate histories
+PASS — History active chapter renders Week 12 closed, Week 13 live and current leaders
+PASS — Trophy ledger updates all 11 separate manager records and historical Toilet counts
+PASS — H2H matrix independently matches all 110 directed manager pairs without merging Billy/El Rubio
+PASS — H2H totals and current additions show 378 games including all 60 current finals
+PASS — All special-page scripts preserve exact league and model state
+PASS — Every rendered route preserves the frozen season state
+PASS — All release runtimes and special render scripts emit no warnings
+PASS — live.js differs from Phase 4 only by the copy-before-sort and BYE badge size fixes
+PASS — Waiver output is byte-identical to the previous rendering
+PASS — Rendering Waivers leaves the entire season object and original FAAB order unchanged
+PASS — Nate and Tommy profiles differ only by enlarged BYE badge styling, preserving all vacancies
+PASS — Focused profile renders also preserve the complete season object
+PASS — Focused baseline and candidate renders emit no warnings
+PASS — All 19 cache files remain cache-only after the focused fixes
+
+THE MAKERS 2026 WEEK 13 — PHASE 5 RELEASE INTEGRITY / PRIVACY QA
+
+Status: PASS. 354/354 checks passed; 0 failures.
+Published baseline: a90de76f449f9ae04aeb9d50f276a261ea7b8538
+Source SHA256: f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29
+Cache key: makers-20261202-w13p5
+
+245 protected baseline files remain byte-identical, including historical data and normalized sources, prior weekly modules, draft/keeper pages, analytics, collector artifacts and styles. No baseline file was deleted or renamed.
+Existing-file changes are limited to the 18 live HTML entrypoints, weekly loader, engine status/needs rendering and home/franchise display. Numerical simulation, power, RNG, historical calculations and importer formulas retain their original source.
+The original 7,718,021-byte attachment is unchanged. The public normalized source matches the Phase 1 checkpoint byte for byte; all seven Phase 2 factual/preservation modules and the reviewed model/editorial modules retain their audited hashes.
+All 19 new public artifacts and added code lines were screened for raw captures, private Yahoo page URLs, source account text and captured page CSS; none were present.
+All original module names and order remain present in the four loading chains. Each chain adds the nine Week 13 factual, preservation, model and editorial modules exactly once and in dependency order.
+All 331 direct local script/style references across the 18 live HTML entrypoints resolve and use the release cache key; the dynamic weekly loader uses the same key. All 12 changed/new JavaScript files parse.
+
+Scope: bounded integrity review using completed source/model/editorial audit evidence. Browser layout and interaction verification are separate. No repository files were modified by this audit.
+
+POST-BROWSER FOCUSED ADDENDUM
+
+Status: PASS. 8/8 focused checks passed; 0 failures. The original 354-check review remains intact.
+The final live.js differs from the reviewed checkpoint by exactly two authorized lines. Waiver rendering sorts a shallow copy of the FAAB array, preserving source order. The BYE badge adds a .875rem font size. Comparator logic and displayed numeric values are unchanged. Added-line privacy checks and JavaScript parsing pass; engine bytes are unchanged.
+Final live.js SHA256: e2cf3e0a968d0eb33e73f634333ab2617f534ff79fbdae24317df0a5c576aa4f
+No source-row, odds, browser or broad regression checks were repeated.
+
+ACTUAL BROWSER PREVIEW QA — ROOT
+PASS: 36 page/profile states and two representative legacy redirects in managed Chrome at 1348px viewport width. All pages completed their asynchronous loading and displayed expected headings and content. No application-origin console errors, undefined/NaN placeholders, broken images or document horizontal overflow. All seven static/archive pages and eleven distinct franchise profiles were included. The home Week 13 action opens its article; legacy Week 13 and Billy URLs redirect to the correct modern pages.
+
+Visual review covered the original red/gold homepage hero, the three new storyline cards, the current roster table and all three Tommy vacancy rows. The final spot check confirmed unchanged waiver page text and 117 table rows, 14px BYE labels, retained injury flags and no overflow. This was desktop browser verification; no mobile-browser claim is made.
+
+Preview receipt: qa/week13/browser-preview.json. Production publication and actual live verification remain Phase 6.

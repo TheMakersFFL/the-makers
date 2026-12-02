@@ -1,0 +1,49 @@
+{
+  "phase": 2,
+  "status": "PASS",
+  "independentSourceRuntimeChecks": 996,
+  "independentAnalyticsChecks": 33,
+  "root": {
+    "phase": 2,
+    "status": "PASS",
+    "checks": {
+      "all_five_chunks_equal_normalized_source": true,
+      "all_old_forecast_receipts_unchanged": true,
+      "week13_provisional": true,
+      "previous_current_model12": true,
+      "source_clinches_retained": true,
+      "prior_weekly_articles_unchanged": true,
+      "old_week12_editorial_preserved": true,
+      "new_week12_results_present": true,
+      "all_33_historical_properties_preserved": true,
+      "all_318_historical_games_preserved": true,
+      "all_55_prior_finals_preserved": true,
+      "all_12_prior_import_objects_unchanged": true,
+      "current_actual_player_scores_null": true,
+      "empty_starters_and_bye_metadata_preserved": true,
+      "baseline_files_changed_only_four_chains": true,
+      "no_runtime_warnings": true
+    },
+    "failed": []
+  },
+  "totals": {
+    "currentFinals": 60,
+    "historicalGames": 318,
+    "allGames": 378,
+    "transactions": 281,
+    "lineupAutopsies": 120,
+    "acquisitions": 235,
+    "availablePlayers": 100,
+    "freeAgents": 92,
+    "waivers": 8,
+    "remainingFAAB": 440
+  },
+  "sourceClinches": [
+    "Jim",
+    "Billy",
+    "TomD"
+  ],
+  "currentModelWeek": 12,
+  "pendingWeek": 13,
+  "week13Locked": false
+}
