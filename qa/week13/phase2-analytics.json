@@ -1,0 +1,3093 @@
+{
+  "phase": 2,
+  "component": "Independent historical/model preservation and analytics receipt audit",
+  "status": "PASS",
+  "checksPassed": 33,
+  "checks": [
+    {
+      "name": "Full historical D data remains exact",
+      "status": "PASS"
+    },
+    {
+      "name": "All 33 historical model/editorial/stock/grading properties remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "All twelve original prediction locks remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "All eleven completed published weekly objects remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "Original Week 12 preview fields preserved while new finals are merged",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved Week 12 model retained and Week 13 still pending",
+      "status": "PASS"
+    },
+    {
+      "name": "Power and odds snapshot data unchanged during Phase 2",
+      "status": "PASS"
+    },
+    {
+      "name": "Week 13 receipt is provisional and unlocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Earlier 55 final results remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "Exactly 60 current finals and 378 total games",
+      "status": "PASS"
+    },
+    {
+      "name": "All prior source imports remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "All 110 earlier lineup autopsies remain exact",
+      "status": "PASS"
+    },
+    {
+      "name": "All 215 prior acquisition episodes retain their identities and timing",
+      "status": "PASS"
+    },
+    {
+      "name": "All prior credited, withheld and unscored acquisition weeks remain unchanged",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "Prior closed acquisition periods retain original boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "Jim: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Nick: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Max: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Chris: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "TomD: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Nate: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Andrew: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Adam: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Tommy: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Billy: Week 12 actual starters reconcile and best legal lineup reproduces",
+      "status": "PASS"
+    },
+    {
+      "name": "Exactly ten source Week 12 lineups and 120 total autopsies",
+      "status": "PASS"
+    },
+    {
+      "name": "Every credited acquisition player-week has exact owned non-null actual scoring and no duplicate",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "All acquisition-point growth consists only of verified Week 12 actuals",
+      "status": "PASS",
+      "detail": {
+        "before": 4220.18,
+        "after": 4748.58,
+        "growth": 528.4,
+        "week12": 528.4
+      }
+    },
+    {
+      "name": "New acquisition episodes contain only Week 12/13 starts",
+      "status": "PASS",
+      "detail": [
+        {
+          "manager": "TomD",
+          "add": "Tyler Allgeier",
+          "time": "Dec 2, 5:39 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Jim",
+          "add": "Tyler Bass",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Jim",
+          "add": "Steelers",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Tommy",
+          "add": "Jake Bates",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Tommy",
+          "add": "Eagles",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Tommy",
+          "add": "Jacory Croskey-Merritt",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "TomD",
+          "add": "Josh Cameron",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "TomD",
+          "add": "Malachi Fields",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Chris",
+          "add": "Sam Darnold",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Max",
+          "add": "Jalen Coker",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Nick",
+          "add": "Packers",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "Andrew",
+          "add": "Cam Ward",
+          "time": "Dec 2, 1:01 am",
+          "startWeek": 13,
+          "impact": 0,
+          "weekScores": []
+        },
+        {
+          "manager": "TomD",
+          "add": "Chig Okonkwo",
+          "time": "Nov 28, 12:57 am",
+          "startWeek": 12,
+          "impact": 3.3,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 3.3
+            }
+          ]
+        },
+        {
+          "manager": "Max",
+          "add": "Jakobi Meyers",
+          "time": "Nov 27, 7:13 pm",
+          "startWeek": 12,
+          "impact": 7.5,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 7.5
+            }
+          ]
+        },
+        {
+          "manager": "Tommy",
+          "add": "Browns",
+          "time": "Nov 27, 2:31 pm",
+          "startWeek": 12,
+          "impact": 7,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 7
+            }
+          ]
+        },
+        {
+          "manager": "Jim",
+          "add": "Dominic Zvada",
+          "time": "Nov 26, 4:08 pm",
+          "startWeek": 12,
+          "impact": 10,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 10
+            }
+          ]
+        },
+        {
+          "manager": "Max",
+          "add": "Chimere Dike",
+          "time": "Nov 26, 8:41 am",
+          "startWeek": 12,
+          "impact": 5.72,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 5.72
+            }
+          ]
+        },
+        {
+          "manager": "Billy",
+          "add": "Samaje Perine",
+          "time": "Nov 25, 5:27 pm",
+          "startWeek": 12,
+          "impact": 6.4,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 6.4
+            }
+          ]
+        },
+        {
+          "manager": "Nick",
+          "add": "Evan Engram",
+          "time": "Nov 25, 4:55 pm",
+          "startWeek": 12,
+          "impact": 0,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 0
+            }
+          ]
+        },
+        {
+          "manager": "Andrew",
+          "add": "Geno Smith",
+          "time": "Nov 25, 4:07 pm",
+          "startWeek": 12,
+          "impact": 15.02,
+          "weekScores": [
+            {
+              "week": 12,
+              "points": 15.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 13 acquisitions contain no actual-scoring credit",
+      "status": "PASS"
+    },
+    {
+      "name": "No future actuals in results, completed lineups, autopsies or acquisition receipts",
+      "status": "PASS"
+    },
+    {
+      "name": "All five upcoming matchup and scoreboard actuals remain null",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime warnings",
+      "status": "PASS",
+      "detail": []
+    }
+  ],
+  "counts": {
+    "finals": 60,
+    "allGames": 378,
+    "transactions": 281,
+    "acquisitions": 235,
+    "newAcquisitions": 20,
+    "lineups": 120
+  },
+  "acquisitionPoints": {
+    "before": 4220.18,
+    "after": 4748.58,
+    "week12": 528.4,
+    "newEpisodeWeek12": 54.94
+  },
+  "week12Lineups": [
+    {
+      "manager": "Jim",
+      "team": "The Moose Knuckles",
+      "official": 158.44,
+      "starterCount": 9,
+      "starterSum": 158.44,
+      "allActualsKnown": true,
+      "siteOptimal": 171.14000000000001,
+      "independent": {
+        "exactTotal": 171.14000000000001,
+        "score": 171.14,
+        "lineup": [
+          {
+            "name": "Dak Prescott",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 27.54
+          },
+          {
+            "name": "Dominic Zvada",
+            "index": 14,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 10
+          },
+          {
+            "name": "Commanders",
+            "index": 15,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 20
+          },
+          {
+            "name": "Javonte Williams",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 31.3
+          },
+          {
+            "name": "Derrick Henry",
+            "index": 6,
+            "position": "RB",
+            "originalSlot": "W/R/T",
+            "slot": "RB",
+            "points": 8.6
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 22.3
+          },
+          {
+            "name": "Carnell Tate",
+            "index": 7,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 17.1
+          },
+          {
+            "name": "George Kittle",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 12.5
+          },
+          {
+            "name": "Chris Rodriguez Jr.",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "FLEX",
+            "points": 21.8
+          }
+        ],
+        "legalCombinations": 600
+      },
+      "optimal": 171.14,
+      "left": 12.7,
+      "eff": 0.9257917494448988,
+      "opponent": "Tommy",
+      "oppScore": 80.82,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Nick",
+      "team": "TDs In Your Face",
+      "official": 140.24,
+      "starterCount": 9,
+      "starterSum": 140.24,
+      "allActualsKnown": true,
+      "siteOptimal": 154.84,
+      "independent": {
+        "exactTotal": 154.84,
+        "score": 154.84,
+        "lineup": [
+          {
+            "name": "Joe Burrow",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 20.64
+          },
+          {
+            "name": "Cam Little",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 15
+          },
+          {
+            "name": "Jaguars",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 4
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 44.7
+          },
+          {
+            "name": "Kyren Williams",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 13
+          },
+          {
+            "name": "Christian Watson",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 14
+          },
+          {
+            "name": "Drake London",
+            "index": 9,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 12.8
+          },
+          {
+            "name": "T.J. Hockenson",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 15.3
+          },
+          {
+            "name": "Kyle Monangai",
+            "index": 7,
+            "position": "RB",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 15.4
+          }
+        ],
+        "legalCombinations": 720
+      },
+      "optimal": 154.84,
+      "left": 14.6,
+      "eff": 0.9057091190906743,
+      "opponent": "Nate",
+      "oppScore": 99.12,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "official": 133.64,
+      "starterCount": 9,
+      "starterSum": 133.64,
+      "allActualsKnown": true,
+      "siteOptimal": 152.74,
+      "independent": {
+        "exactTotal": 152.74,
+        "score": 152.74,
+        "lineup": [
+          {
+            "name": "C.J. Stroud",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 26.54
+          },
+          {
+            "name": "Will Reichard",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 4
+          },
+          {
+            "name": "Vikings",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 18
+          },
+          {
+            "name": "James Cook III",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 18.5
+          },
+          {
+            "name": "Rhamondre Stevenson",
+            "index": 6,
+            "position": "RB",
+            "originalSlot": "W/R/T",
+            "slot": "RB",
+            "points": 39
+          },
+          {
+            "name": "Garrett Wilson",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 8.9
+          },
+          {
+            "name": "Emeka Egbuka",
+            "index": 9,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 15.9
+          },
+          {
+            "name": "Isaiah Likely",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 3.5
+          },
+          {
+            "name": "Omarion Hampton",
+            "index": 8,
+            "position": "RB",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 18.4
+          }
+        ],
+        "legalCombinations": 720
+      },
+      "optimal": 152.74,
+      "left": 19.1,
+      "eff": 0.8749508969490636,
+      "opponent": "Andrew",
+      "oppScore": 91.92,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Chris",
+      "team": "Criterus",
+      "official": 136.44,
+      "starterCount": 9,
+      "starterSum": 136.44,
+      "allActualsKnown": true,
+      "siteOptimal": 175.74,
+      "independent": {
+        "exactTotal": 175.74,
+        "score": 175.74,
+        "lineup": [
+          {
+            "name": "Kirk Cousins",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 10.24
+          },
+          {
+            "name": "Ka'imi Fairbairn",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 18
+          },
+          {
+            "name": "Rams",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 11
+          },
+          {
+            "name": "Chuba Hubbard",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 41.5
+          },
+          {
+            "name": "Bucky Irving",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 28.7
+          },
+          {
+            "name": "Rome Odunze",
+            "index": 10,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 23.7
+          },
+          {
+            "name": "DK Metcalf",
+            "index": 11,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 10.1
+          },
+          {
+            "name": "Mike Gesicki",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 1.6
+          },
+          {
+            "name": "Jonathan Taylor",
+            "index": 7,
+            "position": "RB",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 30.9
+          }
+        ],
+        "legalCombinations": 600
+      },
+      "optimal": 175.74,
+      "left": 39.3,
+      "eff": 0.7763741891430522,
+      "opponent": "Billy",
+      "oppScore": 100.82,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "TomD",
+      "team": "The Mustache riders",
+      "official": 102.32,
+      "starterCount": 9,
+      "starterSum": 102.32,
+      "allActualsKnown": true,
+      "siteOptimal": 118.10000000000002,
+      "independent": {
+        "exactTotal": 118.10000000000001,
+        "score": 118.1,
+        "lineup": [
+          {
+            "name": "Caleb Williams",
+            "index": 9,
+            "position": "QB",
+            "originalSlot": "BN",
+            "slot": "QB",
+            "points": 27.8
+          },
+          {
+            "name": "Evan McPherson",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 7
+          },
+          {
+            "name": "Giants",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 7
+          },
+          {
+            "name": "Emmett Johnson",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 16.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "index": 6,
+            "position": "RB",
+            "originalSlot": "W/R/T",
+            "slot": "RB",
+            "points": 7.9
+          },
+          {
+            "name": "Zay Flowers",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 19
+          },
+          {
+            "name": "Amon-Ra St. Brown",
+            "index": 4,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 18.1
+          },
+          {
+            "name": "Chig Okonkwo",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 3.3
+          },
+          {
+            "name": "Deebo Samuel Sr.",
+            "index": 10,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 11.9
+          }
+        ],
+        "legalCombinations": 360
+      },
+      "optimal": 118.1,
+      "left": 15.78,
+      "eff": 0.866384419983065,
+      "opponent": "Adam",
+      "oppScore": 68.16,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Nate",
+      "team": "Revenge of the period bloods",
+      "official": 99.12,
+      "starterCount": 9,
+      "starterSum": 99.12,
+      "allActualsKnown": true,
+      "siteOptimal": 100.44000000000001,
+      "independent": {
+        "exactTotal": 100.44,
+        "score": 100.44,
+        "lineup": [
+          {
+            "name": "Tyler Shough",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 14.72
+          },
+          {
+            "name": "Chris Boswell",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 10
+          },
+          {
+            "name": "Bills",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 5
+          },
+          {
+            "name": "D'Andre Swift",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 24.2
+          },
+          {
+            "name": "Blake Corum",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 26.5
+          },
+          {
+            "name": "Ja'Marr Chase",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 2
+          },
+          {
+            "name": "Josh Downs",
+            "index": 8,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 2.02
+          },
+          {
+            "name": "Travis Kelce",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 8.6
+          },
+          {
+            "name": "Braelon Allen",
+            "index": 6,
+            "position": "RB",
+            "originalSlot": "W/R/T",
+            "slot": "FLEX",
+            "points": 7.4
+          }
+        ],
+        "legalCombinations": 1050
+      },
+      "optimal": 100.44,
+      "left": 1.32,
+      "eff": 0.986857825567503,
+      "opponent": "Nick",
+      "oppScore": 140.24,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Andrew",
+      "team": "The Eviscerators",
+      "official": 91.92,
+      "starterCount": 9,
+      "starterSum": 91.92,
+      "allActualsKnown": true,
+      "siteOptimal": 105.42,
+      "independent": {
+        "exactTotal": 105.42,
+        "score": 105.42,
+        "lineup": [
+          {
+            "name": "Geno Smith",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 15.02
+          },
+          {
+            "name": "Jason Myers",
+            "index": 13,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 6
+          },
+          {
+            "name": "Bengals",
+            "index": 14,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 8
+          },
+          {
+            "name": "Bijan Robinson",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 24.8
+          },
+          {
+            "name": "Jordan Mason",
+            "index": 8,
+            "position": "RB",
+            "originalSlot": "BN",
+            "slot": "RB",
+            "points": 12.5
+          },
+          {
+            "name": "Chris Olave",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 16.9
+          },
+          {
+            "name": "Nico Collins",
+            "index": 4,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 12.2
+          },
+          {
+            "name": "Dalton Kincaid",
+            "index": 9,
+            "position": "TE",
+            "originalSlot": "BN",
+            "slot": "TE",
+            "points": 1.8
+          },
+          {
+            "name": "George Pickens",
+            "index": 6,
+            "position": "WR",
+            "originalSlot": "W/R/T",
+            "slot": "FLEX",
+            "points": 8.2
+          }
+        ],
+        "legalCombinations": 300
+      },
+      "optimal": 105.42,
+      "left": 13.5,
+      "eff": 0.8719408081957882,
+      "opponent": "Max",
+      "oppScore": 133.64,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Adam",
+      "team": "The A Gap",
+      "official": 68.16,
+      "starterCount": 9,
+      "starterSum": 68.16,
+      "allActualsKnown": true,
+      "siteOptimal": 79.66,
+      "independent": {
+        "exactTotal": 79.66,
+        "score": 79.66,
+        "lineup": [
+          {
+            "name": "Patrick Mahomes",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 7.16
+          },
+          {
+            "name": "Matt Gay",
+            "index": 12,
+            "position": "K",
+            "originalSlot": "BN",
+            "slot": "K",
+            "points": 13
+          },
+          {
+            "name": "Patriots",
+            "index": 13,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 12
+          },
+          {
+            "name": "Ashton Jeanty",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 11.8
+          },
+          {
+            "name": "Aaron Jones Sr.",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 11
+          },
+          {
+            "name": "DeMario Douglas",
+            "index": 4,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 2.5
+          },
+          {
+            "name": "Chris Godwin Jr.",
+            "index": 10,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 4.9
+          },
+          {
+            "name": "Sam LaPorta",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 11.9
+          },
+          {
+            "name": "David Montgomery",
+            "index": 6,
+            "position": "RB",
+            "originalSlot": "W/R/T",
+            "slot": "FLEX",
+            "points": 5.4
+          }
+        ],
+        "legalCombinations": 120
+      },
+      "optimal": 79.66,
+      "left": 11.5,
+      "eff": 0.8556364549334672,
+      "opponent": "TomD",
+      "oppScore": 102.32,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Tommy",
+      "team": "Pump and Go",
+      "official": 80.82,
+      "starterCount": 9,
+      "starterSum": 80.82,
+      "allActualsKnown": true,
+      "siteOptimal": 104.34,
+      "independent": {
+        "exactTotal": 104.33999999999999,
+        "score": 104.34,
+        "lineup": [
+          {
+            "name": "Josh Allen",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 3.54
+          },
+          {
+            "name": "Brandon Aubrey",
+            "index": 14,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 10
+          },
+          {
+            "name": "Browns",
+            "index": 15,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 7
+          },
+          {
+            "name": "Chase Brown",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 3
+          },
+          {
+            "name": "Tony Pollard",
+            "index": 7,
+            "position": "RB",
+            "originalSlot": "BN",
+            "slot": "RB",
+            "points": 9.2
+          },
+          {
+            "name": "DeVonta Smith",
+            "index": 4,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 36
+          },
+          {
+            "name": "Makai Lemon",
+            "index": 12,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "WR",
+            "points": 12.6
+          },
+          {
+            "name": "Trey McBride",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 14.7
+          },
+          {
+            "name": "Tyler Warren",
+            "index": 8,
+            "position": "TE",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 8.3
+          }
+        ],
+        "legalCombinations": 882
+      },
+      "optimal": 104.34,
+      "left": 23.52,
+      "eff": 0.7745830937320299,
+      "opponent": "Jim",
+      "oppScore": 158.44,
+      "costGame": false,
+      "pass": true
+    },
+    {
+      "manager": "Billy",
+      "team": "Kareem all over your Hunt",
+      "official": 100.82,
+      "starterCount": 9,
+      "starterSum": 100.82,
+      "allActualsKnown": true,
+      "siteOptimal": 102.76000000000002,
+      "independent": {
+        "exactTotal": 102.76,
+        "score": 102.76,
+        "lineup": [
+          {
+            "name": "Trevor Lawrence",
+            "index": 0,
+            "position": "QB",
+            "originalSlot": "QB",
+            "slot": "QB",
+            "points": 16.42
+          },
+          {
+            "name": "Wil Lutz",
+            "index": 12,
+            "position": "K",
+            "originalSlot": "K",
+            "slot": "K",
+            "points": 4
+          },
+          {
+            "name": "49ers",
+            "index": 13,
+            "position": "DEF",
+            "originalSlot": "DEF",
+            "slot": "DEF",
+            "points": 14
+          },
+          {
+            "name": "Ollie Gordon II",
+            "index": 1,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 12.3
+          },
+          {
+            "name": "Christian McCaffrey",
+            "index": 2,
+            "position": "RB",
+            "originalSlot": "RB",
+            "slot": "RB",
+            "points": 15.6
+          },
+          {
+            "name": "CeeDee Lamb",
+            "index": 3,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 16.4
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "index": 4,
+            "position": "WR",
+            "originalSlot": "WR",
+            "slot": "WR",
+            "points": 10.2
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "index": 5,
+            "position": "TE",
+            "originalSlot": "TE",
+            "slot": "TE",
+            "points": 6.4
+          },
+          {
+            "name": "KC Concepcion Jr.",
+            "index": 9,
+            "position": "WR",
+            "originalSlot": "BN",
+            "slot": "FLEX",
+            "points": 7.44
+          }
+        ],
+        "legalCombinations": 600
+      },
+      "optimal": 102.76,
+      "left": 1.94,
+      "eff": 0.9811210587777344,
+      "opponent": "Chris",
+      "oppScore": 136.44,
+      "costGame": false,
+      "pass": true
+    }
+  ],
+  "newCredit": [
+    {
+      "manager": "Nate",
+      "player": "Josh Downs",
+      "points": 2.02,
+      "startWeek": 1,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "Vikings",
+      "points": 18,
+      "startWeek": 3,
+      "newEpisode": false
+    },
+    {
+      "manager": "Andrew",
+      "player": "Denzel Boston",
+      "points": 0,
+      "startWeek": 3,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Woody Marks",
+      "points": 5.3,
+      "startWeek": 2,
+      "newEpisode": false
+    },
+    {
+      "manager": "Billy",
+      "player": "Ollie Gordon II",
+      "points": 12.3,
+      "startWeek": 4,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Emmett Johnson",
+      "points": 16.1,
+      "startWeek": 3,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "Isaiah Likely",
+      "points": 3.5,
+      "startWeek": 5,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "Christian Watson",
+      "points": 14,
+      "startWeek": 5,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Quinshon Judkins",
+      "points": 7.1,
+      "startWeek": 5,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Deebo Samuel Sr.",
+      "points": 11.9,
+      "startWeek": 4,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Jared Goff",
+      "points": 16.82,
+      "startWeek": 4,
+      "newEpisode": false
+    },
+    {
+      "manager": "Tommy",
+      "player": "Tre Tucker",
+      "points": 2.9,
+      "startWeek": 6,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "Jordan Love",
+      "points": 9.62,
+      "startWeek": 5,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Malik Washington",
+      "points": 1.3,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Adam",
+      "player": "Chris Godwin Jr.",
+      "points": 4.9,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Adam",
+      "player": "DeMario Douglas",
+      "points": 2.5,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "Mike Washington Jr.",
+      "points": 1.9,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Tommy",
+      "player": "Germie Bernard",
+      "points": 6.8,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Jim",
+      "player": "Stefon Diggs",
+      "points": 8.1,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Tyrone Tracy Jr.",
+      "points": 0,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Tommy",
+      "player": "Antonio Williams",
+      "points": 4.38,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "Jaguars",
+      "points": 4,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Rachaad White",
+      "points": 1.6,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Adam",
+      "player": "Keenan Allen",
+      "points": 1.3,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Billy",
+      "player": "49ers",
+      "points": 14,
+      "startWeek": 7,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Ka'imi Fairbairn",
+      "points": 18,
+      "startWeek": 9,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "DK Metcalf",
+      "points": 10.1,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Jim",
+      "player": "Zach Charbonnet",
+      "points": 7,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Mike Gesicki",
+      "points": 1.6,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Texans",
+      "points": 2,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Evan McPherson",
+      "points": 7,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Tommy",
+      "player": "Makai Lemon",
+      "points": 12.6,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Rome Odunze",
+      "points": 23.7,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Tommy",
+      "player": "Ladd McConkey",
+      "points": 4.8,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Billy",
+      "player": "Buccaneers",
+      "points": 0,
+      "startWeek": 8,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "Cam Little",
+      "points": 15,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "Jonathon Brooks",
+      "points": 0,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nate",
+      "player": "Chris Boswell",
+      "points": 10,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nate",
+      "player": "Bills",
+      "points": 5,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nate",
+      "player": "Tyler Shough",
+      "points": 14.72,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Caleb Douglas",
+      "points": 5.9,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "C.J. Stroud",
+      "points": 26.54,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Rams",
+      "points": 11,
+      "startWeek": 10,
+      "newEpisode": false
+    },
+    {
+      "manager": "Chris",
+      "player": "Lions",
+      "points": 4,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Andrew",
+      "player": "Bengals",
+      "points": 8,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "Will Reichard",
+      "points": 4,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Max",
+      "player": "Broncos",
+      "points": 6,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nate",
+      "player": "Emari Demercado",
+      "points": 0,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nate",
+      "player": "Seth McGowan",
+      "points": 0,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Jim",
+      "player": "Carnell Tate",
+      "points": 17.1,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Andrew",
+      "player": "Jason Myers",
+      "points": 6,
+      "startWeek": 12,
+      "newEpisode": false
+    },
+    {
+      "manager": "Jim",
+      "player": "Commanders",
+      "points": 20,
+      "startWeek": 12,
+      "newEpisode": false
+    },
+    {
+      "manager": "Nick",
+      "player": "T.J. Hockenson",
+      "points": 15.3,
+      "startWeek": 12,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Giants",
+      "points": 7,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Adam",
+      "player": "Bears",
+      "points": 2,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Adam",
+      "player": "Harrison Butker",
+      "points": 4,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Jim",
+      "player": "Chris Rodriguez Jr.",
+      "points": 21.8,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "Billy",
+      "player": "Wil Lutz",
+      "points": 4,
+      "startWeek": 11,
+      "newEpisode": false
+    },
+    {
+      "manager": "TomD",
+      "player": "Chig Okonkwo",
+      "points": 3.3,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Max",
+      "player": "Jakobi Meyers",
+      "points": 7.5,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Tommy",
+      "player": "Browns",
+      "points": 7,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Jim",
+      "player": "Dominic Zvada",
+      "points": 10,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Max",
+      "player": "Chimere Dike",
+      "points": 5.72,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Billy",
+      "player": "Samaje Perine",
+      "points": 6.4,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Nick",
+      "player": "Evan Engram",
+      "points": 0,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Andrew",
+      "player": "Geno Smith",
+      "points": 15.02,
+      "startWeek": 12,
+      "newEpisode": true
+    },
+    {
+      "manager": "Adam",
+      "player": "Patrick Mahomes",
+      "points": 7.16,
+      "startWeek": 2,
+      "newEpisode": false
+    },
+    {
+      "manager": "Andrew",
+      "player": "Dalton Kincaid",
+      "points": 1.8,
+      "startWeek": 2,
+      "newEpisode": false
+    }
+  ],
+  "newAcquisitions": [
+    {
+      "team": "The Mustache riders",
+      "manager": "TomD",
+      "type": "ADD_DROP",
+      "timestamp": "Dec 2, 5:39 am",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Tyler Allgeier",
+          "nflTeam": "ARI",
+          "pos": "RB",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [],
+      "players": [
+        {
+          "name": "Tyler Allgeier",
+          "nflTeam": "ARI",
+          "pos": "RB",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "add": "Tyler Allgeier",
+      "drop": "",
+      "faab": 0,
+      "time": "Dec 2, 5:39 am",
+      "addKey": "tylerallgeier",
+      "dropKey": "",
+      "transactionAt": 1796189940000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Moose Knuckles",
+      "manager": "Jim",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 0,
+      "added": [
+        {
+          "name": "Tyler Bass",
+          "nflTeam": "BUF",
+          "pos": "K",
+          "status": "",
+          "action": "$0 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Dominic Zvada",
+          "nflTeam": "NYG",
+          "pos": "K",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Tyler Bass",
+          "nflTeam": "BUF",
+          "pos": "K",
+          "status": "",
+          "action": "$0 Waiver"
+        },
+        {
+          "name": "Dominic Zvada",
+          "nflTeam": "NYG",
+          "pos": "K",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Tyler Bass",
+      "drop": "Dominic Zvada",
+      "faab": 0,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "tylerbass",
+      "dropKey": "dominiczvada",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Moose Knuckles",
+      "manager": "Jim",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 0,
+      "added": [
+        {
+          "name": "Steelers",
+          "nflTeam": "PIT",
+          "pos": "DEF",
+          "status": "",
+          "action": "$0 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Commanders",
+          "nflTeam": "WAS",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Steelers",
+          "nflTeam": "PIT",
+          "pos": "DEF",
+          "status": "",
+          "action": "$0 Waiver"
+        },
+        {
+          "name": "Commanders",
+          "nflTeam": "WAS",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Steelers",
+      "drop": "Commanders",
+      "faab": 0,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "def:PIT",
+      "dropKey": "def:WAS",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 0,
+      "added": [
+        {
+          "name": "Jake Bates",
+          "nflTeam": "DET",
+          "pos": "K",
+          "status": "",
+          "action": "$0 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brandon Aubrey",
+          "nflTeam": "DAL",
+          "pos": "K",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Jake Bates",
+          "nflTeam": "DET",
+          "pos": "K",
+          "status": "",
+          "action": "$0 Waiver"
+        },
+        {
+          "name": "Brandon Aubrey",
+          "nflTeam": "DAL",
+          "pos": "K",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Jake Bates",
+      "drop": "Brandon Aubrey",
+      "faab": 0,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "jakebates",
+      "dropKey": "brandonaubrey",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 7,
+      "added": [
+        {
+          "name": "Eagles",
+          "nflTeam": "PHI",
+          "pos": "DEF",
+          "status": "",
+          "action": "$7 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Browns",
+          "nflTeam": "CLE",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Eagles",
+          "nflTeam": "PHI",
+          "pos": "DEF",
+          "status": "",
+          "action": "$7 Waiver"
+        },
+        {
+          "name": "Browns",
+          "nflTeam": "CLE",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Eagles",
+      "drop": "Browns",
+      "faab": 7,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "def:PHI",
+      "dropKey": "def:CLE",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 12,
+      "added": [
+        {
+          "name": "Jacory Croskey-Merritt",
+          "nflTeam": "WAS",
+          "pos": "RB",
+          "status": "",
+          "action": "$12 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Antonio Williams",
+          "nflTeam": "WAS",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Jacory Croskey-Merritt",
+          "nflTeam": "WAS",
+          "pos": "RB",
+          "status": "",
+          "action": "$12 Waiver"
+        },
+        {
+          "name": "Antonio Williams",
+          "nflTeam": "WAS",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Jacory Croskey-Merritt",
+      "drop": "Antonio Williams",
+      "faab": 12,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "jacorycroskeymerritt",
+      "dropKey": "antoniowilliams",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Mustache riders",
+      "manager": "TomD",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 2,
+      "added": [
+        {
+          "name": "Josh Cameron",
+          "nflTeam": "JAX",
+          "pos": "WR",
+          "status": "",
+          "action": "$2 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Woody Marks",
+          "nflTeam": "HOU",
+          "pos": "RB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Josh Cameron",
+          "nflTeam": "JAX",
+          "pos": "WR",
+          "status": "",
+          "action": "$2 Waiver"
+        },
+        {
+          "name": "Woody Marks",
+          "nflTeam": "HOU",
+          "pos": "RB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Josh Cameron",
+      "drop": "Woody Marks",
+      "faab": 2,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "joshcameron",
+      "dropKey": "woodymarks",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Mustache riders",
+      "manager": "TomD",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 3,
+      "added": [
+        {
+          "name": "Malachi Fields",
+          "nflTeam": "NYG",
+          "pos": "WR",
+          "status": "",
+          "action": "$3 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Caleb Douglas",
+          "nflTeam": "MIA",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Malachi Fields",
+          "nflTeam": "NYG",
+          "pos": "WR",
+          "status": "",
+          "action": "$3 Waiver"
+        },
+        {
+          "name": "Caleb Douglas",
+          "nflTeam": "MIA",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Malachi Fields",
+      "drop": "Caleb Douglas",
+      "faab": 3,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "malachifields",
+      "dropKey": "calebdouglas",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Criterus",
+      "manager": "Chris",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 2,
+      "added": [
+        {
+          "name": "Sam Darnold",
+          "nflTeam": "SEA",
+          "pos": "QB",
+          "status": "",
+          "action": "$2 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Malik Washington",
+          "nflTeam": "MIA",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Sam Darnold",
+          "nflTeam": "SEA",
+          "pos": "QB",
+          "status": "",
+          "action": "$2 Waiver"
+        },
+        {
+          "name": "Malik Washington",
+          "nflTeam": "MIA",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Sam Darnold",
+      "drop": "Malik Washington",
+      "faab": 2,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "samdarnold",
+      "dropKey": "malikwashington",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Predacious Fungi",
+      "manager": "Max",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 3,
+      "added": [
+        {
+          "name": "Jalen Coker",
+          "nflTeam": "CAR",
+          "pos": "WR",
+          "status": "",
+          "action": "$3 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chimere Dike",
+          "nflTeam": "TEN",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Jalen Coker",
+          "nflTeam": "CAR",
+          "pos": "WR",
+          "status": "",
+          "action": "$3 Waiver"
+        },
+        {
+          "name": "Chimere Dike",
+          "nflTeam": "TEN",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Jalen Coker",
+      "drop": "Chimere Dike",
+      "faab": 3,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "jalencoker",
+      "dropKey": "chimeredike",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "TDs In Your Face",
+      "manager": "Nick",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 7,
+      "added": [
+        {
+          "name": "Packers",
+          "nflTeam": "GB",
+          "pos": "DEF",
+          "status": "",
+          "action": "$7 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jaguars",
+          "nflTeam": "JAX",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Packers",
+          "nflTeam": "GB",
+          "pos": "DEF",
+          "status": "",
+          "action": "$7 Waiver"
+        },
+        {
+          "name": "Jaguars",
+          "nflTeam": "JAX",
+          "pos": "DEF",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Packers",
+      "drop": "Jaguars",
+      "faab": 7,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "def:GB",
+      "dropKey": "def:JAX",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Eviscerators",
+      "manager": "Andrew",
+      "type": "WAIVER",
+      "timestamp": "Dec 2, 1:01 am",
+      "faabSpent": 9,
+      "added": [
+        {
+          "name": "Cam Ward",
+          "nflTeam": "TEN",
+          "pos": "QB",
+          "status": "",
+          "action": "$9 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Geno Smith",
+          "nflTeam": "NYJ",
+          "pos": "QB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Cam Ward",
+          "nflTeam": "TEN",
+          "pos": "QB",
+          "status": "",
+          "action": "$9 Waiver"
+        },
+        {
+          "name": "Geno Smith",
+          "nflTeam": "NYJ",
+          "pos": "QB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Cam Ward",
+      "drop": "Geno Smith",
+      "faab": 9,
+      "time": "Dec 2, 1:01 am",
+      "addKey": "camward",
+      "dropKey": "genosmith",
+      "transactionAt": 1796173260000,
+      "transactionWeek": 13,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 13,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 0,
+      "weekScores": [],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Mustache riders",
+      "manager": "TomD",
+      "type": "WAIVER",
+      "timestamp": "Nov 28, 12:57 am",
+      "faabSpent": 0,
+      "added": [
+        {
+          "name": "Chig Okonkwo",
+          "nflTeam": "WAS",
+          "pos": "TE",
+          "status": "",
+          "action": "$0 Waiver"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brenton Strange",
+          "nflTeam": "JAX",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Chig Okonkwo",
+          "nflTeam": "WAS",
+          "pos": "TE",
+          "status": "",
+          "action": "$0 Waiver"
+        },
+        {
+          "name": "Brenton Strange",
+          "nflTeam": "JAX",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Chig Okonkwo",
+      "drop": "Brenton Strange",
+      "faab": 0,
+      "time": "Nov 28, 12:57 am",
+      "addKey": "chigokonkwo",
+      "dropKey": "brentonstrange",
+      "transactionAt": 1795827420000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 3.3,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 3.3
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Predacious Fungi",
+      "manager": "Max",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 27, 7:13 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Jakobi Meyers",
+          "nflTeam": "JAX",
+          "pos": "WR",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ted Hurst III",
+          "nflTeam": "TB",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Jakobi Meyers",
+          "nflTeam": "JAX",
+          "pos": "WR",
+          "status": "",
+          "action": "Free Agent"
+        },
+        {
+          "name": "Ted Hurst III",
+          "nflTeam": "TB",
+          "pos": "WR",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Jakobi Meyers",
+      "drop": "Ted Hurst III",
+      "faab": 0,
+      "time": "Nov 27, 7:13 pm",
+      "addKey": "jakobimeyers",
+      "dropKey": "tedhurstiii",
+      "transactionAt": 1795806780000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 7.5,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 7.5
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 27, 2:31 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Browns",
+          "nflTeam": "CLE",
+          "pos": "DEF",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [],
+      "players": [
+        {
+          "name": "Browns",
+          "nflTeam": "CLE",
+          "pos": "DEF",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "add": "Browns",
+      "drop": "",
+      "faab": 0,
+      "time": "Nov 27, 2:31 pm",
+      "addKey": "def:CLE",
+      "dropKey": "",
+      "transactionAt": 1795789860000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": 13,
+      "endWeek": 13,
+      "endReason": "Recorded drop",
+      "impact": 7,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 7
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Moose Knuckles",
+      "manager": "Jim",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 26, 4:08 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Dominic Zvada",
+          "nflTeam": "NYG",
+          "pos": "K",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [],
+      "players": [
+        {
+          "name": "Dominic Zvada",
+          "nflTeam": "NYG",
+          "pos": "K",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "add": "Dominic Zvada",
+      "drop": "",
+      "faab": 0,
+      "time": "Nov 26, 4:08 pm",
+      "addKey": "dominiczvada",
+      "dropKey": "",
+      "transactionAt": 1795709280000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": 13,
+      "endWeek": 13,
+      "endReason": "Recorded drop",
+      "impact": 10,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 10
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Predacious Fungi",
+      "manager": "Max",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 26, 8:41 am",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Chimere Dike",
+          "nflTeam": "TEN",
+          "pos": "WR",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Cam Ward",
+          "nflTeam": "TEN",
+          "pos": "QB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Chimere Dike",
+          "nflTeam": "TEN",
+          "pos": "WR",
+          "status": "",
+          "action": "Free Agent"
+        },
+        {
+          "name": "Cam Ward",
+          "nflTeam": "TEN",
+          "pos": "QB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Chimere Dike",
+      "drop": "Cam Ward",
+      "faab": 0,
+      "time": "Nov 26, 8:41 am",
+      "addKey": "chimeredike",
+      "dropKey": "camward",
+      "transactionAt": 1795682460000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": 13,
+      "endWeek": 13,
+      "endReason": "Recorded drop",
+      "impact": 5.72,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 5.72
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "Kareem all over your Hunt",
+      "manager": "Billy",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 25, 5:27 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Samaje Perine",
+          "nflTeam": "CIN",
+          "pos": "RB",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mark Andrews",
+          "nflTeam": "BAL",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Samaje Perine",
+          "nflTeam": "CIN",
+          "pos": "RB",
+          "status": "",
+          "action": "Free Agent"
+        },
+        {
+          "name": "Mark Andrews",
+          "nflTeam": "BAL",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Samaje Perine",
+      "drop": "Mark Andrews",
+      "faab": 0,
+      "time": "Nov 25, 5:27 pm",
+      "addKey": "samajeperine",
+      "dropKey": "markandrews",
+      "transactionAt": 1795627620000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 6.4,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 6.4
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "TDs In Your Face",
+      "manager": "Nick",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 25, 4:55 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Evan Engram",
+          "nflTeam": "DEN",
+          "pos": "TE",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chig Okonkwo",
+          "nflTeam": "WAS",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Evan Engram",
+          "nflTeam": "DEN",
+          "pos": "TE",
+          "status": "",
+          "action": "Free Agent"
+        },
+        {
+          "name": "Chig Okonkwo",
+          "nflTeam": "WAS",
+          "pos": "TE",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Evan Engram",
+      "drop": "Chig Okonkwo",
+      "faab": 0,
+      "time": "Nov 25, 4:55 pm",
+      "addKey": "evanengram",
+      "dropKey": "chigokonkwo",
+      "transactionAt": 1795625700000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": null,
+      "endWeek": null,
+      "endReason": null,
+      "impact": 0,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 0
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    },
+    {
+      "team": "The Eviscerators",
+      "manager": "Andrew",
+      "type": "ADD_DROP",
+      "timestamp": "Nov 25, 4:07 pm",
+      "faabSpent": null,
+      "added": [
+        {
+          "name": "Geno Smith",
+          "nflTeam": "NYJ",
+          "pos": "QB",
+          "status": "",
+          "action": "Free Agent"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tyler Allgeier",
+          "nflTeam": "ARI",
+          "pos": "RB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "players": [
+        {
+          "name": "Geno Smith",
+          "nflTeam": "NYJ",
+          "pos": "QB",
+          "status": "",
+          "action": "Free Agent"
+        },
+        {
+          "name": "Tyler Allgeier",
+          "nflTeam": "ARI",
+          "pos": "RB",
+          "status": "",
+          "action": "To Waivers"
+        }
+      ],
+      "add": "Geno Smith",
+      "drop": "Tyler Allgeier",
+      "faab": 0,
+      "time": "Nov 25, 4:07 pm",
+      "addKey": "genosmith",
+      "dropKey": "tylerallgeier",
+      "transactionAt": 1795622820000,
+      "transactionWeek": 12,
+      "firstTargetWeek": 13,
+      "firstCompletedWeek": 12,
+      "capturedAt": "2026-12-02T16:05:19.872Z",
+      "firstSeenBasis": "Saved collector snapshot",
+      "startWeek": 12,
+      "dropWeek": 13,
+      "endWeek": 13,
+      "endReason": "Recorded drop",
+      "impact": 15.02,
+      "weeksScored": 1,
+      "weekScores": [
+        {
+          "week": 12,
+          "points": 15.02
+        }
+      ],
+      "uncreditedWeekScores": [],
+      "unscoredOwnedWeeks": [],
+      "coverageNotes": [],
+      "timingBasis": "Dated transaction and completed-lineup ownership",
+      "reassignedWeekScores": []
+    }
+  ],
+  "errors": []
+}

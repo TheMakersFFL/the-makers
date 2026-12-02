@@ -1,0 +1,33 @@
+THE MAKERS 2026 WEEK 13 — PHASE 2 FACTUAL INTEGRATION QA
+
+Status: PASS. 996/996 checks passed; 0 failures.
+Source SHA256: f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29
+Published baseline: a90de76f449f9ae04aeb9d50f276a261ea7b8538
+
+All five factual chunks reconstruct the audited normalized source exactly. All seven new factual/preservation modules parse; raw captures, account text and private source URLs are excluded.
+Runtime: 60 finals, 318 historical games, 378 games overall, 281 transactions, $440 remaining FAAB, and 100 available players (92 free agents / 8 waivers).
+Current rosters: 156 players, 86 occupied starters and four real empty slots (Nate QB; Tommy FLEX/K/DEF). All 13 bench/IR BYE players retain null actuals and projections. All player identities, positions, injury flags, opponents and numeric fields match the normalized source.
+Completed Week 12: 156 players and all 90 starter scores reconcile to the five final results. All ten new lineup autopsies use the official scores.
+Preserved: all 55 earlier finals, 318 historical games, 12 prior imports, 12 prior forecast locks, 33 model/editorial/stock properties, articles and quotes for Weeks 1–11, and the original Week 12 preview.
+All 110 prior lineup receipts and all previously credited weeks of 215 earlier acquisitions are unchanged. Twenty new acquisitions produce 235 acquisition receipts; the new transaction window contributes $45 in waiver spending.
+Jim, Billy and TomD retain source-confirmed playoff clinches. Billy and El Rubio remain separate histories. All 25 previously corrected Week 11 BYE rows still have null actuals and projections.
+The Week 13 forecast receipt remains unlocked and the preview is explicitly provisional. Week 12 remains the current model until Phase 3.
+Reapplying the factual synchronizer plus historical restoration/consistency produces identical data and analytics. The weekly loader, History, Head-to-Head and Trophy Case chains agree and raise no script warnings.
+
+Scope: static parsing and independent Node VM runtime verification. Browser layout and interaction testing are separate. No repository files were modified by this audit.
+
+INDEPENDENT ANALYTICS AUDIT
+33/33 preservation, acquisition and legal-lineup checks passed. All 215 old
+acquisition episodes retain original identities, prior credited/withheld/unscored
+weeks and closed boundaries. Twenty new episodes produce 235 total. Acquisition
+production increases 4,220.18 to 4,748.58, entirely from 528.40 verified Week 12
+points, including 54.94 from newly captured Week 12 episodes. Week 13 additions
+receive zero actual points. All ten legal lineup maxima reproduce independently;
+none of the five losses could reverse against the opponent's actual score.
+
+ROOT INTEGRATION
+16/16 checks passed: exact normalized reconstruction, all old imports/locks,
+articles/guarded properties/archive, current source clinches, empty/bye metadata,
+no current actual points, and preserved Week 12 model/provisional Week 13 state.
+Only four existing dependency-chain files changed; old names/order/cache values
+are preserved. Seven new factual/preservation modules parse.
