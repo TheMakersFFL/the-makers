@@ -1,0 +1,256 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_SOURCE_CORRECTIONS",
+  "rawValidationOK": true,
+  "normalizedValidationOK": true,
+  "unresolvedBlockers": [],
+  "sourceSha256": "f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29",
+  "rawRosterRowsVerified": 312,
+  "normalRosterMetricRowsVerified": 299,
+  "compactByeRowsReconciled": 13,
+  "availableRowsVerified": 100,
+  "transactionRowsVerified": 25,
+  "summary": {
+    "standings": 10,
+    "totalWins": 60,
+    "totalLosses": 60,
+    "totalPF": 12817.16,
+    "totalPA": 12817.16,
+    "remainingFAAB": 440,
+    "priorRemainingFAAB": 485,
+    "capturedTransactions": 25,
+    "uniqueTransactions": 25,
+    "overlapWithPreviousCapture": 2,
+    "newTransactions": 23,
+    "expectedSeasonTransactionsAfterImport": 281,
+    "waiverSpendCaptured": 45.0,
+    "newWaiverSpend": 45,
+    "completedPlayers": 156,
+    "currentPlayers": 156,
+    "completedByePlayers": 0,
+    "currentByePlayers": 13,
+    "currentByeStarters": 0,
+    "currentEmptySlots": 4,
+    "phantomCompletedByePointsRemoved": 0,
+    "completedStarterScores": 90,
+    "currentStarterProjections": 86,
+    "currentStarterInjuryFlags": [
+      {
+        "name": "Christian Watson",
+        "pos": "WR",
+        "slot": "WR",
+        "status": "Q",
+        "started": true,
+        "projected": 13.71,
+        "bye": 11,
+        "team": "TDs In Your Face",
+        "manager": "Nick"
+      },
+      {
+        "name": "Tee Higgins",
+        "pos": "WR",
+        "slot": "WR",
+        "status": "Q",
+        "started": true,
+        "projected": 11.47,
+        "bye": 6,
+        "team": "Predacious Fungi",
+        "manager": "Max"
+      },
+      {
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "slot": "W/R/T",
+        "status": "Q",
+        "started": true,
+        "projected": 12.03,
+        "bye": 11,
+        "team": "Revenge of the period bloods",
+        "manager": "Nate"
+      },
+      {
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "slot": "QB",
+        "status": "Q",
+        "started": true,
+        "projected": 20.6,
+        "bye": 8,
+        "team": "The Eviscerators",
+        "manager": "Andrew"
+      },
+      {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "slot": "RB",
+        "status": "Q",
+        "started": true,
+        "projected": 9.69,
+        "bye": 10,
+        "team": "Pump and Go",
+        "manager": "Tommy"
+      },
+      {
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "slot": "WR",
+        "status": "Q",
+        "started": true,
+        "projected": 13.13,
+        "bye": 10,
+        "team": "Pump and Go",
+        "manager": "Tommy"
+      }
+    ],
+    "available": 100,
+    "positions": {
+      "QB": 15,
+      "RB": 25,
+      "WR": 25,
+      "TE": 15,
+      "K": 10,
+      "DEF": 10
+    },
+    "freeAgents": 92,
+    "waivers": 8,
+    "numericRowsVerified": 100,
+    "restoredGamesPlayed": 85,
+    "clearedUnverifiedSeasonRank": 100,
+    "uniqueAvailableIdentities": 100,
+    "ownershipOverlap": 0
+  },
+  "baselineReconciliation": {
+    "status": "PASS",
+    "baselineCommit": "a90de76f449f9ae04aeb9d50f276a261ea7b8538",
+    "priorNormalizedWeek": 12,
+    "allTenStandingsReconstructed": true,
+    "week12FinalsReconciled": 5,
+    "week13ProjectionsReconciled": 5,
+    "priorRemainingFAAB": 485,
+    "remainingFAAB": 440,
+    "newFAABSpend": 45,
+    "publishedRuntime": {
+      "snapshotSha256": "2405ac732b2e0ca7a39f7ea27d5d827f789b50ee7de7bb7576e06cee319cf3ec",
+      "baselineCommit": "a90de76f449f9ae04aeb9d50f276a261ea7b8538",
+      "priorFinals": 55,
+      "historicalGames": 318,
+      "priorTransactions": 258,
+      "expectedFinalsAfterImport": 60,
+      "expectedTransactionsAfterImport": 281,
+      "priorImports": 12,
+      "priorForecastLocks": 12,
+      "priorCorrectedByeRowsPreserved": 25,
+      "oldLineupReceipts": 110,
+      "oldAcquisitionReceipts": 215,
+      "week12ForecastGrading": {
+        "makers": 5,
+        "yahoo": 4,
+        "total": 5
+      },
+      "gradingRows": [
+        {
+          "teamA": "The Moose Knuckles",
+          "teamB": "Pump and Go",
+          "winner": "The Moose Knuckles",
+          "makersPick": "The Moose Knuckles",
+          "yahooPick": "The Moose Knuckles",
+          "makersCorrect": true,
+          "yahooCorrect": true
+        },
+        {
+          "teamA": "TDs In Your Face",
+          "teamB": "Revenge of the period bloods",
+          "winner": "TDs In Your Face",
+          "makersPick": "TDs In Your Face",
+          "yahooPick": "TDs In Your Face",
+          "makersCorrect": true,
+          "yahooCorrect": true
+        },
+        {
+          "teamA": "Predacious Fungi",
+          "teamB": "The Eviscerators",
+          "winner": "Predacious Fungi",
+          "makersPick": "Predacious Fungi",
+          "yahooPick": "Predacious Fungi",
+          "makersCorrect": true,
+          "yahooCorrect": true
+        },
+        {
+          "teamA": "Criterus",
+          "teamB": "Kareem all over your Hunt",
+          "winner": "Criterus",
+          "makersPick": "Criterus",
+          "yahooPick": "Kareem all over your Hunt",
+          "makersCorrect": true,
+          "yahooCorrect": false
+        },
+        {
+          "teamA": "The Mustache riders",
+          "teamB": "The A Gap",
+          "winner": "The Mustache riders",
+          "makersPick": "The Mustache riders",
+          "yahooPick": "The Mustache riders",
+          "makersCorrect": true,
+          "yahooCorrect": true
+        }
+      ]
+    }
+  },
+  "currentByeStarters": [],
+  "emptySlots": [
+    {
+      "layer": "rosters",
+      "team": "Revenge of the period bloods",
+      "manager": "Nate",
+      "slot": "QB",
+      "capture": 16,
+      "row": 275
+    },
+    {
+      "layer": "rosters",
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "slot": "W/R/T",
+      "capture": 19,
+      "row": 288
+    },
+    {
+      "layer": "rosters",
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "slot": "K",
+      "capture": 19,
+      "row": 299
+    },
+    {
+      "layer": "rosters",
+      "team": "Pump and Go",
+      "manager": "Tommy",
+      "slot": "DEF",
+      "capture": 19,
+      "row": 303
+    }
+  ],
+  "teamAliases": {
+    "The Moose Knuckles": "The Moose Knuckles",
+    "Bang Bang Choke Gang": "Kareem all over your Hunt",
+    "The Mustache riders": "The Mustache riders",
+    "Dem TDs": "TDs In Your Face",
+    "Predacious Fungi": "Predacious Fungi",
+    "The Eviscerators": "The Eviscerators",
+    "Nate’s destroyers…sometimes": "Revenge of the period bloods",
+    "Pump and Go": "Pump and Go",
+    "Criterus": "Criterus",
+    "The A Gap": "The A Gap"
+  },
+  "phase": 1,
+  "checkCount": 1843,
+  "failures": 0,
+  "baselineCommit": "a90de76f449f9ae04aeb9d50f276a261ea7b8538",
+  "baselineModelChecks": 29,
+  "rootChecks": {
+    "sourceHashAndOriginalValidationPreserved": true,
+    "noRawCaptureBodiesOrPrivateURLs": true,
+    "all266BaselineFilesUnchangedBeforeCheckpoint": true,
+    "fourDependencyChainsAudited": true
+  }
+}
