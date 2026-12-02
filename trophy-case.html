@@ -20,4 +20,5 @@
 <script src="week12-editorial.js?v=makers-20261125-w12p5"></script>
 <script src="week13-history-preservation.js?v=makers-20261202-w13p2"></script>
 <script src="week13-phase2-consistency.js?v=makers-20261202-w13p2"></script>
+<script src="week13-models.js?v=makers-20261202-w13p3"></script>
 <script src="league-analytics.js?v=makers-20261125-w12p5"></script><script>(function(){const E=window.MAKERS_ENGINE;if(!E?.allGames)return;const counts={},career=Object.fromEntries((E.careerRecords?.()||[]).map(x=>[x.manager,x]));for(const g of E.allGames().filter(g=>String(g.round||'').toLowerCase()==='9th place')){const loser=Number(g.scoreA)<Number(g.scoreB)?g.managerA:g.managerB;counts[loser]=(counts[loser]||0)+1}const table=document.getElementById('trophy-ledger');if(!table)return;table.querySelectorAll('tbody tr').forEach(tr=>{const cells=tr.children,manager=cells[0]?.textContent.trim(),r=career[manager];if(cells[4])cells[4].textContent=String(counts[manager]||0);if(cells[5]&&r)cells[5].textContent=`${r.w}-${r.l}`})})();</script><script src="site.js?v=makers-20261125-w12p5"></script></body></html>

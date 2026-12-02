@@ -1,0 +1,752 @@
+{
+  "model": {
+    "phase": 3,
+    "status": "PASS",
+    "checksPassed": 34,
+    "checks": [
+      {
+        "name": "Source receipt and completed-week inputs match the authoritative normalized source",
+        "status": "PASS"
+      },
+      {
+        "name": "Original preseason numerical inputs and full historical data unchanged",
+        "status": "PASS"
+      },
+      {
+        "name": "All ten independent full-precision Power values equal the fresh original engine",
+        "status": "PASS"
+      },
+      {
+        "name": "All ten frozen Power values and ranks match independent calculations",
+        "status": "PASS"
+      },
+      {
+        "name": "Power movements and changes use the exact frozen Week 12 baseline",
+        "status": "PASS"
+      },
+      {
+        "name": "Independent numeric-array simulation matches fresh engine on every odds field",
+        "status": "PASS"
+      },
+      {
+        "name": "All seventy frozen numerical odds fields match both simulations",
+        "status": "PASS"
+      },
+      {
+        "name": "Exact 24,000-trial seed and ten remaining schedule games retained",
+        "status": "PASS"
+      },
+      {
+        "name": "Unrounded outcome totals reconcile exactly and displayed odds reconcile within rounding",
+        "status": "PASS",
+        "detail": {
+          "counts": {
+            "playoff": 144000,
+            "bye": 48000,
+            "title": 24000,
+            "toilet": 24000
+          },
+          "displayedPercentTotals": {
+            "playoff": 599.9,
+            "bye": 200,
+            "title": 99.8,
+            "toilet": 100.1
+          }
+        }
+      },
+      {
+        "name": "All ten SOS, streak and projected path values match actual remaining schedule and current model",
+        "status": "PASS"
+      },
+      {
+        "name": "All five forecasts use unchanged source projections and original formula",
+        "status": "PASS"
+      },
+      {
+        "name": "Forecast means use full precision with display rounding only",
+        "status": "PASS",
+        "detail": {
+          "meanYahoo": 99.656,
+          "leaguePpg": 106.80966666666669
+        }
+      },
+      {
+        "name": "All four empty slots and zero current BYE starters retained",
+        "status": "PASS"
+      },
+      {
+        "name": "Only source-marked Jim, Billy and TomD are flagged clinched",
+        "status": "PASS"
+      },
+      {
+        "name": "Adam alone is flagged eliminated with a schedule proof independent of model zero",
+        "status": "PASS"
+      },
+      {
+        "name": "Jim bye and Max playoff 100% estimates are not certified clinches",
+        "status": "PASS"
+      },
+      {
+        "name": "Nick need text reflects that a top-two bye is unreachable",
+        "status": "PASS"
+      },
+      {
+        "name": "Rank-based stock board reproduces all ten rows",
+        "status": "PASS"
+      },
+      {
+        "name": "Current model is Week 13, previous model is exact Week 12, pending state cleared",
+        "status": "PASS"
+      },
+      {
+        "name": "Current receipt is frozen at the source timestamp and equals all five model forecasts",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 13 model alone has an active lock flag",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 12 and season grading match original locks and final results",
+        "status": "PASS"
+      },
+      {
+        "name": "All historical weekly grading summaries and corrections remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Exactly sixty actual games graded; all five new Week 13 forecasts remain pending",
+        "status": "PASS"
+      },
+      {
+        "name": "All twelve historical forecast locks remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All 33 historical model/editorial/stock/grading properties remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All weekly archive objects through Week 12 remain exact to Phase 2",
+        "status": "PASS"
+      },
+      {
+        "name": "All Phase 2 factual runtime properties and source imports remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All 120 autopsies and 235 acquisition episodes remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Current engine Power and odds APIs use the new frozen model",
+        "status": "PASS"
+      },
+      {
+        "name": "Reapplying the exact frozen module is idempotent",
+        "status": "PASS"
+      },
+      {
+        "name": "Clean staged runtime has no warnings",
+        "status": "PASS",
+        "detail": []
+      },
+      {
+        "name": "A conflicting existing Week 13 lock is preserved without changing season state",
+        "status": "PASS"
+      },
+      {
+        "name": "The new module is inactive outside the verified Week 13 rollover",
+        "status": "PASS"
+      }
+    ],
+    "errors": [],
+    "modelSHA256": "ed3c8158e3515791622ba6559ecdca50ec56ac1644af8750701c1658436c8833",
+    "sourceSHA256": "f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29"
+  },
+  "source": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "Model identifies Week13 and12 completed weeks",
+        "passed": true
+      },
+      {
+        "check": "Model capture timestamp matches the audited source",
+        "passed": true
+      },
+      {
+        "check": "Model source filename and checksum match",
+        "passed": true
+      },
+      {
+        "check": "Source contract input: completedGames",
+        "passed": true,
+        "detail": {
+          "expected": 60,
+          "actual": 60
+        }
+      },
+      {
+        "check": "Source contract input: remainingGames",
+        "passed": true,
+        "detail": {
+          "expected": 10,
+          "actual": 10
+        }
+      },
+      {
+        "check": "Source contract input: simulationTrials",
+        "passed": true,
+        "detail": {
+          "expected": 24000,
+          "actual": 24000
+        }
+      },
+      {
+        "check": "Source contract input: seed",
+        "passed": true,
+        "detail": {
+          "expected": 20260901,
+          "actual": 20260901
+        }
+      },
+      {
+        "check": "Source contract input: currentByeStarters",
+        "passed": true,
+        "detail": {
+          "expected": 0,
+          "actual": 0
+        }
+      },
+      {
+        "check": "Source contract input: currentEmptySlots",
+        "passed": true,
+        "detail": {
+          "expected": 4,
+          "actual": 4
+        }
+      },
+      {
+        "check": "League Yahoo projection mean is independently verified",
+        "passed": true
+      },
+      {
+        "check": "League points per game is independently verified",
+        "passed": true
+      },
+      {
+        "check": "Forecast inputs contain no current actual player scores",
+        "passed": true
+      },
+      {
+        "check": "Exactlyfive current forecasts are present",
+        "passed": true
+      },
+      {
+        "check": "Independent forecast arithmetic and Yahoo capture agree: The Moose Knuckles / Criterus",
+        "passed": true,
+        "detail": {
+          "expected": {
+            "teamA": "The Moose Knuckles",
+            "teamB": "Criterus",
+            "meA": 121.13,
+            "meB": 105.87,
+            "yahooA": 118.47,
+            "yahooB": 105.83
+          },
+          "actual": {
+            "teamA": "The Moose Knuckles",
+            "teamB": "Criterus",
+            "meA": 121.13,
+            "meB": 105.87,
+            "yahooA": 118.47,
+            "yahooB": 105.83
+          }
+        }
+      },
+      {
+        "check": "Independent forecast arithmetic and Yahoo capture agree: TDs In Your Face / Predacious Fungi",
+        "passed": true,
+        "detail": {
+          "expected": {
+            "teamA": "TDs In Your Face",
+            "teamB": "Predacious Fungi",
+            "meA": 117.79,
+            "meB": 107.5,
+            "yahooA": 118.43,
+            "yahooB": 109.62
+          },
+          "actual": {
+            "teamA": "TDs In Your Face",
+            "teamB": "Predacious Fungi",
+            "meA": 117.79,
+            "meB": 107.5,
+            "yahooA": 118.43,
+            "yahooB": 109.62
+          }
+        }
+      },
+      {
+        "check": "Independent forecast arithmetic and Yahoo capture agree: The Mustache riders / The Eviscerators",
+        "passed": true,
+        "detail": {
+          "expected": {
+            "teamA": "The Mustache riders",
+            "teamB": "The Eviscerators",
+            "meA": 101.21,
+            "meB": 106.04,
+            "yahooA": 101.55,
+            "yahooB": 106.18
+          },
+          "actual": {
+            "teamA": "The Mustache riders",
+            "teamB": "The Eviscerators",
+            "meA": 101.21,
+            "meB": 106.04,
+            "yahooA": 101.55,
+            "yahooB": 106.18
+          }
+        }
+      },
+      {
+        "check": "Independent forecast arithmetic and Yahoo capture agree: Revenge of the period bloods / Pump and Go",
+        "passed": true,
+        "detail": {
+          "expected": {
+            "teamA": "Revenge of the period bloods",
+            "teamB": "Pump and Go",
+            "meA": 82.64,
+            "meB": 79.9,
+            "yahooA": 81.12,
+            "yahooB": 79.48
+          },
+          "actual": {
+            "teamA": "Revenge of the period bloods",
+            "teamB": "Pump and Go",
+            "meA": 82.64,
+            "meB": 79.9,
+            "yahooA": 81.12,
+            "yahooB": 79.48
+          }
+        }
+      },
+      {
+        "check": "Independent forecast arithmetic and Yahoo capture agree: The A Gap / Kareem all over your Hunt",
+        "passed": true,
+        "detail": {
+          "expected": {
+            "teamA": "The A Gap",
+            "teamB": "Kareem all over your Hunt",
+            "meA": 70.31,
+            "meB": 104.17,
+            "yahooA": 70.67,
+            "yahooB": 105.21
+          },
+          "actual": {
+            "teamA": "The A Gap",
+            "teamB": "Kareem all over your Hunt",
+            "meA": 70.31,
+            "meB": 104.17,
+            "yahooA": 70.67,
+            "yahooB": 105.21
+          }
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / makers / correct",
+        "passed": true,
+        "detail": {
+          "expected": 5,
+          "actual": 5
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / makers / total",
+        "passed": true,
+        "detail": {
+          "expected": 5,
+          "actual": 5
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / makers / scoreMAE",
+        "passed": true,
+        "detail": {
+          "expected": 17.74,
+          "actual": 17.74
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / makers / marginMAE",
+        "passed": true,
+        "detail": {
+          "expected": 30.33,
+          "actual": 30.33
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / yahoo / correct",
+        "passed": true,
+        "detail": {
+          "expected": 4,
+          "actual": 4
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / yahoo / total",
+        "passed": true,
+        "detail": {
+          "expected": 5,
+          "actual": 5
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / yahoo / scoreMAE",
+        "passed": true,
+        "detail": {
+          "expected": 17.96,
+          "actual": 17.96
+        }
+      },
+      {
+        "check": "Original-lock grading: week12 / yahoo / marginMAE",
+        "passed": true,
+        "detail": {
+          "expected": 30.43,
+          "actual": 30.43
+        }
+      },
+      {
+        "check": "Original-lock grading: season / makers / correct",
+        "passed": true,
+        "detail": {
+          "expected": 42,
+          "actual": 42
+        }
+      },
+      {
+        "check": "Original-lock grading: season / makers / total",
+        "passed": true,
+        "detail": {
+          "expected": 60,
+          "actual": 60
+        }
+      },
+      {
+        "check": "Original-lock grading: season / makers / scoreMAE",
+        "passed": true,
+        "detail": {
+          "expected": 18.08,
+          "actual": 18.08
+        }
+      },
+      {
+        "check": "Original-lock grading: season / makers / marginMAE",
+        "passed": true,
+        "detail": {
+          "expected": 25.74,
+          "actual": 25.74
+        }
+      },
+      {
+        "check": "Original-lock grading: season / yahoo / correct",
+        "passed": true,
+        "detail": {
+          "expected": 40,
+          "actual": 40
+        }
+      },
+      {
+        "check": "Original-lock grading: season / yahoo / total",
+        "passed": true,
+        "detail": {
+          "expected": 60,
+          "actual": 60
+        }
+      },
+      {
+        "check": "Original-lock grading: season / yahoo / scoreMAE",
+        "passed": true,
+        "detail": {
+          "expected": 17.99,
+          "actual": 17.99
+        }
+      },
+      {
+        "check": "Original-lock grading: season / yahoo / marginMAE",
+        "passed": true,
+        "detail": {
+          "expected": 25.34,
+          "actual": 25.34
+        }
+      },
+      {
+        "check": "Alltwelve weekly grading rows are present",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 1",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 2",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 3",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 4",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 5",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 6",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 7",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 8",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 9",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 10",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 11",
+        "passed": true
+      },
+      {
+        "check": "Historical winner grading remains correct: Week 12",
+        "passed": true
+      },
+      {
+        "check": "Source-confirmed clinches are Jim Billy andTomD",
+        "passed": true
+      },
+      {
+        "check": "Adam elimination follows source standings and the Week13 schedule",
+        "passed": true
+      },
+      {
+        "check": "Model inputs explicitly identify only the three source clinches",
+        "passed": true
+      },
+      {
+        "check": "Model status objects cover all ten teams",
+        "passed": true
+      },
+      {
+        "check": "Model factual clinch labels exactly match the source",
+        "passed": true
+      },
+      {
+        "check": "Clinch labels include explicit source provenance",
+        "passed": true
+      },
+      {
+        "check": "Only Adam receives a mathematical elimination label",
+        "passed": true
+      },
+      {
+        "check": "Adam status explains the source-record and schedule proof",
+        "passed": true
+      },
+      {
+        "check": "Odds methodology distinguishes rounded estimates from formal certificates",
+        "passed": true,
+        "detail": "Unchanged deterministic Makers simulation: 24,000 trials, seed 20260901, official standings and points plus the ten remaining scheduled games in Weeks 13–14. Matchup strengths and simulated scores retain the established preseason model. Top six make playoffs, top two receive byes; bottom four enter the Toilet Bowl. Rounded 0.0% or 100.0% estimates are not formal elimination or clinch proofs."
+      },
+      {
+        "check": "Integrated runtime uses the staged Week13 model exactly",
+        "passed": true
+      },
+      {
+        "check": "Integrated model has the correct target and completed source weeks",
+        "passed": true
+      },
+      {
+        "check": "Week13 prediction receipt is locked and matches the verified forecasts",
+        "passed": true
+      },
+      {
+        "check": "Alltwelve original forecast locks remain identical",
+        "passed": true
+      },
+      {
+        "check": "Theprevious model is the original Week12 snapshot",
+        "passed": true
+      },
+      {
+        "check": "Phase3 clears pending status and labels the preview locked",
+        "passed": true
+      },
+      {
+        "check": "Power and odds aliases use the same staged model",
+        "passed": true
+      },
+      {
+        "check": "Onlythe three source-confirmed managers carry factual clinch flags",
+        "passed": true
+      },
+      {
+        "check": "Integrated loading raises no warnings",
+        "passed": true
+      },
+      {
+        "check": "Nick cannot reach a top-two bye under the preserved schedule",
+        "passed": true
+      },
+      {
+        "check": "Nick need copy reflects his playoff-position task and does not promise a bye chase",
+        "passed": true,
+        "detail": "Protect the current playoff position and build a cushion over the teams tied at 5–7."
+      }
+    ],
+    "sourceSHA256": "f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29",
+    "checksPassed": 67,
+    "total": 67
+  },
+  "integration": {
+    "phase": 3,
+    "status": "PASS",
+    "checksPassed": 29,
+    "checks": [
+      {
+        "name": "All historical data remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All original 12 locked forecast receipts remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All 33 original model, editorial, stock and grading properties remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Completed articles through Week 11 remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Original Week 12 preview remains exact in the preserved editorial receipt",
+        "status": "PASS"
+      },
+      {
+        "name": "All source imports remain exactly the Phase 2 values",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: results",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: recentTransactions",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: liveRosters",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: topAvailable",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: completedLineupsByWeek",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: liveMatchupProjections",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: liveScoring",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 facts unchanged: standings",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 derived receipts unchanged: lineupAutopsies",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 derived receipts unchanged: acquisitions",
+        "status": "PASS"
+      },
+      {
+        "name": "Phase 2 derived receipts unchanged: allGames",
+        "status": "PASS"
+      },
+      {
+        "name": "Model pointers, pending state and Week 13 lock are consistent",
+        "status": "PASS"
+      },
+      {
+        "name": "Only the current Week 13 model-lock flag is active",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 13 lock has exactly five forecasts",
+        "status": "PASS"
+      },
+      {
+        "name": "Nick need text does not claim a possible top-two bye",
+        "status": "PASS"
+      },
+      {
+        "name": "history.html produces identical complete D/Y data and analytics",
+        "status": "PASS"
+      },
+      {
+        "name": "history.html has no runtime warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "head-to-head.html produces identical complete D/Y data and analytics",
+        "status": "PASS"
+      },
+      {
+        "name": "head-to-head.html has no runtime warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "trophy-case.html produces identical complete D/Y data and analytics",
+        "status": "PASS"
+      },
+      {
+        "name": "trophy-case.html has no runtime warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "Main loader has no runtime warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "Attached source hash remains unchanged",
+        "status": "PASS"
+      }
+    ],
+    "modelSha256": "ed3c8158e3515791622ba6559ecdca50ec56ac1644af8750701c1658436c8833"
+  },
+  "recordsH2H": {
+    "status": "PASS",
+    "checksPassed": 120,
+    "receipt": "MAKERS_WEEK13_PHASE3_MODEL_QA.txt"
+  }
+}

@@ -1,0 +1,176 @@
+MAKERS WEEK 13 — PHASE 3 MODEL QA
+PASS: 34/34 checks
+
+Source: MAKERS_2026_W13_WEDNESDAY.json
+Captured: 2026-12-02T16:05:19.872Z (December 2, 2026, 8:05 a.m. Pacific)
+Source SHA-256: f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29
+Model module SHA-256: ed3c8158e3515791622ba6559ecdca50ec56ac1644af8750701c1658436c8833
+
+METHOD PRESERVATION
+24,000 trials, seed 20260901; original preseason strengths, probability formula, score formula and RNG draw order unchanged. The independent array simulation and fresh original engine agree on all 70 numerical odds fields. All ten Power values, remaining SOS values and rank-based stock entries reproduce. All five Makers forecasts reproduce from captured Yahoo projections with the original formula.
+
+GRADING ORIGINAL LOCKS
+Week 12: Makers 5–0; Yahoo 4–1. Season through Week 12: Makers 42–18; Yahoo 40–20.
+Season score MAE: Makers 18.08, Yahoo 17.99. Season margin MAE: Makers 25.74, Yahoo 25.34.
+All twelve prior forecast locks are unchanged. Sixty completed games are graded; five Week 13 forecasts remain pending.
+
+FORMAL STATUS
+Jim, Billy and TomD are playoff-clinched only because of explicit Yahoo source markers. Adam is mathematically eliminated: Adam can finish no better than 5–9. Jim, Billy, TomD, Max and Nick already have at least six wins. Nate and Tommy each have five wins and meet in Week 13, so the winner reaches at least six; if that game ties, both have at least 5.5 win-equivalents. At least six other teams therefore finish ahead of Adam regardless of points-for tiebreakers.
+All 1,024 decisive-outcome scenarios and 59,049 scenarios allowing ties independently confirm at least six teams strictly ahead. Jim’s 100.0% bye estimate and Max’s 100.0% playoff estimate are not certified clinches.
+
+CAPTURED LINEUPS
+Four genuine vacancies remain: Nate QB; Tommy W/R/T, K and DEF. No replacement player or projection is invented. No current BYE starters; the 13 BYE bench/IR players keep null projections.
+
+PRESERVATION
+All 33 prior historical properties, 12 old locks, weekly pages through Week 12, factual source data, 120 lineup autopsies and 235 acquisition episodes remain unchanged by model finalization. The model is idempotent, rejects conflicting prior locks, and remains inactive outside the correct week. No runtime warnings.
+
+CHECKS
+PASS — Source receipt and completed-week inputs match the authoritative normalized source
+PASS — Original preseason numerical inputs and full historical data unchanged
+PASS — All ten independent full-precision Power values equal the fresh original engine
+PASS — All ten frozen Power values and ranks match independent calculations
+PASS — Power movements and changes use the exact frozen Week 12 baseline
+PASS — Independent numeric-array simulation matches fresh engine on every odds field
+PASS — All seventy frozen numerical odds fields match both simulations
+PASS — Exact 24,000-trial seed and ten remaining schedule games retained
+PASS — Unrounded outcome totals reconcile exactly and displayed odds reconcile within rounding
+PASS — All ten SOS, streak and projected path values match actual remaining schedule and current model
+PASS — All five forecasts use unchanged source projections and original formula
+PASS — Forecast means use full precision with display rounding only
+PASS — All four empty slots and zero current BYE starters retained
+PASS — Only source-marked Jim, Billy and TomD are flagged clinched
+PASS — Adam alone is flagged eliminated with a schedule proof independent of model zero
+PASS — Jim bye and Max playoff 100% estimates are not certified clinches
+PASS — Nick need text reflects that a top-two bye is unreachable
+PASS — Rank-based stock board reproduces all ten rows
+PASS — Current model is Week 13, previous model is exact Week 12, pending state cleared
+PASS — Current receipt is frozen at the source timestamp and equals all five model forecasts
+PASS — Week 13 model alone has an active lock flag
+PASS — Week 12 and season grading match original locks and final results
+PASS — All historical weekly grading summaries and corrections remain exact
+PASS — Exactly sixty actual games graded; all five new Week 13 forecasts remain pending
+PASS — All twelve historical forecast locks remain exact
+PASS — All 33 historical model/editorial/stock/grading properties remain exact
+PASS — All weekly archive objects through Week 12 remain exact to Phase 2
+PASS — All Phase 2 factual runtime properties and source imports remain exact
+PASS — All 120 autopsies and 235 acquisition episodes remain exact
+PASS — Current engine Power and odds APIs use the new frozen model
+PASS — Reapplying the exact frozen module is idempotent
+PASS — Clean staged runtime has no warnings
+PASS — A conflicting existing Week 13 lock is preserved without changing season state
+PASS — The new module is inactive outside the verified Week 13 rollover
+
+THE MAKERS 2026 WEEK 13 — PHASE 3 INDEPENDENT ARITHMETIC AND SOURCE CONTRACT QA
+
+Status: PASS. 67/67 checks passed; 0 failures.
+Source SHA256: f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29
+
+All five Makers forecasts independently reproduce the unchanged published formula using captured Week 13 Yahoo projections, cumulative points through Week 12 and the frozen preseason rank adjustment. No Week 13 actual scores or invented replacement points enter the forecasts.
+Yahoo league projection mean: 99.656. League points per game through Week 12: 106.8096667. Captured roster gaps remain part of the forecast inputs.
+Week 12 grading against original pregame locks: Makers 5–0, Yahoo 4–1; score MAE 17.74 / 17.96 and margin MAE 30.33 / 30.43.
+Season grading through Week 12: Makers 42–18, Yahoo 40–20; score MAE 18.08 / 17.99 and margin MAE 25.74 / 25.34.
+Jim, Billy and TomD are source-confirmed playoff clinches. A rounded simulation estimate does not establish a clinch or elimination.
+Adam elimination proof: his best final record is 5–9; five teams already have at least six wins, and the Nate/Tommy Week 13 game guarantees another six-win team under the established model. This conclusion comes from standings and schedule, without using rounded odds.
+Nick cannot reach a top-two bye: he can finish with at most eight wins, Jim already has nine, and the Week 14 Billy/TomD game supplies another team ahead of Nick. His corrected need text focuses on protecting playoff position and building a cushion over the teams tied at 5–7; no numerical model values changed.
+The integrated Week 13 forecast is locked, pending status is cleared, and the model/power/odds references agree. All twelve earlier forecast locks remain identical.
+
+VERIFIED WEEK 13 FORECASTS
+Jim 121.13 — Chris 105.87; Yahoo 118.47 — 105.83
+Nick 117.79 — Max 107.50; Yahoo 118.43 — 109.62
+TomD 101.21 — Andrew 106.04; Yahoo 101.55 — 106.18
+Nate 82.64 — Tommy 79.90; Yahoo 81.12 — 79.48
+Adam 70.31 — Billy 104.17; Yahoo 70.67 — 105.21
+
+Scope: Phase 1/2 evidence reused; no duplicate simulation trials, browser claims or repository edits.
+
+THE MAKERS — WEEK 13 PHASE 3 RECORDS / H2H FACTUAL QA
+
+PASS — 120 independent checks. Read-only audit; no articles drafted.
+Scope: 318 unchanged historical games plus 60 2026 finals = 378 unique games.
+Source: December 2, 2026 at 8:05 a.m. Pacific. Statistical archive begins 2022.
+
+RECORD BOOK
+High score: 187.86, TomD, 2026 Week 1 — unchanged.
+Low score: 42.98, Billy, 2025 Week 4 — unchanged.
+Largest margin: 100.56, Tommy / TomD, 2025 Week 14 — unchanged.
+Combined score: 303.87, Nate / Nick, 2022 Week 5 — unchanged.
+No league-wide score, low-score, margin, combined-score, closest-game or regular-season streak record was newly set or tied in Week 12.
+Longest regular-season runs remain Tommy W10 (2023 Week 14–2024 Week 9) and Chris L9 (2024 Week 8–2025 Week 2).
+Max extends his existing career-moves lead from 300 to 303.
+Personal archive high: Jim 158.44, above 147.14 (2025 Week 6).
+Personal regular-season high only: Chris 136.44, above 126.91 (2022 Week 8); his all-stage high remains 145.74.
+
+STANDINGS / STREAKS
+All ten seeds remain in their previous order. Jim, Billy and TomD have explicit source playoff-clinch flags. No model-rounded clinch or elimination claim is made.
+1. Jim: 8-3 → 9-3; W5; PF 1515.38.
+2. Billy: 8-3 → 8-4; L1; PF 1321.58.
+3. TomD: 7-4 → 8-4; W4; PF 1311.24.
+4. Max: 6-5 → 7-5; W2; PF 1338.62.
+5. Nick: 5-6 → 6-6; W1; PF 1465.72.
+6. Andrew: 5-6 → 5-7; L2; PF 1240.92.
+7. Nate: 5-6 → 5-7; L4; PF 1219.32.
+8. Tommy: 5-6 → 5-7; L4; PF 1121.32.
+9. Chris: 3-8 → 4-8; W1; PF 1225.62.
+10. Adam: 3-8 → 3-9; L1; PF 1057.44.
+Billy leads TomD by 10.34 PF at 8–4. Andrew leads Nate by 21.60 PF and Tommy by 119.60 PF in the 5–7 group.
+
+2026 ALL-PLAY — 12 WEEKS / 108 COMPARISONS PER TEAM
+Jim: 91-17; 84.3%; weekly highs 5; actual 9-3; schedule luck -1.11 wins.
+Nick: 68-40; 63.0%; weekly highs 2; actual 6-6; schedule luck -1.56 wins.
+Billy: 65-43; 60.2%; weekly highs 3; actual 8-4; schedule luck +0.78 wins.
+Max: 58-50; 53.7%; weekly highs 0; actual 7-5; schedule luck +0.56 wins.
+TomD: 54-54; 50.0%; weekly highs 1; actual 8-4; schedule luck +2.00 wins.
+Andrew: 51-57; 47.2%; weekly highs 1; actual 5-7; schedule luck -0.67 wins.
+Nate: 46-62; 42.6%; weekly highs 0; actual 5-7; schedule luck -0.11 wins.
+Chris: 39-69; 36.1%; weekly highs 0; actual 4-8; schedule luck -0.33 wins.
+Tommy: 39-69; 36.1%; weekly highs 0; actual 5-7; schedule luck +0.67 wins.
+Adam: 29-79; 26.9%; weekly highs 0; actual 3-9; schedule luck -0.22 wins.
+These figures are 2026-only. Lifetime analytics have a different denominator.
+
+WEEK 13 RIVALRY RECEIPTS — ALL ARCHIVED STAGES
+TomD vs Andrew: 1-7 overall; 1-5 regular season, 0-2 postseason; Andrew W5.
+  Latest: 2026 Week 4, TomD 125.68–128.00 Andrew. Largest archived margin: 54.26 (2024 5th Place).
+Jim vs Chris: 2-4 overall; 2-4 regular season, 0-0 postseason; Chris W2.
+  Latest: 2026 Week 4, Jim 90.10–117.32 Chris. Largest archived margin: 27.22 (2026 Week 4).
+Nick vs Max: 2-5 overall; 2-4 regular season, 0-1 postseason; Nick W1.
+  Latest: 2026 Week 4, Nick 132.92–104.54 Max. Largest archived margin: 71.02 (2025 Week 7).
+Adam vs Billy: 1-2 overall; 1-2 regular season, 0-0 postseason; Billy W1.
+  Latest: 2026 Week 4, Adam 92.90–141.78 Billy. Largest archived margin: 48.88 (2026 Week 4).
+Tommy vs Nate: 7-2 overall; 6-2 regular season, 1-0 postseason; Tommy W6.
+  Latest: 2026 Week 4, Tommy 70.92–60.34 Nate. Largest archived margin: 52.25 (2023 Week 9).
+
+CURRENT ROSTER OPTIONS — FACT INVENTORY ONLY
+Four explicit empty slots: Nate QB; Tommy FLEX, K and DEF. All 13 bye players are on the bench or IR; none occupies a starting slot.
+Jim ($28 FAAB): Derrick Henry is on the bench for his bye; no empty slots or flagged starters.
+  Captured own players: Zach Charbonnet RB 13.70; Javonte Williams RB 11.44; Carnell Tate W/R/T 10.86; Bhayshul Tuten BN 12.19 Q.
+Nick ($34 FAAB): Christian Watson is a questionable starter; Joe Burrow and Kyren Williams are questionable on the bench.
+  Captured own players: Christian Watson WR 13.71 Q; Jaylen Waddle BN 8.70; Jordan Love QB 20.89; Joe Burrow BN 22.36 Q; Kyren Williams BN 10.33 Q.
+Max ($36 FAAB): Tee Higgins is a questionable starter and Garrett Wilson is on the bench for his bye.
+  Captured own players: Tee Higgins WR 11.47 Q; Garrett Wilson BN null / bye; Jalen Coker BN 9.62; Jakobi Meyers BN 9.45.
+Chris ($54 FAAB): Jonathan Taylor is on the bench for his bye; all nine slots are filled, including Mike Gesicki at TE.
+  Captured own players: Jonathan Taylor BN null / bye; Chuba Hubbard RB 13.63; Bucky Irving RB 17.47; Mike Gesicki TE 5.21.
+  Captured pool: Kyle Pitts Sr. 6.83 FA.
+TomD ($26 FAAB): Zay Flowers is on the bench for his bye; Josh Cameron occupies the second WR slot and Deebo Samuel Sr. is questionable on the bench.
+  Captured own players: Zay Flowers BN null / bye; Josh Cameron WR 7.92; Deebo Samuel Sr. BN 7.38 Q; Tyler Allgeier BN 10.24; Travis Etienne Jr. W/R/T 9.00.
+Nate ($82 FAAB): QB is empty; the only rostered QB, Tyler Shough, is out with a zero projection. Josh Jacobs is a questionable FLEX starter.
+  Captured own players: Tyler Shough BN 0.00 O; Josh Jacobs W/R/T 12.03 Q.
+  Captured pool: Michael Penix Jr. 18.40 FA; Joe Milton 18.31 FA; Bo Nix 17.88 FA.
+Andrew ($24 FAAB): Brock Purdy is a questionable QB starter, Cam Ward is on the bench, and Breece Hall is on the bench for his bye.
+  Captured own players: Brock Purdy QB 20.60 Q; Cam Ward BN 18.00; Breece Hall BN null / bye; Jordan Mason RB 9.56; Mike Evans BN 11.59; George Pickens W/R/T 10.86.
+Adam ($65 FAAB): Harrison Butker occupies K with a captured zero projection and no injury designation; bench kicker Matt Gay and Ashton Jeanty are on bye.
+  Captured own players: Harrison Butker K 0.00; Matt Gay BN null / bye; Ashton Jeanty BN null / bye; Keenan Allen W/R/T 4.81; DeMario Douglas BN 5.91; Chris Godwin Jr. BN 5.55.
+  Captured pool: Chase McLaughlin 8.41 FA.
+Tommy ($30 FAAB): FLEX, K and DEF are empty. Bench players exist at all three positions; Saquon Barkley and DeVonta Smith are questionable starters.
+  Captured own players: Jacory Croskey-Merritt BN 10.18; Chase Brown BN 10.14; Jake Bates BN 8.46; Eagles BN 7.95; Saquon Barkley RB 9.69 Q; DeVonta Smith WR 13.13 Q.
+Billy ($61 FAAB): All nine slots are occupied with positive projections and no flagged starters; bench depth includes Jadarian Price and Samaje Perine.
+  Captured own players: Ollie Gordon II RB 9.95; Christian McCaffrey RB 16.09; Harold Fannin Jr. TE 7.59; Jadarian Price BN 8.82; Samaje Perine BN 7.59.
+
+IDENTITY / HOMEPAGE COVERAGE
+Billy: 2025–26 only, 27 games including postseason. El Rubio: 2022–24 only, 47 games including postseason. No histories are merged.
+Homepage currently shows four current-state cards and the opening two paragraphs of the latest weekly article, with Game of Week / Shame Watch and recent links. There is no dedicated Season Storylines block. Phase 4 will supply three source-backed {label,title,body} storylines, and root will wire the required home block above the weekly desk.
+The future canonical rosterNeedsByTeam map will complement the existing ten-string rosterNeeds array; no editorial drafting was performed in this phase.
+
+Provenance: phase3-editorial-facts.json, phase3-factual-inputs.json, audit-phase3-facts.py, source-audit/makers_week13_factual_briefing.json.
+
+ROOT PHASE 3 INTEGRATION
+29/29 checks passed: all four production chains produce identical data and analytics, all prior locked forecasts/articles/model receipts are preserved, Phase 2 facts and analytics are unchanged, corrected Nick needs text is current, and the attached source hash remains unchanged.
