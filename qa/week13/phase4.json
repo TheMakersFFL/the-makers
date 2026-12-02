@@ -1,0 +1,2431 @@
+{
+  "sourceCopy": {
+    "status": "PASS",
+    "checkCount": 318,
+    "passed": 318,
+    "failed": 0,
+    "checks": [
+      {
+        "group": "structure",
+        "check": "Source timestamp and current week are explicit",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "All five recaps and five previews are present",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "All ten teams appear once in each game set",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Eight recap awards and eight preview awards exist",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Ten canonical needs and three storylines exist",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Quotes are explicitly league-desk commentary",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Every complete game paragraph appears verbatim in the article",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Every canonical roster need appears verbatim in the preview",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Waiver notes and available summary match their article sections",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Draft contains no raw source/account/private URL payload",
+        "passed": true
+      },
+      {
+        "group": "structure",
+        "check": "Requested descriptive edits are present",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Final score pair and winning margin: Predacious Fungi",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Final score pair and winning margin: Pump and Go",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Final score pair and winning margin: TDs In Your Face",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Final score pair and winning margin: The Mustache riders",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Final score pair and winning margin: Criterus",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Closest game was34.16 and largest margin77.62",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Every winner outscored every loser",
+        "passed": true
+      },
+      {
+        "group": "finals",
+        "check": "Prior Game of the Week was Fungi/Eviscerators",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Max / Rhamondre Stevenson",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Max / C.J. Stroud",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Max / James Cook III",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Max / Vikings",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Andrew / Bijan Robinson",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Andrew / Chris Olave",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Andrew / Breece Hall",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Andrew / Colston Loveland",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Andrew / Geno Smith",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Javonte Williams",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Dak Prescott",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Jaxon Smith-Njigba",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Chris Rodriguez Jr.",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Dominic Zvada",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Jim / Commanders",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Tommy / DeVonta Smith",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nick / Jahmyr Gibbs",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nick / Joe Burrow",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nick / T.J. Hockenson",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nick / Cam Little",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nate / Blake Corum",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Nate / D'Andre Swift",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: TomD / Zay Flowers",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: TomD / Amon-Ra St. Brown",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: TomD / Jared Goff",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: TomD / Emmett Johnson",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Patriots",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Sam LaPorta",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Ashton Jeanty",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Patrick Mahomes",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Rashee Rice",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: TomD / Caleb Williams",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Adam / Matt Gay",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Chuba Hubbard",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Bucky Irving",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Ka'imi Fairbairn",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Rams",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Jonathan Taylor",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Chris / Rome Odunze",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Billy / Trevor Lawrence",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Billy / CeeDee Lamb",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Completed player score: Billy / Christian McCaffrey",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Named contributor sum: Tommy",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Named contributor sum: Nate",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Named contributor sum: Chris",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Named contributor sum: Jim",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Gibbs was the highest-scoring starter",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Stevenson scored39 from the flex",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Recap uses actual final starter: Jim / Dominic Zvada",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Recap uses actual final starter: Jim / Commanders",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Recap uses actual final starter: Tommy / Browns",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Recap uses actual final starter: TomD / Chig Okonkwo",
+        "passed": true
+      },
+      {
+        "group": "player_scores",
+        "check": "Recap uses actual final starter: Andrew / Geno Smith",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Jim",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Nick",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Max",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Chris",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: TomD",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Nate",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Andrew",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Adam",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Tommy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Audited legal optimum underlies bench claims: Billy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "No losing roster can flip its result",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "League legal points left total153.26",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Chris",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Tommy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Nate",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Billy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Jim",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Nick",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Points left value: Max",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Lineup efficiency percentage: Nate",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Lineup efficiency percentage: Billy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Nate led lineup efficiency",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Even-optimal losing margin: Andrew",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Even-optimal losing margin: Tommy",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Even-optimal losing margin: Nate",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Even-optimal losing margin: Adam",
+        "passed": true
+      },
+      {
+        "group": "lineups",
+        "check": "Even-optimal losing margin: Billy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series record: Max / Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series largest margin: Max / Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series record: Jim / Tommy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series largest margin: Jim / Tommy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series record: Nick / Nate",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series largest margin: Nick / Nate",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series record: TomD / Adam",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Recap series record: Chris / Billy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Nick swept both2026 Nate meetings",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview overall/regular/postseason H2H record: Jim / Chris",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview latest matchup and scores: Jim / Chris",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview largest historical margin: Jim / Chris",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview overall/regular/postseason H2H record: Nick / Max",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview latest matchup and scores: Nick / Max",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview largest historical margin: Nick / Max",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview overall/regular/postseason H2H record: TomD / Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview latest matchup and scores: TomD / Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview largest historical margin: TomD / Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview overall/regular/postseason H2H record: Tommy / Nate",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview latest matchup and scores: Tommy / Nate",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview largest historical margin: Tommy / Nate",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview overall/regular/postseason H2H record: Adam / Billy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview latest matchup and scores: Adam / Billy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview largest historical margin: Adam / Billy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview rivalry winning streak: Andrew",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Preview rivalry winning streak: Tommy",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Modern archive and league founding dates remain distinct",
+        "passed": true
+      },
+      {
+        "group": "history",
+        "check": "Billy and El Rubio are not merged",
+        "passed": true
+      },
+      {
+        "group": "records",
+        "check": "Personal scoring milestone is scoped correctly: Jim",
+        "passed": true
+      },
+      {
+        "group": "records",
+        "check": "Personal scoring milestone is scoped correctly: Chris",
+        "passed": true
+      },
+      {
+        "group": "records",
+        "check": "No league-wide scoring or streak records changed",
+        "passed": true
+      },
+      {
+        "group": "records",
+        "check": "Career-moves record is Max300 to303",
+        "passed": true
+      },
+      {
+        "group": "records",
+        "check": "Existing draft-handle and board-duty punishment is preserved",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Season all-play record: Jim",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Season all-play record: Nick",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Season all-play record: Billy",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Season all-play record: Max",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Season all-play record: TomD",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Weekly all-play ordering follows actual scores",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Jim hasfive weekly highs",
+        "passed": true
+      },
+      {
+        "group": "allplay",
+        "check": "Schedule-luck comparisons are exact",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "Allten standings positions remain unchanged",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "The three5–7 teams and source playoff clinches are exact",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "PF tiebreaker gap: Billy / TomD",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "PF tiebreaker gap: Andrew / Nate",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "PF tiebreaker gap: Andrew / Tommy",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "PF tiebreaker gap: Nick / Max",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "Nick beating Max creates a7–6 tie with a growing PF advantage",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "Adam schedule proof is independently verified",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "Nick cannot pursue a bye and copy does not claim otherwise",
+        "passed": true
+      },
+      {
+        "group": "standings",
+        "check": "Rounded probabilities are explicitly separated from certificates",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Derrick Henry",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Javonte Williams",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Zach Charbonnet",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Carnell Tate",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Bhayshul Tuten",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Jayden Daniels",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Dak Prescott",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Tyler Bass",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Jim / Steelers",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Billy / Jadarian Price",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Billy / Samaje Perine",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Billy / Christian McCaffrey",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Billy / Ollie Gordon II",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Billy / Harold Fannin Jr.",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Zay Flowers",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Josh Cameron",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Deebo Samuel Sr.",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Tyler Allgeier",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Travis Etienne Jr.",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Brock Bowers",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Chig Okonkwo",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Kenneth Walker III",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: TomD / Malachi Fields",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Tee Higgins",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Garrett Wilson",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Jalen Coker",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Jakobi Meyers",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Emeka Egbuka",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / Broncos",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Max / C.J. Stroud",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nick / Christian Watson",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nick / Jaylen Waddle",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nick / Joe Burrow",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nick / Jordan Love",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nick / Packers",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / Brock Purdy",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / Cam Ward",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / Breece Hall",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / Jordan Mason",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / Mike Evans",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Andrew / George Pickens",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nate / Tyler Shough",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Nate / Josh Jacobs",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / Jacory Croskey-Merritt",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / Chase Brown",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / Jake Bates",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / Eagles",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / Saquon Barkley",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Tommy / DeVonta Smith",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Jonathan Taylor",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Chuba Hubbard",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Bucky Irving",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Mike Gesicki",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Sam Darnold",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Kirk Cousins",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Rome Odunze",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Chris / Lions",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Harrison Butker",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Matt Gay",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Ashton Jeanty",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / DeMario Douglas",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Chris Godwin Jr.",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Keenan Allen",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / Aaron Jones Sr.",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Current roster claim: Adam / David Montgomery",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "All13 BYE players remain reserves with null projections",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Exactlyfour starting slots are empty",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Jim Chris andBilly have complete unflagged starting nines",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Fannin is Billy only rostered TE",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Shough is Nate only rostered QB",
+        "passed": true
+      },
+      {
+        "group": "current_rosters",
+        "check": "Butker zero is explicitly separated from injury and empty slots",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: QB",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: RB",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: WR",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: TE",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: K",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Free-agent projection leader: DEF",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Additional QB option is a captured free agent: Joe Milton",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Additional QB option is a captured free agent: Bo Nix",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Dike highestavailable WR is separated from free agents",
+        "passed": true
+      },
+      {
+        "group": "waivers",
+        "check": "Pool counts are100 /92FA /8W",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "ElevenDecember2 waiver wins total45",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Tommy",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Andrew",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Nick",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: TomD",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Max",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Chris",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "December2 spending: Jim",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Tommy / Jacory Croskey-Merritt",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Tommy / Eagles",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Tommy / Jake Bates",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Andrew / Cam Ward",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Nick / Packers",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: TomD / Josh Cameron",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: TomD / Malachi Fields",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: TomD / Chig Okonkwo",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Chris / Sam Darnold",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Max / Jalen Coker",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Jim / Tyler Bass",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Jim / Steelers",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Add/drop direction and price: Billy / Samaje Perine",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Jim",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Billy",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: TomD",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Max",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Nick",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Andrew",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Nate",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Tommy",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Chris",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Remaining budget in needs: Adam",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "Nate has the largest remaining budget",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "No new trade and25-row capture identity counts are accurate",
+        "passed": true
+      },
+      {
+        "group": "transactions",
+        "check": "League budget drops485 to440",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Frozen forecasts and margin: The Moose Knuckles",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Frozen forecasts and margin: TDs In Your Face",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Frozen forecasts and margin: The Mustache riders",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Frozen forecasts and margin: Revenge of the period bloods",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Frozen forecasts and margin: The A Gap",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Both providers have the same five favorites",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Week12 and season original-lock grading is unchanged",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Chris was the0.07 Makers favorite against0.29 Yahoo Billy lean",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Jim / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: TomD / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Billy / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Nick / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Andrew / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Max / title",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Chris / playoff",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Nick / playoff",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Andrew / playoff",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Tommy / playoff",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Nate / playoff",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Billy / bye",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: TomD / bye",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Adam / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Nate / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Tommy / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Chris / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Andrew / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Model probability: Nick / toilet",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Jim",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: TomD",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Andrew",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Nick",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Billy",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Chris",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Power rank and index: Max",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Chris largest index gain and Max gain/rank drop are exact",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: TomD",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: Nick",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: Billy",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: Max",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: Jim",
+        "passed": true
+      },
+      {
+        "group": "models",
+        "check": "Preseason-to-Power stock movement: Chris",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "All recap/player claims describe final Week12 ownership, not prior Wednesday choices.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Current injury tags are not asserted to be the statuses known at Week12 kickoff.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Vacancies and zero projections are distinguished from injuries and BYE rows.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Roster alternatives are recommendations based on captured projections, not assumed lineup changes.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Available-player ranks are not described as season rankings; FA/W and waiver dates remain distinct.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Only Jim, Billy and TomD are described as source-confirmed playoff clinches; Jim bye and Max playoff100% are expressly model estimates.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Adam elimination is justified by records and schedule, with the tied-game case addressed.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Nick is not instructed to chase a bye; his conditional7–6 matchup/PF inference is sound.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Historical claims use the2022-forward archive, with Billy/ElRubio ownership separated.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "Quotes are league-desk commentary without invented attribution.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "The three storylines reflect the same standings, roster vacancies and mathematically proven status as the full article.",
+        "passed": true
+      },
+      {
+        "group": "manual_review",
+        "check": "No new factual corrections were needed after the two requested wording-only edits.",
+        "passed": true
+      }
+    ],
+    "failures": [],
+    "sourceSHA256": "f4ca0fca0e4d4193f84d1d27cf480ddaa9d5bb2854a1d0a8c169ad95ffcb2d29"
+  },
+  "editorial": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "Module parses and its embedded editorial equals readable JSON",
+        "pass": true
+      },
+      {
+        "name": "Runtime is at verified locked Week 13",
+        "pass": true
+      },
+      {
+        "name": "New editorial applies exactly once to the expected week",
+        "pass": true
+      },
+      {
+        "name": "All prior forecast receipts including the Week 13 lock are unchanged",
+        "pass": true
+      },
+      {
+        "name": "Original Week 12 preview package is unchanged",
+        "pass": true
+      },
+      {
+        "name": "All Weeks 1–11 permanent articles are unchanged",
+        "pass": true
+      },
+      {
+        "name": "All model/stock/grading properties are unchanged",
+        "pass": true
+      },
+      {
+        "name": "Current and previous model snapshots are unchanged",
+        "pass": true
+      },
+      {
+        "name": "All historical data is unchanged",
+        "pass": true
+      },
+      {
+        "name": "All completed scores and lineups are unchanged",
+        "pass": true
+      },
+      {
+        "name": "Current rosters, transactions and available players are unchanged",
+        "pass": true
+      },
+      {
+        "name": "Week 12 receives the permanent final recap",
+        "pass": true
+      },
+      {
+        "name": "Week 13 receives the newly written preview",
+        "pass": true
+      },
+      {
+        "name": "Both weeks use League Desk attribution",
+        "pass": true
+      },
+      {
+        "name": "Recap and preview are different from the original Week 12 preview",
+        "pass": true
+      },
+      {
+        "name": "Five completed and five upcoming matchup stories",
+        "pass": true
+      },
+      {
+        "name": "Eight final and eight preview awards",
+        "pass": true
+      },
+      {
+        "name": "Canonical roster-needs map covers exactly all ten teams",
+        "pass": true
+      },
+      {
+        "name": "Needs array preserves ten current entries matching the map",
+        "pass": true
+      },
+      {
+        "name": "Current roster-needs alias is a complete independent clone",
+        "pass": true
+      },
+      {
+        "name": "Three valid source-backed season storylines exposed for homepage",
+        "pass": true
+      },
+      {
+        "name": "Correct Wednesday capture timestamp and Pacific display date",
+        "pass": true
+      },
+      {
+        "name": "Completed matchup and both final score receipts: Max / Andrew",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Max",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Andrew",
+        "pass": true
+      },
+      {
+        "name": "Completed matchup and both final score receipts: Tommy / Jim",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Tommy",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Jim",
+        "pass": true
+      },
+      {
+        "name": "Completed matchup and both final score receipts: Nick / Nate",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Nick",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Nate",
+        "pass": true
+      },
+      {
+        "name": "Completed matchup and both final score receipts: TomD / Adam",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: TomD",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Adam",
+        "pass": true
+      },
+      {
+        "name": "Completed matchup and both final score receipts: Chris / Billy",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Chris",
+        "pass": true
+      },
+      {
+        "name": "Legal-lineup receipt included: Billy",
+        "pass": true
+      },
+      {
+        "name": "Upcoming matchup exists: The Moose Knuckles / Criterus",
+        "pass": true
+      },
+      {
+        "name": "Frozen Makers projection pair exact: The Moose Knuckles / Criterus",
+        "pass": true
+      },
+      {
+        "name": "Frozen Yahoo projection pair exact: The Moose Knuckles / Criterus",
+        "pass": true
+      },
+      {
+        "name": "Frozen winner and margin exact: The Moose Knuckles / Criterus",
+        "pass": true
+      },
+      {
+        "name": "Upcoming matchup exists: TDs In Your Face / Predacious Fungi",
+        "pass": true
+      },
+      {
+        "name": "Frozen Makers projection pair exact: TDs In Your Face / Predacious Fungi",
+        "pass": true
+      },
+      {
+        "name": "Frozen Yahoo projection pair exact: TDs In Your Face / Predacious Fungi",
+        "pass": true
+      },
+      {
+        "name": "Frozen winner and margin exact: TDs In Your Face / Predacious Fungi",
+        "pass": true
+      },
+      {
+        "name": "Upcoming matchup exists: The Mustache riders / The Eviscerators",
+        "pass": true
+      },
+      {
+        "name": "Frozen Makers projection pair exact: The Mustache riders / The Eviscerators",
+        "pass": true
+      },
+      {
+        "name": "Frozen Yahoo projection pair exact: The Mustache riders / The Eviscerators",
+        "pass": true
+      },
+      {
+        "name": "Frozen winner and margin exact: The Mustache riders / The Eviscerators",
+        "pass": true
+      },
+      {
+        "name": "Upcoming matchup exists: Revenge of the period bloods / Pump and Go",
+        "pass": true
+      },
+      {
+        "name": "Frozen Makers projection pair exact: Pump and Go / Revenge of the period bloods",
+        "pass": true
+      },
+      {
+        "name": "Frozen Yahoo projection pair exact: Pump and Go / Revenge of the period bloods",
+        "pass": true
+      },
+      {
+        "name": "Frozen winner and margin exact: Pump and Go / Revenge of the period bloods",
+        "pass": true
+      },
+      {
+        "name": "Upcoming matchup exists: The A Gap / Kareem all over your Hunt",
+        "pass": true
+      },
+      {
+        "name": "Frozen Makers projection pair exact: The A Gap / Kareem all over your Hunt",
+        "pass": true
+      },
+      {
+        "name": "Frozen Yahoo projection pair exact: The A Gap / Kareem all over your Hunt",
+        "pass": true
+      },
+      {
+        "name": "Frozen winner and margin exact: The A Gap / Kareem all over your Hunt",
+        "pass": true
+      },
+      {
+        "name": "No Week 13 actual results introduced",
+        "pass": true
+      },
+      {
+        "name": "All five final losses remain unflippable as stated",
+        "pass": true
+      },
+      {
+        "name": "Total lineup points left exact",
+        "pass": true
+      },
+      {
+        "name": "2026 all-play leaders match independent receipts",
+        "pass": true
+      },
+      {
+        "name": "Week 12 and season winner-pick grades exact",
+        "pass": true
+      },
+      {
+        "name": "Four named MAE values match briefing",
+        "pass": true
+      },
+      {
+        "name": "Correct source capture counts / funds appear",
+        "pass": true
+      },
+      {
+        "name": "Correct available-pool split appears",
+        "pass": true
+      },
+      {
+        "name": "Current vacancies explicitly distinguished from occupied zero-projection kicker",
+        "pass": true
+      },
+      {
+        "name": "Source clinches distinguished from rounded model estimates",
+        "pass": true
+      },
+      {
+        "name": "Adam elimination cites the schedule including the tie case",
+        "pass": true
+      },
+      {
+        "name": "Both personal scoring-record scopes are distinguished",
+        "pass": true
+      },
+      {
+        "name": "Modern-record scope and founding year are both represented",
+        "pass": true
+      },
+      {
+        "name": "Billy identity stays separate from El Rubio",
+        "pass": true
+      },
+      {
+        "name": "Existing following-year punishment retained",
+        "pass": true
+      },
+      {
+        "name": "All current notes are plain text with no HTML payload",
+        "pass": true
+      },
+      {
+        "name": "Editorial guard preserves state for wrong current week",
+        "pass": true
+      },
+      {
+        "name": "Editorial guard preserves state for pending model",
+        "pass": true
+      },
+      {
+        "name": "Editorial guard preserves state for unlocked forecast",
+        "pass": true
+      }
+    ]
+  },
+  "core": {
+    "status": "PASS",
+    "checksPassed": 38,
+    "checks": [
+      {
+        "name": "Every protected numerical, schedule, history and record engine function is byte-exact",
+        "status": "PASS",
+        "detail": {
+          "functionsChecked": 34,
+          "changed": []
+        }
+      },
+      {
+        "name": "Only the three authorized descriptive/render engine functions changed",
+        "status": "PASS",
+        "detail": [
+          "clinchInfo",
+          "teamNeed",
+          "renderWarRoomIntel"
+        ]
+      },
+      {
+        "name": "makers-weekly-sync.js remains byte-exact to the Phase 3 checkpoint",
+        "status": "PASS"
+      },
+      {
+        "name": "week13-models.js remains byte-exact to the Phase 3 checkpoint",
+        "status": "PASS"
+      },
+      {
+        "name": "league-analytics.js remains byte-exact to the Phase 3 checkpoint",
+        "status": "PASS"
+      },
+      {
+        "name": "data.js remains byte-exact to the Phase 3 checkpoint",
+        "status": "PASS"
+      },
+      {
+        "name": "season-2026.js remains byte-exact to the Phase 3 checkpoint",
+        "status": "PASS"
+      },
+      {
+        "name": "All live forecast, grading and stock function blocks are byte-exact",
+        "status": "PASS",
+        "detail": {
+          "functions": [
+            "predictionSnapshot",
+            "pairId",
+            "actualForWeekPair",
+            "round2",
+            "provisionalMakersProjection",
+            "currentForecastSnapshot",
+            "forecastFor",
+            "predictions",
+            "allPlayStandings",
+            "franchiseStockMarket"
+          ]
+        }
+      },
+      {
+        "name": "All thirteen locked forecast receipts remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Current Week 13 model and previous Week 12 model remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Every historical model, stock, editorial and grading object remains unchanged",
+        "status": "PASS"
+      },
+      {
+        "name": "Completed weekly archives through Week 11 remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Pending state and all current model lock flags remain correct",
+        "status": "PASS"
+      },
+      {
+        "name": "Frozen current Power and odds API outputs remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All source facts, historical D and imports remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived lineupAutopsies remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived acquisitions remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived frontOffice remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived luck remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived dna remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived standings remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived allGames remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived records remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived career remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived leaderboard remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived ledger remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived ledgerBoards remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived streaks remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Derived h2h remains exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All historical award receipts through Week 11 remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Only the three source clinches receive a certified zero magic number",
+        "status": "PASS"
+      },
+      {
+        "name": "Only schedule-eliminated Adam receives a certified zero elimination number",
+        "status": "PASS"
+      },
+      {
+        "name": "All six uncertified teams receive null magic and elimination numbers",
+        "status": "PASS"
+      },
+      {
+        "name": "Every team need uses the saved model sentence, including Nick and Adam",
+        "status": "PASS"
+      },
+      {
+        "name": "No bye clinches are inferred and Max is not falsely marked clinched",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room explains source flags, schedule proof, uncertified dashes and model estimates",
+        "status": "PASS"
+      },
+      {
+        "name": "Franchise markup renders actual emptySlots and independent BYE/injury status",
+        "status": "PASS"
+      },
+      {
+        "name": "No runtime warnings",
+        "status": "PASS",
+        "detail": []
+      }
+    ],
+    "errors": []
+  },
+  "aliases": {
+    "status": "PASS",
+    "checksPassed": 31,
+    "checks": [
+      {
+        "name": "Integrated and staged editorial modules match the corrected final hash",
+        "status": "PASS",
+        "detail": {
+          "sha256": "b6d849536fef8f8acc27d2933ccb4f7acf20bdd7c6c30708b8f85ccef82c95e0"
+        }
+      },
+      {
+        "name": "Ten current roster-need aliases match all canonical active teams and editorial data",
+        "status": "PASS"
+      },
+      {
+        "name": "Three current storylines match the editorial and current weekly page",
+        "status": "PASS"
+      },
+      {
+        "name": "Weekly roster aliases and all five recap/preview breakdowns use the final editorial",
+        "status": "PASS"
+      },
+      {
+        "name": "All thirteen locks, both model pointers and all old guarded properties remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All earlier final weekly articles through Week 11 remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All factual imports, historical data, autopsies and acquisition receipts remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All four production chains load the same final editorial and current aliases exactly once",
+        "status": "PASS",
+        "detail": [
+          {
+            "chain": "makers-weekly-loader.js",
+            "editorialLoads": 1,
+            "aliasesMatch": true,
+            "modelAndLocksMatch": true,
+            "warnings": []
+          },
+          {
+            "chain": "head-to-head.html",
+            "editorialLoads": 1,
+            "aliasesMatch": true,
+            "modelAndLocksMatch": true,
+            "warnings": []
+          },
+          {
+            "chain": "history.html",
+            "editorialLoads": 1,
+            "aliasesMatch": true,
+            "modelAndLocksMatch": true,
+            "warnings": []
+          },
+          {
+            "chain": "trophy-case.html",
+            "editorialLoads": 1,
+            "aliasesMatch": true,
+            "modelAndLocksMatch": true,
+            "warnings": []
+          }
+        ]
+      },
+      {
+        "name": "Seeding the isolated display cache leaves season data exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Homepage renders all three final storyline titles and bodies",
+        "status": "PASS"
+      },
+      {
+        "name": "Homepage links to the current preview and completed Week 12 recap",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room renders all ten current needs and all ten saved model needs",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room formal status labels show exactly three clinches and one elimination",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room distinguishes uncertified statuses and model estimates without a bye claim",
+        "status": "PASS"
+      },
+      {
+        "name": "Jim: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Nick: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Max: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Chris: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "TomD: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Nate: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Andrew: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Adam: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Tommy: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Billy: exact current focus, vacancy rows, BYE/injury flags and formal status",
+        "status": "PASS"
+      },
+      {
+        "name": "All four real vacancies and all thirteen BYE rows render with no invented replacements",
+        "status": "PASS"
+      },
+      {
+        "name": "El Rubio remains historical and receives no Billy roster, model or focus block",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 12 renders the final headline, all five breakdowns and frozen forecast board",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 13 renders the final headline, all five breakdowns and frozen forecast board",
+        "status": "PASS"
+      },
+      {
+        "name": "Displayed final source timestamp is December 2 at 8:05 a.m. Pacific",
+        "status": "PASS"
+      },
+      {
+        "name": "All rendered pages leave facts, locks and current model unchanged",
+        "status": "PASS"
+      },
+      {
+        "name": "No runtime or rendering warnings",
+        "status": "PASS",
+        "detail": []
+      }
+    ],
+    "errors": [],
+    "editorialSHA256": "b6d849536fef8f8acc27d2933ccb4f7acf20bdd7c6c30708b8f85ccef82c95e0"
+  },
+  "integration": {
+    "status": "PASS",
+    "checksPassed": 41,
+    "total": 41,
+    "checks": [
+      {
+        "name": "All factual imports and historical data remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All thirteen frozen forecast receipts remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All prior guarded model/editorial/stock/grading properties remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "All eleven earlier final articles remain exact",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: results",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: standings",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: liveRosters",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: recentTransactions",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: topAvailable",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: completedLineupsByWeek",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: currentModelSnapshot",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved Phase 3 state: previousModelSnapshot",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved analytics: allGames",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved analytics: lineupAutopsies",
+        "status": "PASS"
+      },
+      {
+        "name": "Preserved analytics: acquisitions",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 12 recap and Week 13 preview each cover all five games",
+        "status": "PASS"
+      },
+      {
+        "name": "Current source timestamp and League Desk attribution are explicit",
+        "status": "PASS"
+      },
+      {
+        "name": "Ten roster needs and three season storylines are current",
+        "status": "PASS"
+      },
+      {
+        "name": "history.html has identical data and derived analytics with no warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "head-to-head.html has identical data and derived analytics with no warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "trophy-case.html has identical data and derived analytics with no warnings",
+        "status": "PASS"
+      },
+      {
+        "name": "Rendered home has current Week 13 hero and all three storylines",
+        "status": "PASS"
+      },
+      {
+        "name": "Rendered home points to current preview and latest recap",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room renders all ten current roster needs",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room shows exactly three source clinches and one proved elimination",
+        "status": "PASS"
+      },
+      {
+        "name": "War Room explains formal status separately from model percentages",
+        "status": "PASS"
+      },
+      {
+        "name": "Jim: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Nick: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Max: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Chris: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "TomD: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Nate: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Andrew: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Adam: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Tommy: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "Billy: current roster need, precise vacancies and BYE badges rendered",
+        "status": "PASS"
+      },
+      {
+        "name": "All four captured vacancies and all thirteen BYE players appear",
+        "status": "PASS"
+      },
+      {
+        "name": "El Rubio stays historical with no current roster or command center",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 12 renders its new headline and all five game stories",
+        "status": "PASS"
+      },
+      {
+        "name": "Week 13 renders its new headline and all five game stories",
+        "status": "PASS"
+      },
+      {
+        "name": "Runtime and renders have no warnings",
+        "status": "PASS"
+      }
+    ]
+  }
+}
