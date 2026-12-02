@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  const bust='makers-20261125-w12p5';
+  const bust='makers-20261202-w13p5';
   const load=file=>new Promise((resolve,reject)=>{
     const s=document.createElement('script');
     s.src=file+(file.includes('?')?'&':'?')+'v='+bust;

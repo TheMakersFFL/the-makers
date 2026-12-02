@@ -141,7 +141,7 @@ function waiverAvailableSections(players=[]){
   return `<nav class="waiver-position-nav" aria-label="Available player positions">${nav}</nav><div class="waiver-position-stack">${groups}</div>`;
 }
 function waiverContent(w){
-  const faab=(w.faab||Y.faab||[]).sort((a,b)=>a.priority-b.priority).map(x=>`<tr><td><b>${e(x.priority)}</b></td><td>${e(x.manager)}</td><td>${e(x.team)}</td><td>$${e(x.spent)}</td><td><b>$${e(x.remaining)}</b></td><td>${e(x.claimsWon)}</td></tr>`).join('');
+  const faab=[...(w.faab||Y.faab||[])].sort((a,b)=>a.priority-b.priority).map(x=>`<tr><td><b>${e(x.priority)}</b></td><td>${e(x.manager)}</td><td>${e(x.team)}</td><td>$${e(x.spent)}</td><td><b>$${e(x.remaining)}</b></td><td>${e(x.claimsWon)}</td></tr>`).join('');
   const avail=waiverAvailableSections(w.topAvailable||Y.topAvailable||[]);
   const tx=activityTape(w.recentTransactions||Y.recentTransactions||[],'Completed adds, drops, claims and trades will land here as the season moves.');
   const status=w.apiStatus||Y.apiStatus||'Yahoo collector pending';
@@ -202,7 +202,7 @@ function franchise(){
   const liveRoster=(Y.liveRosters||[]).find(x=>x.manager===m||x.team===f.current||x.team===t?.team);
   const emptySlots=liveRoster?.emptySlots||[],slotLabel=slot=>slot==='W/R/T'?'FLEX (W/R/T)':slot;
   const gap=emptySlots.length?`<div class="notice red"><b>Captured empty starting slots:</b> ${emptySlots.map(slot=>e(slotLabel(slot))).join(', ')}. The locked forecast keeps these vacancies as captured.</div>`:'';
-  const roster=liveRoster&&liveRoster.players?.length?sec('Current Yahoo roster',`${gap}<div class="table-wrap franchise-roster-wrap" tabindex="0"><table class="franchise-roster-table"><thead><tr><th>Slot</th><th>Player</th><th>NFL</th><th>Pos</th><th>Status</th></tr></thead><tbody>${emptySlots.map(slot=>`<tr><td><b>${e(slotLabel(slot))}</b></td><td><b>Empty starting slot</b></td><td>—</td><td>—</td><td>Vacant at capture</td></tr>`).join('')}${liveRoster.players.map(p=>`<tr><td><b>${e(p.slot||'—')}</b></td><td><b>${e(p.name||'')}</b></td><td>${e(p.nflTeam||'')}</td><td>${e(p.pos||p.position||'')}</td><td>${[p.status?e(p.status):'',Number(p.bye)===Number(Y.week)?'<span class="score-flag">BYE</span>':''].filter(Boolean).join(' ')||'—'}</td></tr>`).join('')}</tbody></table></div>`,`Yahoo roster snapshot · ${e(Y.lastUpdated||liveRoster.capturedAt||'')}`,'LIVE ROSTER'):'';
+  const roster=liveRoster&&liveRoster.players?.length?sec('Current Yahoo roster',`${gap}<div class="table-wrap franchise-roster-wrap" tabindex="0"><table class="franchise-roster-table"><thead><tr><th>Slot</th><th>Player</th><th>NFL</th><th>Pos</th><th>Status</th></tr></thead><tbody>${emptySlots.map(slot=>`<tr><td><b>${e(slotLabel(slot))}</b></td><td><b>Empty starting slot</b></td><td>—</td><td>—</td><td>Vacant at capture</td></tr>`).join('')}${liveRoster.players.map(p=>`<tr><td><b>${e(p.slot||'—')}</b></td><td><b>${e(p.name||'')}</b></td><td>${e(p.nflTeam||'')}</td><td>${e(p.pos||p.position||'')}</td><td>${[p.status?e(p.status):'',Number(p.bye)===Number(Y.week)?'<span class="score-flag" style="font-size:.875rem">BYE</span>':''].filter(Boolean).join(' ')||'—'}</td></tr>`).join('')}</tbody></table></div>`,`Yahoo roster snapshot · ${e(Y.lastUpdated||liveRoster.capturedAt||'')}`,'LIVE ROSTER'):'';
   return hero(`${m} — ${f.current}`)+live+focus+base+(window.MAKERS_ANALYTICS?.renderManagerDNA?.(m)||'')+outlook+roster;
 }
 function franchiseStockMarket(){
