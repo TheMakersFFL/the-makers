@@ -1,0 +1,101 @@
+THE MAKERS — WEEK 14 PHASE 5 RELEASE AUDIT
+Status: PASS
+Release date: December 9, 2026
+Repository: TheMakersFFL/the-makers
+Release branch: week14-update-2026-12-09
+Baseline main: c8e9cefe73de7516d178bc4457000acd1442bf28
+Phase 4 head: d543aa70176a8f733edbb9d9772abc6c165bb77a
+Cache version: makers-20261209-w14p5
+
+RELEASE SCOPE
+The 18 active HTML entry points and makers-weekly-loader.js receive only the release cache replacement after Phase 4. This QA receipt is the only additional Phase 5 file. No engine, formula, collector, historical data, style, or editorial change was made in Phase 5.
+
+STATIC RELEASE GATE
+1,660 independent static checks passed.
+109 JavaScript files and 30 inline scripts parse successfully.
+738 local reference occurrences resolve to 134 existing targets.
+All 358 active script/style references and the shared loader helper use the same release cache version.
+All four common runtime chains match at 102 modules; prior script ordering and non-cache query values are preserved.
+All 269 other baseline files remain byte-identical, including all seven static/archive pages and 28 legacy redirect files.
+
+INDEPENDENT INTEGRITY AND CONTENT GATES
+234 integrity checks and 72 bounded presentation checks passed; no blockers.
+All Phase 1–4 audited source/candidate bytes and runtime facts remain unchanged.
+The original source hash, normalized capture, model lock, and final editorial hashes match the saved phase checkpoints.
+Protected: 60 older completed 2026 games, 318 historical games, 13 prior imports/locks, complete Weeks 1–12 articles, the original Week 13 preview, and 37 historical model/editorial properties.
+Fourteen original null transaction fees remain null in the source and synchronized ledger.
+All 14 newly public Phase 1–4 files passed the privacy scan: no private raw capture/account URLs, email addresses, credential patterns, or secrets were found.
+The homepage and weekly hub correctly feature Week 14. Week 13 is a FINAL recap, and all ten teams have current coverage.
+Founding year 2003, statistical archive 2022-forward, Billy's separate 2025-forward franchise, and El Rubio's retired 2022–2024 history are preserved.
+The Makers punishment remains draft-handle and board duty at next year's draft.
+
+ACTUAL BROWSER VERIFICATION
+Environment: uninstrumented Chrome through the managed static preview.
+Actual returned preview URL: http://127.0.0.1:4173/
+Viewport document width: 1348 pixels (desktop).
+36 distinct rendered page states plus two legacy redirects passed.
+Every state rendered a heading and populated content, with no application console errors/warnings, broken images, unresolved NaN/undefined/object placeholders, or document-wide horizontal overflow.
+Browser-extension metadata messages were excluded by their chrome-extension origin; no application messages were excluded.
+The homepage Read Week 14 Write-Up link was clicked and opened the correct article.
+The week-14.html and franchise-billy.html redirects reached the corresponding canonical pages and matched their rendered content.
+No mobile viewport verification was available or claimed.
+VM/runtime evidence is separate from this actual browser check.
+
+CHECKED ROUTES
+  /
+  week.html?week=14
+  weeks.html
+  week.html?week=13
+  season-2026.html
+  predictions.html
+  analytics.html
+  transactions.html
+  waiver-wire.html
+  schedule.html
+  power-rankings.html
+  playoff-odds.html
+  franchises.html
+  history.html
+  head-to-head.html
+  records.html
+  trophy-case.html
+  press.html
+  franchise.html?manager=Chris
+  franchise.html?manager=Andrew
+  franchise.html?manager=Nate
+  franchise.html?manager=Max
+  franchise.html?manager=Tommy
+  franchise.html?manager=Adam
+  franchise.html?manager=Nick
+  franchise.html?manager=TomD
+  franchise.html?manager=Jim
+  franchise.html?manager=Billy
+  franchise.html?manager=El%20Rubio
+  drafts.html
+  keepers.html
+  wall-of-shame.html
+  season-2022.html
+  season-2023.html
+  season-2024.html
+  season-2025.html
+
+CURRENT VERIFIED STATE
+65 completed 2026 games; 318 historical games; 383 combined games.
+14 imports and 14 prediction locks; 65 graded games and five pending Week 14 predictions.
+130 completed-lineup autopsies; 252 acquisition episodes; 303 transactions.
+100 available players: 89 free agents and 11 on waivers.
+$400 total FAAB remains after nine December 9 claims costing $40.
+Five playoff berths are explicitly clinched in the supplied source: Jim, Billy, TomD, Nick, Max.
+Current forecasts preserve Jim's empty QB slot and Billy's starting CeeDee Lamb BYE/Q.
+
+KNOWN HISTORICAL DISCREPANCY — PRESERVED
+Max's 2025 regular-season aggregate PF is 1504.34 while the 14 game-log scores sum to 1540.34, a pre-existing 36.00 difference. The historical aggregate, game log, and career row remain untouched. This discrepancy does not affect current 2026 model inputs. No claim is made that it has been resolved.
+
+SOURCE / ARTIFACT HASHES
+Original source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+Normalized SHA256: 7d49de37139be4a5f0cdcd2ee2834619bcfba9bd310c7ae1cdbe810ac79c9df2
+Model SHA256: bd39425dd2b710876e331dc6371fe1d73b5b1d18328ac1f4fd8344271e4ce6a4
+Editorial SHA256: 00ce2143d45d94626cf1204e8689e0d187b54b3b52f3f27acf155847dfeb25cf
+
+PHASE 5 DISPOSITION
+Ready for the authorized Phase 6 merge and GitHub Pages deployment. Production publication is not claimed in this pre-deployment receipt; Phase 6 records the actual merge, successful workflow, and live-site verification separately.
