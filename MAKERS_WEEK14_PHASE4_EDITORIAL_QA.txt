@@ -1,0 +1,106 @@
+THE MAKERS 2026 WEEK 14 — INDEPENDENT PHASE 4 COPY FACTCHECK
+
+PASS: 608 assertions; zero failures.
+Candidate SHA256: 00ce2143d45d94626cf1204e8689e0d187b54b3b52f3f27acf155847dfeb25cf
+Source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+
+All current editorial fields were read: full Week 13 recap and Week 14 preview, all five completed and five upcoming cards, eight recap and eight preview awards, ten roster needs, transaction notes, available pool and season storylines.
+115 named player claim groups checked independently against normalized completed/current rosters, including actual points, projections, slots, starter/bench selection, injury tags and byes. Available-player position, projection, tag, FA/W and displayed waiver dates verified.
+All ten matchups, frozen forecasts and margins, original-lock grades, model probabilities, standings changes, PF gaps, FAAB balances, nine claims/$40 spend, 22 new moves/three overlaps/303 ledger receipts are supported.
+All ten H2H series reconstructed independently; regular/postseason splits, latest scores, rivalry streaks and largest margins verified. No El Rubio/Billy blending and no unqualified Max historical career-PF claim.
+All legal lineup totals, two potentially reversible losses, weekly high/low, archive records, scoring average and player-leading score agree. One corrected error: Nate has the fewest absolute points left (1.08); Max has the highest efficiency (98.89%), ahead of Nate (98.75%). All current copies of the incorrect best-efficiency claim are removed.
+Five source-confirmed playoff clinches and sole Adam elimination remain accurate. Last-berth and bye paths retain needed result/PF conditions; a modeled 100% Jim bye estimate is not presented as a current clinch. No secondary PF tiebreak is invented.
+Capture time correctly states December 9, 2026 at 1:32 a.m. Pacific. Quotes are League Desk commentary, not invented commissioner words. Current status/projection/availability claims are tied to the supplied snapshot.
+No model simulation, repository edits or historical source changes were made by this audit.
+
+MAKERS WEEK 14 — PHASE 4 STRUCTURAL / RUNTIME QA
+Status: PASS. Ready for Phase 4 save.
+Final candidate: week14-editorial.js
+Final SHA-256: 00ce2143d45d94626cf1204e8689e0d187b54b3b52f3f27acf155847dfeb25cf
+
+Scope: read-only review of the editor's candidate and the parent's four loader
+hooks. No repository file was changed by this reviewer. No release, publication,
+browser operation, model trial simulation, or core formula change was performed.
+
+STRUCTURAL AND RUNTIME AUDIT — 349 ASSERTIONS PASSED
+All four chains load the candidate exactly once and produce identical full
+season/data/import/model/analytics state, with 102 core runtime modules each:
+- makers-weekly-loader.js
+- history.html
+- head-to-head.html
+- trophy-case.html
+There are no runtime warnings.
+
+Preserved exactly:
+- Weekly articles 1–12.
+- The original published Week 13 weekly object, copied from baseline-runtime.json
+  into weekly['13'].originalPreviewPackage.
+- Original published Week 13 gameBreakdowns in priorBreakdowns.
+- All Phase 3 Week 13 factual fields on the completed page, including original
+  matchups, Yahoo projections, capture/model timestamps, and finalized results.
+- Every previously saved model, stock, grading, and editorial package, including
+  week13Editorial and the full frozen Week 14 model.
+- All 14 locked forecast receipts, unchanged.
+- Source data, original imports, historical games, standings, transactions,
+  acquisitions, lineup autopsies, and computed factual analytics.
+
+Expected editorial updates are connected correctly:
+- Week 13 FINAL recap: five completed matchup cards and eight awards.
+- Week 14 locked preview: five preview cards and eight awards.
+- Both packages use explicit League Desk note attribution.
+- Three current homepage season storylines.
+- Ten current roster-needs entries, shown on the active franchise pages.
+- Current transaction/available-pool notes and December 9 update label.
+- Five source-confirmed playoff clinches and Adam's sole elimination appear
+  correctly in the War Room; Jim's modeled bye estimate remains conditional.
+- Pulse statistics remain exact; only Week 13's editorial headline and selected
+  game-of-week label change to the completed recap.
+Repeating the editorial module leaves the original archive and current state
+unchanged.
+
+ROUTE OUTPUT — 27 MEANINGFUL VM STATES PASSED
+The review rendered all 15 live page types, the Week 13 recap, the unchanged
+Week 12 archive, and all remaining franchise pages. Each produced a substantive
+page with a heading and no NaN, Infinity, undefined, object-string leakage, or
+runtime warning. Current headlines, homepage storylines, five matchup cards,
+League Desk attribution, roster notes, and the five-clinch/one-elimination War
+Room display were checked in the generated output. El Rubio retains the separate
+2022–2024 retired-manager history, distinct from Billy.
+
+The scratch harness uses its explicitly marked frozenModelsOnly audit adapter:
+internal engine odds reads return the existing saved Week 14 snapshot, bypassing
+all trial simulation. Two internal reads occurred across the 27 states. Repository
+engine code is unchanged. These are VM output checks, not visual/browser tests.
+
+FINAL COPY CORRECTION — 12 BOUNDED ASSERTIONS PASSED
+The source auditor identified an efficiency-ranking wording error, corrected by
+the editor before the final hash above. The initial 349-check candidate hash was
+7e645877a25c8a84242ea655904b011b185985495e3782e2dfb7d5ed9ae36201.
+The final comparison verifies that only three copy areas changed: the recap,
+Nate's award label/body, and the corresponding completed matchup paragraph.
+There are four changed editorial string leaves and ten public runtime aliases;
+all other state remains identical to the fully checked candidate.
+
+The corrected distinction is verified from the existing autopsy rows:
+Max has the highest efficiency, 98.89%. Nate has the smallest absolute bench gap,
+1.08 points, and 98.75% efficiency. The corrected SMALLEST BENCH GAP award and
+recap description render correctly. No false efficiency-leader statement remains
+in the Week 13 rendered page. Final JavaScript syntax check passed.
+
+COUNTS AFTER PHASE 4
+65 current finals; 318 historical games; 383 total games; 14 imports; 14 locked
+forecasts; 130 autopsies; 252 acquisitions; 303 transactions; 100 available
+players; $400 remaining FAAB.
+
+ARTIFACTS IN makers-work/workflow
+phase4-integration-check.cjs / phase4-integration-audit.json
+phase4-final-copy-check.cjs / phase4-final-copy-audit.json
+phase4-copy-correction.json
+phase4-runtime.json (final corrected state)
+phase4-runtime-initial.json (initial fully checked candidate)
+
+No outstanding structural/runtime finding. Phase 5 release and browser validation
+remain outside this Phase 4 review.
+
+EDITOR AND ROOT REVIEW
+35 editor source/shape checks plus3 focused correction checks passed. Root read both complete articles and home storylines, then verified the corrected bench-gap passages and award. Permanent recap1282words; lockedpreview2272words. Final hash pinned above. All numerical formulas and historical inputs remain unchanged. The known Max2025PF source discrepancy is documented inPhase3 and is not asserted as a resolved career-PF total in the copy.
