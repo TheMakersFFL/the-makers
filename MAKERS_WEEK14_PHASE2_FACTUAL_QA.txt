@@ -1,0 +1,59 @@
+THE MAKERS 2026 WEEK 14 — INDEPENDENT PHASE 2 FACTUAL INTEGRATION QA
+
+Status: PASS. 14208 checks; zero failures.
+Baseline: c8e9cefe73de7516d178bc4457000acd1442bf28.
+Source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+
+Five factual modules reconstruct the saved normalized source exactly. All seven factual/preservation modules parse and exclude raw captures and private Yahoo URLs.
+4043 individual roster-player fields match the normalized source. All ten standings, source-confirmed clinches, completed rosters, current rosters, official matchups, Yahoo projections, FAAB balances and availability fields agree.
+Runtime: 65 finals, 318 historical games, 383 combined games, 14 imports, 303 distinct synchronized transactions, $400 remaining FAAB, 130 lineup receipts and 252 acquisition receipts.
+Transactions preserve all 14 null source costs. Exactly 22 new identities add $40 spending. Tyler Allgeier appears once with null FAAB in the synchronization ledger; the prior receipt is not duplicated.
+Current lineups contain 154 players, 89 occupied starting slots and 88 numeric starter projections. Jim's empty QB and Billy's starting CeeDee Lamb BYE are preserved. All eight current and twelve completed BYE rows keep null actuals/projections.
+Available pool: all 100 records and every normalized field preserved, including 89 free agents, 11 waiver players, dates, explicit projection ranks and null unverified season ranks.
+All 60 prior finals, 318 historical games, 13 prior imports, 13 locked forecasts, 37 model/editorial/stock properties, Weeks 1–12 weekly records and the original Week 13 preview are preserved. All previous completed-lineup snapshots and 120 earlier lineup receipts remain exact.
+All 235 earlier acquisition identities and credited/withheld/unscored weeks through Week 12 are preserved; 17 new episodes produce 252 receipts. Future Week 14 additions receive no actual points.
+Two repeated synchronizer passes are fully idempotent. Weekly loader, History, Head-to-Head and Trophy Case chains produce identical factual state and analytics without warnings.
+Week 14 stays provisional and unlocked, with modelPendingWeek 14; the exact Week 13 model, Power and odds remain published. This audit invokes no model simulation or forecast recalculation.
+
+Scope: independent static/runtime factual audit. No repository file or baseline snapshot was modified. Browser verification belongs to a later phase.
+
+MAKERS WEEK 14 PHASE 2 INDEPENDENT ANALYTICS QA — PASS
+977 assertions; 0 failures.
+
+Phase 2 facts only. No forecasts, odds, or editorial generated. No repository edits.
+Legal lineup maxima independently enumerate RB/WR pairs, TE and remaining flex, with fixed QB/K/DEF maxima; null bye receipts and IR/IL/NA/RES slots excluded. This is hindsight analysis, not a claim of reasonable pregame choices. Acquisition ownership intervals are rebuilt from dated events and normalized completed-roster receipts.
+
+All 120 prior lineup autopsies are identical. All 235 prior acquisition identities and credited Weeks 1–12 are preserved.
+{
+  "priorAutopsies": 120,
+  "currentAutopsies": 130,
+  "priorAcquisitions": 235,
+  "currentAcquisitions": 252,
+  "newAcquisitions": 17,
+  "transactions": 303,
+  "week13CreditedEpisodes": 68,
+  "week13CreditedPoints": 605.94,
+  "newEpisodeWeek13Credits": 8,
+  "newEpisodeWeek13Points": 50.58,
+  "week13PointsLeft": 129.14,
+  "week13DecisionLosses": 2
+}
+
+Week 13 hindsight legal maxima:
+Jim: actual 86.30; optimal 121.22; left 34.92; opponent Chris 113.98; decision loss True
+Nick: actual 116.76; optimal 123.56; left 6.80; opponent Max 107.22; decision loss False
+Max: actual 107.22; optimal 108.42; left 1.20; opponent Nick 116.76; decision loss False
+Chris: actual 113.98; optimal 135.58; left 21.60; opponent Jim 86.30; decision loss False
+TomD: actual 94.32; optimal 103.56; left 9.24; opponent Andrew 92.92; decision loss False
+Nate: actual 85.16; optimal 86.24; left 1.08; opponent Tommy 118.98; decision loss False
+Andrew: actual 92.92; optimal 113.42; left 20.50; opponent TomD 94.32; decision loss True
+Adam: actual 76.30; optimal 86.40; left 10.10; opponent Billy 108.86; decision loss False
+Tommy: actual 118.98; optimal 129.18; left 10.20; opponent Nate 85.16; decision loss False
+Billy: actual 108.86; optimal 122.36; left 13.50; opponent Adam 76.30; decision loss False
+
+Ten raw phantom scores are cleared; all twelve Week 13 bye receipts remain null. Acquisition production does not count a bye as a scored zero. Tre Tucker and Mike Washington Jr. remain explicitly unscored owned bye weeks.
+
+Full evidence: phase2-analytics-independent.json
+
+ROOT INTEGRATION
+78 source/historical/pending-state checks passed. Four dependency chains each include exactly the seven new modules in dependency order. Current model remains the exact Week13 snapshot until Phase3; new Week14 forecasts remain provisional. The baseline original Week13 preview and all37 historical model/editorial/stock/grading properties remain exact.

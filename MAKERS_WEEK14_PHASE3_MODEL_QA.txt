@@ -1,0 +1,351 @@
+THE MAKERS — WEEK 14 PHASE 3 MODEL AND ANALYTICS QA
+
+Status: PASS, with one protected pre-existing historical source discrepancy documented below.
+Source: MAKERS_2026_W14_WEDNESDAY.json
+Capture: December 9, 2026 at 1:32 a.m. Pacific (2026-12-09T09:32:43.206Z)
+Source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+Model SHA256: bd39425dd2b710876e331dc6371fe1d73b5b1d18328ac1f4fd8344271e4ce6a4
+
+INDEPENDENT NUMERICAL VERIFICATION
+287 numerical assertions passed. Independent array simulation matches the original
+24,000-trial, seed-20260901 engine on all 70 current odds/seed fields, and independently
+reproduces all 70 prior Week 13 fields. Original preseason strengths, RNG draw order,
+score/probability formulas, Power, forecasts, SOS and rank-based stock are unchanged.
+There are 65 actual finals and five remaining Week 14 regular-season games.
+
+235 integrated preservation/contract assertions passed. All four production chains
+load 101 modules and agree. All 13 old forecast locks, 37 guarded archive properties,
+Phase 2 weekly objects through Week 13, original grading history, source facts,
+130 autopsies and 252 acquisition episodes remain exact. All 14 current receipts are
+now locked. The previous model is the exact Week 13 snapshot; pending state is clear.
+Same-source rerun, conflicting-lock protection and out-of-week guards pass.
+
+ROOT INTEGRATION
+113 checks passed: all four chains agree on season/data/imports/history/models and
+analytics. The Phase 2 factual and acquisition state is unchanged. No warnings.
+
+CURRENT MODEL
+Jim: playoffs 100.0%, bye 100.0%, title 32.7%, Toilet 0.0%.
+Billy: playoffs 100.0%, bye 44.4%, title 14.6%, Toilet 0.0%.
+TomD: playoffs 100.0%, bye 55.6%, title 21.3%, Toilet 0.0%.
+Nick: playoffs 100.0%, bye 0.0%, title 16.1%, Toilet 0.0%.
+Max: playoffs 100.0%, bye 0.0%, title 4.6%, Toilet 0.0%.
+Tommy: playoffs 55.1%, bye 0.0%, title 4.1%, Toilet 11.1%.
+Chris: playoffs 12.6%, bye 0.0%, title 1.5%, Toilet 17.3%.
+Andrew: playoffs 24.6%, bye 0.0%, title 4.8%, Toilet 8.4%.
+Nate: playoffs 7.8%, bye 0.0%, title 0.4%, Toilet 32.1%.
+Adam: playoffs 0.0%, bye 0.0%, title 0.0%, Toilet 31.0%.
+
+THE MAKERS 2026 WEEK 14 — INDEPENDENT PHASE 3 ARITHMETIC AND STATUS AUDIT
+
+PASS: 640 checks; zero failures. No simulation calls.
+Candidate SHA256: bd39425dd2b710876e331dc6371fe1d73b5b1d18328ac1f4fd8344271e4ce6a4
+Source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+
+All five frozen forecasts reproduce independently from the unchanged Makers forecast formula and original preseason draft ranks. Yahoo mean 102.194; league PPG 106.292; live adjustment weight 70%.
+Jim 100.22 — Adam 84.84; Yahoo 94.68 — 87.09
+Nick 110.47 — Andrew 105.32; Yahoo 109.61 — 105.05
+Max 104.80 — Tommy 101.85; Yahoo 106.10 — 103.73
+Chris 109.58 — Nate 98.44; Yahoo 109.37 — 99.08
+TomD 116.39 — Billy 90.02; Yahoo 118.77 — 88.46
+
+All 65 completed games graded against the thirteen original locked prediction receipts. Week 13: both models 2–3. Makers score/margin MAE 11.65/17.56; Yahoo 11.77/16.90. Season: Makers 44/65, score/margin MAE 17.58/25.11; Yahoo 42/65, 17.51/24.69.
+Every prior lock remains unchanged. Week 14 freezes exact forecasts, clears modelPendingWeek and sets locked status with the supplied capture timestamp. Reapplication is idempotent; a conflicting previously locked receipt is preserved with a warning.
+All 243 tie-inclusive Week 14 record outcomes confirm five clinched playoff teams: Jim, Billy, TomD, Nick and Max. Adam is the sole mathematical elimination. Each of Tommy, Chris, Nate and Andrew retains a demonstrated last-berth path.
+Tommy clinches with a win or tie. If Tommy loses, compare final PF among Tommy and the winner of Chris–Nate, plus Andrew if Andrew beats Nick. If Chris–Nate ties, neither reaches six wins. Andrew must win to reach six wins. If both other fixtures tie or Andrew loses while Chris–Nate ties, Tommy remains alone at six wins.
+The winner of Billy–TomD earns a bye. Jim earns a bye with a win. If Jim loses, final PF decides the remaining bye between Jim and the Billy–TomD loser.
+If Billy–TomD ties, Billy remains 24.88 PF ahead of TomD and clinches a bye. Jim wins: Jim and Billy have byes. Jim loses: Billy and TomD have byes. Jim ties: Billy has a bye, and Jim versus TomD final PF decides the other; TomD must erase a 196.12 PF deficit. If Billy–TomD is decisive and Jim ties, Jim earns the other bye.
+Strict PF advantages are established. Exact final PF ties require the league secondary tiebreak rule and are not assigned an invented outcome.
+Source clinch markers and arithmetic elimination match the frozen model status. No probability is treated as a formal clinch. No repository files or earlier snapshots were changed.
+
+MAKERS WEEK 14 PHASE 3 FACTUAL BRIEFING — PASS_WITH_DOCUMENTED_HISTORICAL_DISCREPANCY
+57 assertions; 56 passes; 0 unresolved failures; one pre-existing protected historical discrepancy.
+Facts only. No forecasts or articles. Full receipts are in phase3-factual-briefing.json.
+
+H2H (all archived stages; first manager perspective):
+Week 14 upcoming: Nick 4-4 Andrew; regular 3-4; postseason 1-0; latest 2026 Week 5 185.20-89.06.
+Week 14 upcoming: Jim 7-4 Adam; regular 5-4; postseason 2-0; latest 2026 Week 5 120.24-125.56.
+Week 14 upcoming: TomD 2-1 Billy; regular 2-1; postseason 0-0; latest 2026 Week 5 91.66-70.74.
+Week 14 upcoming: Chris 3-5 Nate; regular 2-5; postseason 1-0; latest 2026 Week 5 120.06-155.80.
+Week 14 upcoming: Tommy 2-4 Max; regular 2-4; postseason 0-0; latest 2026 Week 5 70.80-138.30.
+Week 13 completed: TomD 2-7 Andrew; regular 2-5; postseason 0-2; latest 2026 Week 13 94.32-92.92.
+Week 13 completed: Jim 2-5 Chris; regular 2-5; postseason 0-0; latest 2026 Week 13 86.30-113.98.
+Week 13 completed: Nick 3-5 Max; regular 3-4; postseason 0-1; latest 2026 Week 13 116.76-107.22.
+Week 13 completed: Adam 1-3 Billy; regular 1-3; postseason 0-0; latest 2026 Week 13 76.30-108.86.
+Week 13 completed: Tommy 8-2 Nate; regular 7-2; postseason 1-0; latest 2026 Week 13 118.98-85.16.
+
+CURRENT SEASON ALL-PLAY:
+1. Jim: 93-24-0, expected wins 10.333, actual wins 9, schedule luck -1.333, streak L1.
+2. Nick: 76-41-0, expected wins 8.444, actual wins 7, schedule luck -1.444, streak W2.
+3. Billy: 71-46-0, expected wins 7.889, actual wins 9, schedule luck +1.111, streak W1.
+4. Max: 63-54-0, expected wins 7.000, actual wins 7, schedule luck +0.000, streak L1.
+5. TomD: 58-59-0, expected wins 6.444, actual wins 9, schedule luck +2.556, streak W5.
+6. Andrew: 54-63-0, expected wins 6.000, actual wins 5, schedule luck -1.000, streak L3.
+7. Tommy: 48-69-0, expected wins 5.333, actual wins 6, schedule luck +0.667, streak W1.
+8. Nate: 47-70-0, expected wins 5.222, actual wins 5, schedule luck -0.222, streak L5.
+9. Chris: 46-71-0, expected wins 5.111, actual wins 5, schedule luck -0.111, streak W2.
+10. Adam: 29-88-0, expected wins 3.222, actual wins 3, schedule luck -0.222, streak L2.
+
+ARCHIVE SCORE RECORDS:
+highestScore: 187.86
+lowestScore: 42.98
+largestMargin: 100.56
+closestMargin: 0.40
+highestCombined: 303.87
+New Week 13 archive score records: []
+Longest regular-season win/loss streaks: 10/9.
+
+PLAYOFF CONDITIONS:
+{
+  "basis": "Saved standings and the remaining Week 14 schedule. Six qualifiers, top two byes. The site ranks equal records by final points for. Exact PF ties require the configured next tiebreaker; do not invent its result. No probability or score distribution assumed.",
+  "confirmedSourceClinches": [
+    "Jim",
+    "Billy",
+    "TomD",
+    "Nick",
+    "Max"
+  ],
+  "mathematicallyEliminated": [
+    "Adam"
+  ],
+  "sixthBerth": {
+    "Tommy": "A win or tie clinches a berth. With a loss, he finishes 6–8 and needs to finish ahead on PF of every other 6–8 team. If Chris–Nate ties and Andrew does not win, Tommy qualifies even with a loss.",
+    "Chris": "Must beat Nate and have Tommy lose, then lead Tommy and (if Andrew wins) Andrew on final PF. Starting cushion over Tommy 99.30; over Andrew 5.76.",
+    "Nate": "Must beat Chris and have Tommy lose, then lead Tommy and (if Andrew wins) Andrew on final PF. Starting cushion over Tommy 64.18; starting deficit to Andrew 29.36.",
+    "Andrew": "Must beat Nick and have Tommy lose, then lead Tommy and the Chris–Nate winner on final PF. If Chris–Nate ties, only Tommy remains in the six-win comparison. Starting cushion over Tommy 93.54; deficit to Chris 5.76; cushion over Nate 29.36.",
+    "precision": "Neither a Chris win, Nate win, nor Andrew win alone clinches. Tommy is not mathematically eliminated by a loss because large PF swings remain possible."
+  },
+  "byeRace": {
+    "Jim": "A win guarantees a bye. With a decisive Billy–TomD game, a Jim tie also guarantees a bye. If Jim loses, he needs the PF tiebreak against the Billy–TomD loser; if Billy–TomD ties, a Jim loss leaves him third.",
+    "BillyOrTomD": "The winner of Billy–TomD clinches a bye. If Jim does not win, that winner is the No. 1 seed. If Jim wins, their final PF decides No. 1. The loser can earn the other bye only if Jim loses and the loser overtakes Jim on PF.",
+    "tieEdge": "If Billy–TomD ties, both finish 9–4–1: a Jim win makes Jim No. 1 with the other bye decided by their PF; a Jim loss gives both a bye; a Jim tie makes all three 9–4–1 and PF decides seeds 1–3.",
+    "initialPFCushions": {
+      "JimOverBilly": 171.24,
+      "JimOverTomD": 196.12,
+      "BillyOverTomD": 24.88
+    },
+    "precision": "No bye is certified as already clinched by the source. A rounded 100% model estimate must not be presented as an unconditional mathematical clinch."
+  },
+  "otherSeeds": "Nick and Max are already in; they can finish with at most eight wins, below the top-three floor of nine. Tommy can reach seven wins and potentially enter their PF seeding tie, so a Tommy win guarantees qualification, not an exact sixth seed.",
+  "punishment": "Draft-handle and board duty at the following year’s draft; postseason Toilet Bowl outcome determines punishment. Regular-season last place alone is not the punishment result."
+}
+
+ROSTER CAUTIONS:
+Jim has the sole empty starter (QB); Bryce Young is already on his bench at 20.68 projected. Dak Prescott is on bye.
+Billy starts the sole Week 14 bye player (CeeDee Lamb, also Q). KC Concepcion Jr. is on his own bench at 9.00; Jordyn Tyson at 5.64.
+Tagged starters: Nick Jahmyr Gibbs Q; Max Tee Higgins Q; TomD Brock Bowers Q; Billy Ollie Gordon II Q and CeeDee Lamb Q.
+Source-only availability: 100 available players, 89 FA and 11 W. Saved availability/statuses may change after capture.
+
+PROTECTED HISTORY:
+Makers founded 2003; complete statistical archive starts 2022.
+Billy is a distinct franchise beginning 2025; no El Rubio inheritance.
+No commissioner words were supplied; League Desk copy must not be attributed to the commissioner.
+All injury/status/opponent/projection/availability facts describe this saved capture, not a live news check.
+Week 13 completed-matchup projections are postgame snapshots, not historical forecast locks.
+Waiver dates mean the displayed waiver date; do not imply unavailable through the entire date.
+No article drafts or forecasts were generated for this briefing.
+
+PRE-EXISTING HISTORICAL DISCREPANCY:
+{
+  "status": "Documented pre-existing protected discrepancy; no historical changes authorized or made.",
+  "manager": "Max",
+  "season": 2025,
+  "aggregateSeasonPF": 1504.34,
+  "gameLogSeasonPF": 1540.34,
+  "difference": 36.0,
+  "currentAggregateCareerPF": 7355.08,
+  "currentGameLogCareerPF": 7391.08,
+  "aggregateSources": [
+    "makers/data.js: MAKERS_DATA.seasons[2025].standings Max row (line 1)",
+    "makers/season-2025.html: Max standing row (line 4)",
+    "makers/data.js: MAKERS_DATA.records Max PF 5909.24 before 2026 (line 1)"
+  ],
+  "gameLogSource": "makers/data.js: MAKERS_DATA.gameLog, year 2025 / Regular Season / Max, Weeks 1–14 (line 1)",
+  "weeklyScores": [
+    {
+      "year": 2025,
+      "week": 1,
+      "round": "Week 1",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 73.98,
+      "opponent": "Andrew",
+      "opponentScore": 95.08,
+      "result": "L",
+      "margin": -21.1
+    },
+    {
+      "year": 2025,
+      "week": 2,
+      "round": "Week 2",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 121.1,
+      "opponent": "Adam",
+      "opponentScore": 113.68,
+      "result": "W",
+      "margin": 7.42
+    },
+    {
+      "year": 2025,
+      "week": 3,
+      "round": "Week 3",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 122.02,
+      "opponent": "Jim",
+      "opponentScore": 122.52,
+      "result": "L",
+      "margin": -0.5
+    },
+    {
+      "year": 2025,
+      "week": 4,
+      "round": "Week 4",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 94.62,
+      "opponent": "Nate",
+      "opponentScore": 119.7,
+      "result": "L",
+      "margin": -25.08
+    },
+    {
+      "year": 2025,
+      "week": 5,
+      "round": "Week 5",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 121.72,
+      "opponent": "Chris",
+      "opponentScore": 104.06,
+      "result": "W",
+      "margin": 17.66
+    },
+    {
+      "year": 2025,
+      "week": 6,
+      "round": "Week 6",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 112.94,
+      "opponent": "Billy",
+      "opponentScore": 82.32,
+      "result": "W",
+      "margin": 30.62
+    },
+    {
+      "year": 2025,
+      "week": 7,
+      "round": "Week 7",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 139.18,
+      "opponent": "Nick",
+      "opponentScore": 68.16,
+      "result": "W",
+      "margin": 71.02
+    },
+    {
+      "year": 2025,
+      "week": 8,
+      "round": "Week 8",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 137.98,
+      "opponent": "TomD",
+      "opponentScore": 89.02,
+      "result": "W",
+      "margin": 48.96
+    },
+    {
+      "year": 2025,
+      "week": 9,
+      "round": "Week 9",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 114.56,
+      "opponent": "Tommy",
+      "opponentScore": 101.1,
+      "result": "W",
+      "margin": 13.46
+    },
+    {
+      "year": 2025,
+      "week": 10,
+      "round": "Week 10",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 134.8,
+      "opponent": "Andrew",
+      "opponentScore": 137.8,
+      "result": "L",
+      "margin": -3.0
+    },
+    {
+      "year": 2025,
+      "week": 11,
+      "round": "Week 11",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 97.04,
+      "opponent": "Adam",
+      "opponentScore": 66.04,
+      "result": "W",
+      "margin": 31.0
+    },
+    {
+      "year": 2025,
+      "week": 12,
+      "round": "Week 12",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 85.86,
+      "opponent": "Jim",
+      "opponentScore": 124.38,
+      "result": "L",
+      "margin": -38.52
+    },
+    {
+      "year": 2025,
+      "week": 13,
+      "round": "Week 13",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 100.08,
+      "opponent": "Nate",
+      "opponentScore": 63.44,
+      "result": "W",
+      "margin": 36.64
+    },
+    {
+      "year": 2025,
+      "week": 14,
+      "round": "Week 14",
+      "stage": "Regular Season",
+      "manager": "Max",
+      "team": "Predacious Fungi",
+      "score": 84.46,
+      "opponent": "Chris",
+      "opponentScore": 100.84,
+      "result": "L",
+      "margin": -16.38
+    }
+  ],
+  "unchangedFromBaseline": true,
+  "otherCareerPFDifferences": [],
+  "editorialRule": "Avoid an unqualified Max career-PF figure. Current 2026 PF, W/L, PA, moves and all H2H results reconcile and are unaffected."
+}
