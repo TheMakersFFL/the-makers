@@ -68,6 +68,11 @@
       await load('week13-completed.js');
       await load('week13-transactions.js');
       await load('week13-available.js');
+      await load('week14-import.js');
+      await load('week14-rosters.js');
+      await load('week14-completed.js');
+      await load('week14-transactions.js');
+      await load('week14-available.js');
       await load('makers-weekly-sync.js');
       await load('week3-prediction-lock.js');
       await load('makers-engine.js');
@@ -103,6 +108,8 @@
       await load('week13-phase2-consistency.js');
       await load('week13-models.js');
       await load('week13-editorial.js');
+      await load('week14-history-preservation.js');
+      await load('week14-phase2-consistency.js');
       await load('league-analytics.js');
       if((document.body.dataset.page||'')==='waivers'){
         await load('api-config.js');
