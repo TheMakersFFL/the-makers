@@ -1,0 +1,50 @@
+THE MAKERS 2026 WEEK 14 — INDEPENDENT PHASE 1 SOURCE AUDIT
+
+Status: PASS_WITH_DOCUMENTED_SOURCE_CORRECTIONS. 1973 checks; 0 failures.
+Source SHA256: 017fb0f9f2cc5b1bd2baad29b2abb6c36af4c99008e646c42f30c62019f63a74
+Baseline: c8e9cefe73de7516d178bc4457000acd1442bf28
+
+Source is The Makers league 471058, collector 1.3.9, captured December 9, 2026 at 09:32:43.206 UTC. Original validation=false is preserved verbatim. The attachment remains unchanged.
+Nine non-owner roster tables have an Action column absent from the owner table. Exact saved rows restore actual scores, projections, bye weeks and percentages. All 90 starter scores, all ten final scores, all ten postgame projection totals and all ten current projection totals reconcile.
+311 real roster rows independently verified: 291 numeric rows and 20 compact BYE rows. Completed lineups: 157 players, 145 numeric actuals, twelve true BYE nulls. Ten erroneous 13-point BYE values (130 phantom bench points) are cleared.
+Current rosters: 154 real players; 89 occupied starting slots; 88 numeric starter projections. Jim has a genuinely empty QB slot; Billy has CeeDee Lamb starting on bye. Eight current BYE players retain null scores/projections. No replacements are inserted.
+All ten printed standings ranks verified. Jim, Billy, TomD, Nick and Max have source-confirmed playoff clinches; Nick and Max are newly clinched. Canonical IDs and current Yahoo aliases agree with the prior Makers snapshot.
+All ten records and PF/PA roll forward exactly. Aggregate PF = PA = 13,817.96; wins = losses = 65.
+All ten FAAB balances reconcile: $440 prior minus $40 new spending = $400 remaining. Jim spent $8; TomD $8; Max $3; Chris $4; Tommy $17. All spending is from nine December 9 waiver claims; Andrew also had a $0 claim.
+25 visible transactions are distinct: 22 new records and three overlaps. No trade is present. Expected season ledger after import: 303 records (281 prior plus 22 new).
+All source transaction costs, including fourteen null free-agent/drop costs, are preserved unchanged. The actual synchronization ledger season.recentTransactions and prior normalized source agree on all 22 new identities. TomD's Tyler Allgeier free-agent addition at December 2, 5:39 am matches the existing null-cost receipt exactly. Enriched analytics transactions use zero for arithmetic; that derived field must not define synchronization identity.
+All 100 available-player rows independently verified: QB 15 / RB 25 / WR 25 / TE 15 / K 10 / DEF 10; 89 free agents and 11 waiver players. J.K. Dobbins is already present; no missing candidate is added. Source availability and waiver dates restored, unverified seasonRank cleared, projectionRank retained explicitly.
+Raw captures, account text and private source URLs are excluded from the candidate. Canonical Billy and historical El Rubio identities remain separate. No historical files, model or repository source is edited by this audit.
+
+LIMITATIONS
+Visible transactions do not certify complete historical pagination. Postgame projections must not overwrite prior forecast locks. Injury tags and current projections are the supplied Wednesday snapshot.
+
+WEEK 13 FINALS
+TomD 94.32 — Andrew 92.92; margin 1.40
+Jim 86.30 — Chris 113.98; margin 27.68
+Nick 116.76 — Max 107.22; margin 9.54
+Adam 76.30 — Billy 108.86; margin 32.56
+Tommy 118.98 — Nate 85.16; margin 33.82
+
+WEEK 14 CAPTURED YAHOO PROJECTIONS
+Nick 109.61 — Andrew 105.05
+Jim 94.68 — Adam 87.09
+TomD 118.77 — Billy 88.46
+Chris 109.37 — Nate 99.08
+Tommy 103.73 — Max 106.10
+
+STANDINGS
+1. Jim: 9-4-0, PF 1601.68, PA 1237.28, L-1, FAAB $20; CLINCHED PLAYOFFS
+2. Billy: 9-4-0, PF 1430.44, PA 1347.98, W-1, FAAB $61; CLINCHED PLAYOFFS
+3. TomD: 9-4-0, PF 1405.56, PA 1276.62, W-5, FAAB $18; CLINCHED PLAYOFFS
+4. Nick: 7-6-0, PF 1582.48, PA 1422.98, W-2, FAAB $34; CLINCHED PLAYOFFS
+5. Max: 7-6-0, PF 1445.84, PA 1377.56, L-1, FAAB $33; CLINCHED PLAYOFFS
+6. Tommy: 6-7-0, PF 1240.30, PA 1442.60, W-1, FAAB $13
+7. Chris: 5-8-0, PF 1339.60, PA 1336.96, W-2, FAAB $50
+8. Andrew: 5-8-0, PF 1333.84, PA 1485.06, L-3, FAAB $24
+9. Nate: 5-8-0, PF 1304.48, PA 1462.80, L-5, FAAB $82
+10. Adam: 3-10-0, PF 1133.74, PA 1428.12, L-2, FAAB $65
+
+ROOT BASELINE / SOURCE INTEGRATION
+125 baseline checks reproduce all four production chains, all70 prior odds fields, all10 Power/SOS values and the separate Billy/El Rubio histories. The baseline retains60 finals,318 historical games,13 imports,13 locks,120 autopsies,235 acquisitions and281 transactions. All37 guarded historical properties are inventoried for preservation.
+54 independent root source checks reconcile all standings/FAAB changes and the exact Week14 schedule. 75 normalized-source preservation/privacy/total checks pass. Free-agent null costs remain unchanged; the analytics enrichment to zero is not a second transaction.
