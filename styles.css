@@ -178,3 +178,9 @@ html,body{max-width:100%}body{-webkit-text-size-adjust:100%;text-size-adjust:100
 .playoff-edition .weekly-full-copy h2{font-size:clamp(28px,3vw,40px);line-height:1.09;margin:12px 0 22px}
 .weekly-breakdown-card p{white-space:pre-line}
 @media(max-width:850px){.playoff-edition{grid-template-columns:minmax(0,1fr)}.bracket-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Weekly labels on the dark league panels */
+.gotw > .kicker, .toilet-wrap > .kicker, .callout > .kicker { color:#f1d28e }
+.makers-loading { min-height:40vh; display:grid; place-content:center; gap:10px; text-align:center; background:#2a0909; color:#fffaf0 }
+.makers-loading b {font:700 clamp(30px,5vw,52px) Georgia,serif}
+.makers-loading span {color:#f1d28e; font-size:14px}
