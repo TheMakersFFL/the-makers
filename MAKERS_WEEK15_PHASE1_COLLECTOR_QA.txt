@@ -1,0 +1,13 @@
+THE MAKERS   /   WEEK 15   /   SOURCE AUDIT
+Passed 3,330 source checks after corrections. League 471058, collector 1.3.9.
+Captured December 16, 2026 at 11:03 p.m. Pacific. Original validation and the file remain intact.
+Source SHA-256  fe26edd667640fad791b7ee2ddfab7c120605fe503c606706165257a29d86a2e
+Production baseline  3a462f41b9df7aa8d65b1d13cc7b917eafe08bef
+
+The matchup cards establish all ten seeds and records. Week 14 has five finals. Jim and TomD get byes in the championship bracket. Chris, Andrew, Nate and Adam are idle. Only Billy vs Tommy and Nick vs Max are scheduled. The erroneous live Jim vs Adam row was excluded.
+
+Verified all 308 roster rows, including 278 corrections. Restored shifted values and removed 98 phantom bench points on seven byes. All nine bye rows have null scores. The 90 starters, ten final scores, ten postgame projections and ten current Yahoo totals reconcile. There are 155 completed players and 153 current players. Nick has six starters totaling 74.94. The two distinct empty labels represent three openings under the lineup rules, both RBs and the flex. No substitutions were made.
+
+The 100 available players include 93 free agents and seven on waivers. GP and projection rank refer to the selected week. No unverified season rank was assigned. The transaction capture has 25 moves. Corrected the direction of the Pacheco drop in the Sanders transaction and restored nine status tags. All ten balances reconcile to $336 after $64 in new spending. The current export supplies waiver priority. Total PF and PA each equal 14,893.34.
+
+The visible list ends on December 9 at 12:45 p.m. The preceding snapshot and Week 14 lineups indicate earlier changes involving Jim's and Chris's rosters outside that list. No fees or transactions were invented. Raw pages, account text and private links stay outside the public release.
