@@ -1,0 +1,14 @@
+THE MAKERS   /   WEEK 15   /   MODELS AND PREDICTIONS
+The prior Week 14 model reproduced across 349 fields. Both weeks passed 100 comparisons each with the original engine, including every odds field. The integrated Week 15 snapshot passed 382 field comparisons and 111 integration checks. All 14 earlier locks remain unchanged.
+
+Week 14 winner picks were 4–1 for both systems. The Makers finished the regular season at 48–22 with a 17.47 average absolute team score error. Yahoo finished at 46–24 and 17.49. Week 14 team score errors averaged 15.91 and 17.17 respectively.
+
+Two Wednesday locks, both ungraded
+Nick vs Max       Makers 80.01–104.54    Yahoo 74.94–106.53
+Tommy vs Billy    Makers 107.83–100.25   Yahoo 110.84–101.04
+
+The four playing teams supply the 98.3375 projection mean. Nick's six starters retain their captured projections. Power remains 28% preseason and 72% live. Stock tracks draft rank movement. Jim leads Power at 83.60, followed by TomD at 75.06 and Nick at 72.78.
+
+The 24,000 trials use seed 20260901, the original preseason strengths, a fixed bracket and the ten final seeds. All 70 regular-season games have been completed. Championship estimates are Jim 33.4%, TomD 27.8%, Nick 15.8%, Billy 10.8%, Tommy 7.4% and Max 4.7%. Last-place estimates are Nate 39.3%, Adam 31.0%, Chris 19.0% and Andrew 10.6%. Displayed totals can differ from 100% due to rounding.
+
+The 2025 Max PF discrepancy remains untouched. The standings show 1,504.34 while the fourteen scores add to 1,540.34. Neither affects the 2026 model.
