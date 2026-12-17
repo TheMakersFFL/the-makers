@@ -1,18 +1,29 @@
 (function(){
   'use strict';
-  const bust='makers-20261216-w15p5';
+  const bust='makers-20261216-w15p6';
+  const asset=file=>file+(file.includes('?')?'&':'?')+'v='+bust;
+  const preload=file=>{
+    const link=document.createElement('link');
+    link.rel='preload';
+    link.as='script';
+    link.href=asset(file);
+    document.head.appendChild(link);
+  };
   const load=file=>new Promise((resolve,reject)=>{
     const s=document.createElement('script');
-    s.src=file+(file.includes('?')?'&':'?')+'v='+bust;
+    s.src=asset(file);
     s.onload=resolve;
     s.onerror=()=>reject(new Error('Failed to load '+file));
     document.head.appendChild(s);
   });
-  (async()=>{
-    try{
+  // Visit one route-specific list twice. Resource hints fetch in parallel.
+  // Only the script pass runs code, in order, with the original failure handling.
+  async function visit(load,execute){
       await load('season-2026.js');
-      const season=window.MAKERS_2026||{};
-      window.MAKERS_DRAFT_RANKINGS=JSON.parse(JSON.stringify(season.draftRankings||season.powerRankings||[]));
+      if(execute){
+        const season=window.MAKERS_2026||{};
+        window.MAKERS_DRAFT_RANKINGS=JSON.parse(JSON.stringify(season.draftRankings||season.powerRankings||[]));
+      }
       await load('weekly-import.js');
       await load('week4-import.js');
       await load('week4-rosters-a.js');
@@ -128,7 +139,20 @@
       }
       await load('live.js');
       await load('site.js');
+  }
+  (async()=>{
+    const status=document.createElement('div');
+    status.className='makers-loading';
+    status.setAttribute('role','status');
+    status.innerHTML='<b>The Makers</b><span>Loading the league archive…</span>';
+    document.body.appendChild(status);
+    try{
+      if(document.createElement('link').relList?.supports?.('preload')){
+        await visit(preload,false).catch(()=>{});
+      }
+      await visit(load,true);
     }catch(err){
+      status.remove();
       console.error('Makers weekly loader failed',err);
       document.body.insertAdjacentHTML('beforeend','<div class="notice"><b>Site update failed to load.</b> Refresh the page to retry.</div>');
     }
