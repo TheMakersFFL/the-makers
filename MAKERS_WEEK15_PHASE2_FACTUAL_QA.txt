@@ -1,0 +1,8 @@
+THE MAKERS   /   WEEK 15   /   FACTUAL IMPORT
+Passed 9,141 independent checks and 111 integration checks. Four loading paths agree on the schedule, data and import history. Two synchronization replays left the season unchanged. The Week 3 guard correctly retained its original receipt on replay.
+
+All ten standings, budgets and priorities reconcile. The season now has 70 finals with equal PF and PA and 70 wins and losses. All 318 prior games survive for a 388-game archive. All 14 earlier prediction locks, previous imports, existing lineup scores, articles and model history were preserved. Both quarterfinals are provisional, pending the forecast lock.
+
+The ledger contains 328 captured transactions, up from 303. The 25 new moves include 21 adds and 22 drops. Fifteen unknown fees stay null. Ten waiver claims cost $64, including $54 on December 16. The roster changes outside the captured window involve the Ravens and Jaguars defenses for Jim, and Sam Darnold and Fernando Mendoza for Chris. The roster snapshots stand on their own. The activity log omits unverified events.
+
+All 140 lineup reviews and 273 acquisition episodes were checked. Nine new acquisitions earned 85.76 points in Week 14. No upcoming game earned points. The league left 118.60 on the bench. Max was the only manager whose best legal lineup could have changed the result. His optimal 130.50 would have beaten Tommy's 116.44.

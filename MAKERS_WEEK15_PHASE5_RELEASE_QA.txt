@@ -1,0 +1,14 @@
+THE MAKERS   /   WEEK 15   /   RELEASE AUDIT
+TheMakersFFL/the-makers  ·  December 16, 2026
+Base  3a462f41b9df7aa8d65b1d13cc7b917eafe08bef
+Release  week15-update-2026-12-16
+Backup  backup-pre-week15-2026-12-16
+Cache  makers-20261216-w15p5
+
+All 18 active HTML files and the weekly loader use the new release key. All four core dependencies agree in order across 111 modules. 118 JavaScript files and 30 inline scripts parse, all 385 active references share the release key, and all checked links resolve. The 28 legacy redirects are preserved. No private captures, account links or credential data were added.
+
+The prepublication tests exercised 51 page views, 1,443 internal link occurrences, all 17 weekly views, ten active franchises and the retired El Rubio profile. The integration audit passed 114 checks. The additional history and presentation audit passed 707 checks, including 110 directed H2H pairs, all 11 trophy rows, the 70 current-season H2H additions and a simulated menu open and close. The unmodified Week 3 protection warns only when historical scripts are deliberately replayed. The protected lock did not change.
+
+The playoffs now show the full edition, official seeds, two real quarterfinals and six idle managers. The projected Week 16 consolation games are separate. The War Room, franchise pages, schedule, odds, record book and season history recognize the end of the regular season. The new playoff appearances are counted once without assigning postseason wins. Week 14 articles, roster statuses and frozen forecasts are preserved. The transaction window is documented on the activity and acquisition pages.
+
+The local checks cover generated markup and behavior. Production browser checks and the Pages result are recorded separately in the completion report.
