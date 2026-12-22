@@ -1,0 +1,33 @@
+THE MAKERS   /   WEEK 16   /   MODELS AND PREDICTIONS
+Tuesday, December 22 at 6:36 a.m. Pacific, before December 23 waivers
+
+Five games locked for all ten teams. All 90 starters count exactly as submitted. The Yahoo projection average is 101.946. Makers Power Blend v1 keeps 87% of the team projection and 13% of that average, then adjusts for draft rank and regular-season scoring. The league averaged 106.381 points per team over 14 games.
+
+Matchup                Makers           Yahoo
+Jim vs Max            117.72–106.49    114.35–108.24
+TomD vs Billy         109.51–95.50     110.88–95.04
+Tommy vs Nick         101.67–116.20    103.22–116.00
+Chris vs Adam         104.81–84.55     103.73–87.20
+Nate vs Andrew         84.27–98.73      83.29–97.51
+
+Both systems picked Max and missed Billy. In Week 15 each went 1–1. The average team score error was 15.99 for the Makers and 16.80 for Yahoo. Across 72 graded games the Makers lead 49–23 to 47–25. Average team score errors are 17.42 and 17.47 respectively. Average margin errors are 25.58 and 25.51. The five new forecasts await results.
+
+The model retains 70 regular-season games, two postseason results and the ten final seeds. Power uses 28% preseason strength and 72% regular-season performance. The latter combines 58% win percentage and 42% scoring relative to the leader. Power and stock ranks stay unchanged because the quarterfinals did not affect regular-season standings.
+
+The 24,000 trials use seed 20260901, original preseason strengths and the confirmed Yahoo pairings. Billy and Max advanced. The model simulates only the remaining championship and Toilet Bowl paths. A loss in both Toilet Bowl games triggers draft duty. Nick and Tommy play for fifth. The playoff and bye columns preserve regular-season qualification.
+
+Manager      Power      Title      Last place
+Jim          83.60      37.6%          0.0%
+TomD         75.06      29.3%          0.0%
+Billy        65.20      20.6%          0.0%
+Nick         72.78       0.0%          0.0%
+Max          47.82      12.5%          0.0%
+Tommy        51.17       0.0%          0.0%
+Chris        57.00       0.0%         19.4%
+Andrew       67.70       0.0%         10.3%
+Nate         38.70       0.0%         39.3%
+Adam         33.22       0.0%         30.9%
+
+Each trial produced one champion and one last-place team. The displayed last-place probabilities sum to 99.9% after rounding.
+
+The Week 15 model reproduced across 382 fields and 100 original engine comparisons. The Week 16 model passed 714 independent checks, including a second simulation and a separate calculation from final scores, source cards, draft data and lineup rows. All 413 integrated field comparisons, 125 runtime checks and 118 integration checks passed. Replaying the scripts preserved the published state. A deliberate conflicting forecast in a test copy triggered the preservation guard. All 15 earlier forecast locks and prior model snapshots are intact.
