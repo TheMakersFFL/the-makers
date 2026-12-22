@@ -140,6 +140,7 @@
       await load('week16-history-preservation.js');
       await load('week16-phase2-consistency.js');
       await load('week16-models.js');
+      await load('week16-editorial.js');
       await load('league-analytics.js');
       if((document.body.dataset.page||'')==='waivers'){
         await load('api-config.js');
