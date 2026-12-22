@@ -1,0 +1,16 @@
+THE MAKERS   /   WEEK 16   /   RELEASE AUDIT
+TheMakersFFL/the-makers  ·  December 22, 2026
+Base  b84a7b9f3985ff7e87d138269f1261571f08afc2
+Backup  backup-pre-week16-2026-12-22
+Release  week16-update-2026-12-22
+Cache  makers-20261222-w16p5
+
+All 18 active entry points reference the new release. The weekly loader and three directly scripted pages share 120 modules in the same order. All 127 site scripts and 30 inline scripts pass syntax checks. All 412 versioned assets and 28 legacy redirects resolve. Eight loader tests cover both routes, with and without preload, including a simulated failed dependency. Raw Yahoo pages, private account links and credentials remain outside the release.
+
+All 51 page views passed 1,966 presentation checks, including 1,447 internal page links and 36 section destinations. The 17 weekly pages, ten active franchises and El Rubio’s archived profile render correctly. All 153 current players, 100 December 23 waiver rows, 336 transactions, 140 team schedule entries and five forecast pairs appear in the relevant views. The week page retains the original Week 15 article and two matchup previews alongside the recap.
+
+The history, trophy table, head-to-head matrix and simulated menu passed 707 checks. The two new games update the playoff records alone. All 70 regular-season games remain intact. The bracket includes two finals, five confirmed Week 16 matchups and the conditional Week 17 paths. All five picks are dated Tuesday before waivers. The waiver order is labeled December 16. The acquisition page explains Max’s $5 unitemized difference.
+
+The integrated data and articles passed 121 checks. The model passed 413 field comparisons and 125 runtime checks. The independent factual and editorial audits passed again. The Week 3 guard warns on deliberate replay and retains its prior forecast.
+
+The completion report records the deployment and live browser checks.
