@@ -94,7 +94,7 @@
       const existing=new Map((Y.results||[]).map(r=>[pairKey(r.week,r.teamA||r.home,r.teamB||r.away),r]));
       for(const m of finals){
         const a=canonical(m.teamA),b=canonical(m.teamB);if(!a||!b)continue;
-        existing.set(pairKey(m.week,a,b),{year:Number(Y.season)||2026,week:Number(m.week)||Number(I.completedWeek)||1,round:`Week ${Number(m.week)||Number(I.completedWeek)||1}`,stage:'Regular Season',status:'FINAL',teamA:a,teamB:b,managerA:TEAM_MANAGER[a]||'',managerB:TEAM_MANAGER[b]||'',scoreA:num(m.scoreA),scoreB:num(m.scoreB),source:'Makers Yahoo browser collector'});
+        existing.set(pairKey(m.week,a,b),{year:Number(Y.season)||2026,week:Number(m.week)||Number(I.completedWeek)||1,round:Number(m.week)===15?'Quarterfinal':`Week ${Number(m.week)||Number(I.completedWeek)||1}`,stage:Number(m.week)>14?'Postseason':'Regular Season',status:'FINAL',teamA:a,teamB:b,managerA:TEAM_MANAGER[a]||'',managerB:TEAM_MANAGER[b]||'',scoreA:num(m.scoreA),scoreB:num(m.scoreB),source:'Makers Yahoo browser collector'});
       }
       Y.results=[...existing.values()].sort((a,b)=>(a.week||0)-(b.week||0));
     }
@@ -131,7 +131,7 @@
           const same=canonical(m.teamA)===canonical(row[0]),ya=num(same?m.projA:m.projB),yb=num(same?m.projB:m.projA);
           const prior=oldByPair.get([canonical(row[0]),canonical(row[1])].sort().join('|'));
           if(existing?.locked&&prior)return prior;
-          return {teamA:row[0],teamB:row[1],meA:makersProjection(row[0],ya,meanYahoo,completed,data.standings),meB:makersProjection(row[1],yb,meanYahoo,completed,data.standings),yahooA:ya??0,yahooB:yb??0};
+          return {teamA:row[0],teamB:row[1],meA:makersProjection(row[0],ya,meanYahoo,Math.min(14,completed),data.standings),meB:makersProjection(row[1],yb,meanYahoo,Math.min(14,completed),data.standings),yahooA:ya??0,yahooB:yb??0};
         }).filter(Boolean);
         Y.predictionSnapshots[String(target)]={week:target,capturedAt:(existing?.locked?existing.capturedAt:(I.capturedAt||'')),phase:(existing?.locked&&existing.phase?existing.phase:'WEDNESDAY FORECAST'),source:(existing?.locked&&existing.source?existing.source:'Wednesday Yahoo collector + Makers Power Blend v1'),model:(existing?.locked&&existing.model?existing.model:'Makers Power Blend v1'),locked:existing?.locked===true,matchups:forecast};
       }
