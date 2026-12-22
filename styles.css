@@ -184,3 +184,22 @@ html,body{max-width:100%}body{-webkit-text-size-adjust:100%;text-size-adjust:100
 .makers-loading { min-height:40vh; display:grid; place-content:center; gap:10px; text-align:center; background:#2a0909; color:#fffaf0 }
 .makers-loading b {font:700 clamp(30px,5vw,52px) Georgia,serif}
 .makers-loading span {color:#f1d28e; font-size:14px}
+
+/* Week 16 bracket */
+#picks {scroll-margin-top:95px}
+.playoff-pair strong,.playoff-pair small,.playoff-pair em{display:block}
+.playoff-pair small{font-size:12px;line-height:1.3;font-weight:500;color:#63574e;margin-top:3px}
+.playoff-pair em{font:700 22px Georgia,serif;font-variant-numeric:tabular-nums;color:#691115;margin-top:6px}
+.bracket-col .playoff-pair{align-items:stretch}
+.playoff-pair span{display:flex;flex-direction:column;gap:3px}
+.playoff-pair em{margin-top:auto;padding-top:6px}
+.playoff-pair b{align-self:center}
+.bracket-col h3:not(:first-child){margin:18px 0 10px}
+.round-link{display:inline-block;margin-top:9px;font-size:14px;font-weight:800;color:#821613}
+.round-link:hover{text-decoration:underline}
+.playoff-archive summary{font-weight:800;cursor:pointer;color:#741616}
+.playoff-archive summary:hover{text-decoration:underline}
+.playoff-archive .weekly-full-copy{margin:16px 0}
+.playoff-archive p{white-space:pre-line}
+@media(max-width:850px){.bracket-grid.toilet,.bracket-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.bracket-col .playoff-pair{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr)}}
