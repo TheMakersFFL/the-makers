@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  const bust='makers-20261222-w16p5';
+  const bust='makers-20261230-w17p5';
   const asset=file=>file+(file.includes('?')?'&':'?')+'v='+bust;
   const preload=file=>{
     const link=document.createElement('link');
@@ -94,6 +94,11 @@
       await load('week16-completed.js');
       await load('week16-transactions.js');
       await load('week16-available.js');
+      await load('week17-import.js');
+      await load('week17-rosters.js');
+      await load('week17-completed.js');
+      await load('week17-transactions.js');
+      await load('week17-available.js');
       await load('makers-weekly-sync.js');
       await load('week3-prediction-lock.js');
       await load('makers-engine.js');
@@ -141,6 +146,10 @@
       await load('week16-phase2-consistency.js');
       await load('week16-models.js');
       await load('week16-editorial.js');
+      await load('week17-history-preservation.js');
+      await load('week17-phase2-consistency.js');
+      await load('week17-models.js');
+      await load('week17-editorial.js');
       await load('league-analytics.js');
       if((document.body.dataset.page||'')==='waivers'){
         await load('api-config.js');

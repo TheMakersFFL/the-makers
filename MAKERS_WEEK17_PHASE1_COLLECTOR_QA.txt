@@ -1,0 +1,21 @@
+THE MAKERS   /   WEEK 17   /   SOURCE AUDIT
+Passed 3,431 source checks after corrections. League 471058, collector 1.3.9.
+Captured Wednesday, December 30, 2026 at 10:47 p.m. Pacific, after the waiver run.
+Source SHA-256  918d7b1d8567a70df13da13c8822d1b8c6b7fcd4242bbfcad1f2ceb3a8fc9f42
+Production baseline  1f43a2cd6c11b8f8cd0a44b9b2e0d836b68830cb
+
+All five Week 16 results agree with Yahoo. Jim beat Max 109.58–94.94 and TomD beat Billy 90.70–88.54. Tommy finished fifth by beating Nick 100.04–97.74. Adam beat Chris 100.52–83.24 and Andrew beat Nate 87.74–56.50.
+
+The collector mistook Nick and Tommy’s Week 16 scores for another matchup. The Week 17 league page, schedule and eight active team pages show four games. Jim faces TomD for the championship, Max faces Billy for third, Andrew faces Adam for seventh and Chris faces Nate for ninth.
+
+Reconciled all ten final scores and postgame projections, eight Week 17 projections and two idle starter sums. Nick’s 115.70 and Tommy’s 102.57 are roster totals only. Recovered 138 of the 154 completed player rows and 137 of the 153 current rows from the original Yahoo columns. The Week 16 rosters have 88 starters. TomD’s flex and Nate’s quarterback slots were empty. Week 17 has 89 projected starters. Nate’s quarterback slot remains open. No lineup substitutions were made.
+
+The five Week 16 cards identify all ten regular-season seeds and records. PF and PA remain 14,893.34 each. The December 16 waiver priority order is the last verified list. The playoff export lacks a new priority table.
+
+The transaction window covers December 22 at 7:21 p.m. through December 30 at 8:43 a.m. Pacific. All 25 rows are new. They include 23 additions, 23 drops and 12 claims, three of them free. Five transaction status tags were restored. The first 19 moves reproduce all ten completed rosters and the last six reproduce the ten current rosters. There are no unexplained roster differences. The list has no overlap with the previous capture, so additional offsetting moves cannot be ruled out.
+
+Recorded spending was $40 on December 23, $3 on December 26 and $21 on December 30. Jim used $13, TomD $18 and Max $33. Their balances now join Adam’s at $0. The remaining league ledger fell from $276 to $212. No unobserved bids were assigned.
+
+All 100 available players are distinct and absent from league rosters. The pool includes 96 free agents. Baker Mayfield, Derrick Henry, Elic Ayomanor and the Texans clear waivers January 2. GP and projection ranks are weekly.
+
+The original collector file is unchanged. Original and corrected validation are both in the normalized data. Raw account text, private URLs and captures remain excluded.

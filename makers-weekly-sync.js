@@ -94,7 +94,7 @@
       const existing=new Map((Y.results||[]).map(r=>[pairKey(r.week,r.teamA||r.home,r.teamB||r.away),r]));
       for(const m of finals){
         const a=canonical(m.teamA),b=canonical(m.teamB);if(!a||!b)continue;
-        existing.set(pairKey(m.week,a,b),{year:Number(Y.season)||2026,week:Number(m.week)||Number(I.completedWeek)||1,round:Number(m.week)===15?'Quarterfinal':`Week ${Number(m.week)||Number(I.completedWeek)||1}`,stage:Number(m.week)>14?'Postseason':'Regular Season',status:'FINAL',teamA:a,teamB:b,managerA:TEAM_MANAGER[a]||'',managerB:TEAM_MANAGER[b]||'',scoreA:num(m.scoreA),scoreB:num(m.scoreB),source:'Makers Yahoo browser collector'});
+        existing.set(pairKey(m.week,a,b),{year:Number(Y.season)||2026,week:Number(m.week)||Number(I.completedWeek)||1,round:Number(m.week)===15?'Quarterfinal':Number(m.week)>15&&m.round?m.round:`Week ${Number(m.week)||Number(I.completedWeek)||1}`,stage:Number(m.week)>14?'Postseason':'Regular Season',status:'FINAL',teamA:a,teamB:b,managerA:TEAM_MANAGER[a]||'',managerB:TEAM_MANAGER[b]||'',scoreA:num(m.scoreA),scoreB:num(m.scoreB),source:'Makers Yahoo browser collector'});
       }
       Y.results=[...existing.values()].sort((a,b)=>(a.week||0)-(b.week||0));
     }
