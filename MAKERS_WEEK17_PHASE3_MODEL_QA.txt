@@ -1,0 +1,38 @@
+THE MAKERS   /   WEEK 17   /   MODELS AND PREDICTIONS
+Wednesday, December 30 at 10:47 p.m. Pacific, after waivers
+
+The four Yahoo game cards cover eight teams. Tommy beat Nick 100.04–97.74 in Week 16 for fifth. The collector repeated those final scores as a Week 17 prediction. Neither team has a Week 17 forecast. Their current lineups remain available on the franchise pages.
+
+Round      Managers             Makers            Yahoo
+Final      Jim vs TomD          126.27–116.78     123.70–118.77
+Third      Max vs Billy         106.04–103.56     107.24–103.84
+Seventh    Andrew vs Adam        99.66–89.94       98.10–92.92
+Ninth      Chris vs Nate         99.25–98.80       96.86–99.51
+
+Makers Power Blend v1 uses 87% of each team’s Yahoo projection and 13% of the eight playing teams’ average of 105.1175. It adjusts for draft rank and scoring relative to the 14-game regular-season average of 106.381. The 89 starting players across all ten rosters are the players entered on Wednesday. Nate’s open quarterback slot earns zero. Both systems pick Jim, Max and Andrew. The Makers favor Chris by 0.45 while Yahoo favors Nate by 2.65.
+
+The 24,000 trials used seed 20260901 and the original preseason team strengths. Each trial simulated Jim against TomD for the championship and Chris against Nate for ninth, with the higher seed first. Jim won 12,730 times and TomD won 11,270. Nate finished last 14,566 times and Chris finished last 9,434. The loser of that game supplies the draft handle and runs the board. Games for third and seventh cannot affect these odds.
+
+The seven postseason results count toward the archive and forecast grading. The 70 regular-season games determine seeds and Power. Power weights preseason team strength at 28% and regular-season performance at 72%. The latter weights winning percentage at 58% and scoring relative to the league leader at 42%. Stock movement measures the change from draft rank to Power rank. Both rankings remain unchanged. Playoff and bye percentages preserve final qualification.
+
+Seed   Manager     Power    Title    Last place
+  1    Jim         83.60    53.0%        0.0%
+  2    TomD        75.06    47.0%        0.0%
+  3    Billy       65.20     0.0%        0.0%
+  4    Nick        72.78     0.0%        0.0%
+  5    Max         47.82     0.0%        0.0%
+  6    Tommy       51.17     0.0%        0.0%
+  7    Chris       57.00     0.0%       39.3%
+  8    Andrew      67.70     0.0%        0.0%
+  9    Nate        38.70     0.0%       60.7%
+ 10    Adam        33.22     0.0%        0.0%
+
+Both models went 3–2 in Week 16. Both missed Tommy’s win over Nick and Adam’s win over Chris. The Makers lead 52–25 to Yahoo’s 50–27 across 77 graded games. Four new predictions remain ungraded.
+
+Mean absolute error     Makers    Yahoo
+Week 16 team score       14.19    13.66
+Week 16 margin           17.28    17.62
+Season team score        17.21    17.22
+Season margin            25.04    24.99
+
+The independent Week 16 calculation matched 413 fields and the full prior snapshot. Week 17 passed 586 independent checks including 100 comparisons with the engine running without the snapshot. The normalized source and repaired export generated identical scripts. All 408 model field comparisons and 130 runtime checks passed. These include replay, conflicting forecast protection, 16 earlier forecast locks and preservation of the historical model snapshots.
