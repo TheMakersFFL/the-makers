@@ -1,0 +1,16 @@
+THE MAKERS   /   WEEK 17   /   RELEASE AUDIT
+TheMakersFFL/the-makers  ·  December 30, 2026
+Base  1f43a2cd6c11b8f8cd0a44b9b2e0d836b68830cb
+Backup  backup-pre-week17-2026-12-30
+Release  week17-update-2026-12-30
+Cache  makers-20261230-w17p5
+
+The 18 active entry points have the new cache key. All 439 versioned asset references and 28 legacy redirects resolve. All 136 scripts and 30 inline scripts pass syntax validation. The weekly loader and three directly scripted pages share 129 modules in the same order. Eight loader checks cover the waiver page and ordinary route, with and without preloading, as well as failed dependencies. No private Yahoo account pages, addresses or credentials were included.
+
+The 51 generated views passed 2,221 presentation checks including 1,459 page links, 37 section destinations, 17 weekly editions, all ten active franchises, and El Rubio’s historical profile. All current players, the open quarterback slot, the 100 available players and the 361 recorded moves appear on the relevant pages. Each of the 140 regular-season schedule entries remains intact. The postseason bracket shows seven completed games and four remaining games. Fifth and sixth are final. The original Week 16 preview and five pregame cards remain available with the permanent recap.
+
+History, trophies, the head-to-head matrix and menu passed 707 checks. The season has 77 final scores, including seven postseason games, and the modern archive has 395. The record book, franchise pages and archived picks reconcile. The regular-season seeding and Power standings remain unchanged. Title odds and last-place risk apply only to the two eligible pairs.
+
+The final integration passed 128 checks. A separate lineup audit added 1,212 checks to the 12,695 factual checks. The independent model, editorial and replay checks passed again. The historical Week 3 warning appeared only on deliberate replay and the prior forecast remained unchanged.
+
+Publication and live browser checks are recorded separately in the completion report.
